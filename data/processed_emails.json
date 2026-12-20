@@ -1,0 +1,5370 @@
+[
+  {
+    "record_id": "MSG-0001",
+    "position": 1,
+    "message_id": "MSG-0001",
+    "thread_id": "THR-7001",
+    "received_at": "2026-12-15T08:12:00+00:00",
+    "sender": {
+      "name": "Priya Sharma",
+      "email": "priya.sharma@example.com"
+    },
+    "subject": "Charged twice for Brightline Plus this month",
+    "body": "Hi,\n\nI've just checked my bank statement and I was charged $9.99 twice for my Brightline Plus monthly subscription (invoice INV-88213). I only have one account. Could you please look into this and let me know what happens next?\n\nThanks,\nPriya",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [],
+      "invoice_ids": [
+        "INV-88213"
+      ],
+      "amounts": [
+        "9.99"
+      ],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "Brightline Plus"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [
+        "monthly"
+      ],
+      "claimed_plan": "monthly",
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "billing",
+      "category_label": "Billing and payments",
+      "confidence": 0.99,
+      "secondary": [],
+      "scores": {
+        "billing": 16.25
+      },
+      "signals": [
+        "billing:charge (subject)",
+        "billing:duplicate/over charge (subject)",
+        "billing:subscription (subject)",
+        "billing:charge (body)",
+        "billing:invoice (body)",
+        "billing:subscription (body)",
+        "billing:plan/price (body)",
+        "billing:payment (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "MEDIUM",
+      "score": 30,
+      "reasons": [
+        "+15 disputed or unexpected charge",
+        "+5 category baseline (billing)",
+        "+10 matched ticket priority (medium)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10421",
+      "method": "customer_email",
+      "confidence": 0.75,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10421"
+      ],
+      "notes": [
+        "Matched on the customer's only open ticket in a compatible category."
+      ],
+      "ticket": {
+        "ticket_id": "TKT-10421",
+        "customer_name": "Priya Sharma",
+        "customer_email": "priya.sharma@example.com",
+        "order_id": null,
+        "product": "Brightline Plus Monthly",
+        "category": "billing",
+        "status": "open",
+        "priority": "medium",
+        "subject": "Duplicate subscription charge",
+        "created_at": "2026-12-14T09:30:00+00:00",
+        "updated_at": "2026-12-15T10:00:00+00:00",
+        "assigned_team": "billing",
+        "refund_status": "none",
+        "refund_amount": null,
+        "last_agent_note": "Customer reports two charges of $9.99 on INV-88213. Awaiting payments team confirmation.",
+        "source_row": 8
+      }
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: Charged twice for Brightline Plus this month",
+      "body": "Hi Priya,\n\nThank you for getting in touch about your billing question.\n\nYour case (TKT-10421) is open with our billing team. The team is reviewing the charges you've described on invoice INV-88213. I can't confirm the outcome yet, but we'll update you as soon as the review is complete.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [
+        "ticket_status"
+      ],
+      "auto_send": false
+    },
+    "review": {
+      "status": "READY_FOR_REVIEW",
+      "explanation": "No risk factors detected. Draft is ready for a standard agent review before sending.",
+      "escalation_teams": [],
+      "reasons": []
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0002",
+    "position": 2,
+    "message_id": "MSG-0002",
+    "thread_id": "THR-7002",
+    "received_at": "2026-12-15T09:03:00+00:00",
+    "sender": {
+      "name": "Daniel Okafor",
+      "email": "daniel.okafor@example.net"
+    },
+    "subject": "Refund for returned Cam 2 - order ORD-55821",
+    "body": "Hello,\n\nI sent back the Cam 2 from order ORD-55821 two weeks ago. Has my refund been issued yet? I haven't seen anything on my card statement.\n\nRegards,\nDaniel Okafor",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [
+        "ORD-55821"
+      ],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "Brightline Cam 2"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "refund",
+      "category_label": "Refund requests",
+      "confidence": 0.85,
+      "secondary": [],
+      "scores": {
+        "refund": 9.0,
+        "billing": 1.5,
+        "order_status": 1.25
+      },
+      "signals": [
+        "refund:refund (subject)",
+        "refund:return (subject)",
+        "order_status:order reference (subject)",
+        "billing:payment (body)",
+        "refund:refund (body)",
+        "order_status:order reference (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "MEDIUM",
+      "score": 15,
+      "reasons": [
+        "+5 category baseline (refund)",
+        "+10 matched ticket priority (medium)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10388",
+      "method": "order_id",
+      "confidence": 0.95,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10388"
+      ],
+      "notes": [],
+      "ticket": {
+        "ticket_id": "TKT-10388",
+        "customer_name": "Daniel Okafor",
+        "customer_email": "daniel.okafor@example.net",
+        "order_id": "ORD-55821",
+        "product": "Brightline Cam 2",
+        "category": "refund",
+        "status": "resolved",
+        "priority": "medium",
+        "subject": "Return and refund for Cam 2",
+        "created_at": "2026-11-28T14:20:00+00:00",
+        "updated_at": "2026-12-12T16:45:00+00:00",
+        "assigned_team": "billing",
+        "refund_status": "processed",
+        "refund_amount": "129.00",
+        "last_agent_note": "Return received 2026-12-10. Refund of $129.00 processed to original payment method on 2026-12-12.",
+        "source_row": 3
+      }
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: Refund for returned Cam 2 - order ORD-55821",
+      "body": "Hi Daniel,\n\nThank you for getting in touch about your refund.\n\nOur records show a refund of $129.00 was processed to your original payment method on 2026-12-12. Depending on your bank, it can take a few business days for a refund to appear on your statement.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [
+        "refund_processed"
+      ],
+      "auto_send": false
+    },
+    "review": {
+      "status": "READY_FOR_REVIEW",
+      "explanation": "No risk factors detected. Draft is ready for a standard agent review before sending.",
+      "escalation_teams": [],
+      "reasons": []
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0003",
+    "position": 3,
+    "message_id": "MSG-0003",
+    "thread_id": "THR-7003",
+    "received_at": "2026-12-15T10:47:00+00:00",
+    "sender": {
+      "name": "Elena Petrova",
+      "email": "elena.petrova@example.com"
+    },
+    "subject": "Re: Refund request - thermostat",
+    "body": "Hi team,\n\nLast week your agent Tom promised me a full refund of $149 for the thermostat (ORD-55730) because it doesn't work with my boiler. I still haven't received it. Please confirm when the money will be back in my account.\n\nElena",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [
+        "ORD-55730"
+      ],
+      "invoice_ids": [],
+      "amounts": [
+        "149.00"
+      ],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "Brightline Thermostat"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [
+        "claims_refund_promised",
+        "repeat_contact"
+      ],
+      "language": "en"
+    },
+    "classification": {
+      "category": "refund",
+      "category_label": "Refund requests",
+      "confidence": 0.76,
+      "secondary": [],
+      "scores": {
+        "refund": 7.5,
+        "technical": 2.0,
+        "general_enquiry": 2.0,
+        "order_status": 0.5
+      },
+      "signals": [
+        "refund:refund (subject)",
+        "refund:refund (body)",
+        "technical:not working (body)",
+        "order_status:order reference (body)",
+        "general_enquiry:compatibility question (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "HIGH",
+      "score": 40,
+      "reasons": [
+        "+15 repeat contact / long wait",
+        "+5 category baseline (refund)",
+        "+10 matched ticket priority (medium)",
+        "+10 ticket open for 16 days"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10402",
+      "method": "order_id",
+      "confidence": 0.95,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10402"
+      ],
+      "notes": [],
+      "ticket": {
+        "ticket_id": "TKT-10402",
+        "customer_name": "Elena Petrova",
+        "customer_email": "elena.petrova@example.com",
+        "order_id": "ORD-55730",
+        "product": "Brightline Thermostat",
+        "category": "refund",
+        "status": "in_progress",
+        "priority": "medium",
+        "subject": "Refund request - thermostat incompatible with boiler",
+        "created_at": "2026-12-01T12:00:00+00:00",
+        "updated_at": "2026-12-09T15:30:00+00:00",
+        "assigned_team": "billing",
+        "refund_status": "under_review",
+        "refund_amount": "149.00",
+        "last_agent_note": "Refund request logged. Awaiting returns team inspection. No refund decision has been made.",
+        "source_row": 5
+      }
+    },
+    "findings": [
+      {
+        "kind": "conflict",
+        "code": "unverified_refund_promise",
+        "message": "Customer says a refund was promised, but TKT-10402 shows refund status 'under_review'. No refund has been approved in the records."
+      }
+    ],
+    "suggested_reply": {
+      "subject": "Re: Refund request - thermostat",
+      "body": "Hi Elena,\n\nThank you for getting in touch about your refund.\n\nI can see your refund request on our system. It is still being reviewed and no decision has been made yet, so I can't confirm the outcome at this stage. I've also noted what you were told previously, so the team can take that into account.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [
+        "refund_status_pending"
+      ],
+      "auto_send": false
+    },
+    "review": {
+      "status": "NEEDS_HUMAN_REVIEW",
+      "explanation": "Customer says a refund was promised, but no approved refund is on record.",
+      "escalation_teams": [],
+      "reasons": [
+        {
+          "level": "human",
+          "code": "unverified_refund_promise",
+          "message": "Customer says a refund was promised, but no approved refund is on record."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0004",
+    "position": 4,
+    "message_id": "MSG-0004",
+    "thread_id": "THR-7004",
+    "received_at": "2026-12-16T07:31:00+00:00",
+    "sender": {
+      "name": "Arjun Nair",
+      "email": "arjun.nair@example.com"
+    },
+    "subject": "Hub offline since firmware update - error E104",
+    "body": "Hi,\n\nSince my Brightline Hub updated to firmware 4.2.1 last night it shows error E104 and all four of my cameras are offline. I've restarted the hub and the router twice. My order was ORD-55912. I rely on these cameras while I'm at work, so I need this working again as soon as possible.\n\nArjun",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [
+        "ORD-55912"
+      ],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [
+        "E104"
+      ],
+      "firmware_versions": [
+        "4.2.1"
+      ],
+      "serial_numbers": [],
+      "products": [
+        "Brightline Hub",
+        "camera (model not specified)"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "technical",
+      "category_label": "Technical problems",
+      "confidence": 0.98,
+      "secondary": [],
+      "scores": {
+        "technical": 16.75,
+        "order_status": 0.5
+      },
+      "signals": [
+        "technical:offline (subject)",
+        "technical:error (subject)",
+        "technical:firmware (subject)",
+        "technical:offline (body)",
+        "technical:error (body)",
+        "technical:firmware (body)",
+        "technical:connectivity (body)",
+        "technical:device behaviour (body)",
+        "order_status:order reference (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "HIGH",
+      "score": 70,
+      "reasons": [
+        "+25 urgency language",
+        "+20 multiple devices offline",
+        "+5 category baseline (technical)",
+        "+20 matched ticket priority (high)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10433",
+      "method": "order_id",
+      "confidence": 0.95,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10433"
+      ],
+      "notes": [],
+      "ticket": {
+        "ticket_id": "TKT-10433",
+        "customer_name": "Arjun Nair",
+        "customer_email": "arjun.nair@example.com",
+        "order_id": "ORD-55912",
+        "product": "Brightline Hub",
+        "category": "technical",
+        "status": "in_progress",
+        "priority": "high",
+        "subject": "Hub offline after firmware 4.2.1",
+        "created_at": "2026-12-16T07:50:00+00:00",
+        "updated_at": "2026-12-17T13:00:00+00:00",
+        "assigned_team": "technical_support",
+        "refund_status": "none",
+        "refund_amount": null,
+        "last_agent_note": "Known issue with firmware 4.2.1 (error E104) under investigation by engineering. No fix date confirmed yet.",
+        "source_row": 9
+      }
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: Hub offline since firmware update - error E104",
+      "body": "Hi Arjun,\n\nThank you for getting in touch. I'm sorry for the trouble, and I understand this is urgent for you.\n\nThank you for including the error code E104 and firmware version 4.2.1. That helps our team a lot.\n\nOur engineering team is aware of an issue that matches what you're seeing and is investigating it. I don't have a confirmed fix date yet.\n\nYour case (TKT-10433) is being worked on by our technical support team. We'll update you as soon as we have news.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [
+        "known_issue",
+        "no_fix_date",
+        "ticket_status"
+      ],
+      "auto_send": false
+    },
+    "review": {
+      "status": "READY_FOR_REVIEW",
+      "explanation": "No risk factors detected. Draft is ready for a standard agent review before sending.",
+      "escalation_teams": [],
+      "reasons": []
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0005",
+    "position": 5,
+    "message_id": "MSG-0005",
+    "thread_id": "THR-7005",
+    "received_at": "2026-12-16T08:05:00+00:00",
+    "sender": {
+      "name": "Maya Johnson",
+      "email": "maya.johnson@example.com"
+    },
+    "subject": "Can't log in - password reset email never arrives",
+    "body": "Hello,\n\nI can't sign in to the Brightline app. I've requested a password reset three times but the email never arrives (I checked spam). My account email is maya.johnson@example.com. Can you help me get back in?\n\nMaya",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [],
+      "mentioned_emails": [
+        "maya.johnson@example.com"
+      ],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "account_access",
+      "category_label": "Account access",
+      "confidence": 0.99,
+      "secondary": [],
+      "scores": {
+        "account_access": 13.75
+      },
+      "signals": [
+        "account_access:login (subject)",
+        "account_access:password (subject)",
+        "account_access:login (body)",
+        "account_access:password (body)",
+        "account_access:account email (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "MEDIUM",
+      "score": 30,
+      "reasons": [
+        "+20 customer cannot use the service",
+        "+10 category baseline (account_access)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": null,
+      "method": "none",
+      "confidence": 0.0,
+      "identity_verified": false,
+      "candidates": [],
+      "notes": [
+        "No tickets found for this customer."
+      ],
+      "ticket": null
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: Can't log in - password reset email never arrives",
+      "body": "Hi Maya,\n\nThank you for getting in touch. I'm sorry you're having trouble with your account.\n\nI've passed your request to our account services team. For your security, they may need to confirm that you own the account before making any changes.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [],
+      "auto_send": false
+    },
+    "review": {
+      "status": "NEEDS_HUMAN_REVIEW",
+      "explanation": "No matching service ticket was found; an agent must locate or create the customer's case.",
+      "escalation_teams": [],
+      "reasons": [
+        {
+          "level": "human",
+          "code": "missing_ticket",
+          "message": "No matching service ticket was found; an agent must locate or create the customer's case."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0006",
+    "position": 6,
+    "message_id": "MSG-0006",
+    "thread_id": "THR-7006",
+    "received_at": "2026-12-17T06:44:00+00:00",
+    "sender": {
+      "name": "Grace Kim",
+      "email": "grace.kim@example.com"
+    },
+    "subject": "URGENT - someone hacked my account",
+    "body": "Someone logged into my Brightline account from another country last night and changed my password. The activity log shows they viewed my indoor camera footage. I did not authorise this. Please lock my account immediately and tell me what data they accessed. I'm really scared - this camera is in my children's room.\n\nGrace Kim",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "camera (model not specified)"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "account_access",
+      "category_label": "Account access",
+      "confidence": 0.99,
+      "secondary": [],
+      "scores": {
+        "account_access": 9.0
+      },
+      "signals": [
+        "account_access:account security (subject)",
+        "account_access:login (body)",
+        "account_access:password (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [
+        "security"
+      ],
+      "sentiment": "negative",
+      "signals": [
+        {
+          "flag": "security",
+          "weight": 100,
+          "evidence": "URGENT - someone hacked my account Someone logged int..."
+        }
+      ]
+    },
+    "priority": {
+      "priority": "URGENT",
+      "score": 165,
+      "reasons": [
+        "+100 security concern",
+        "+25 urgency language",
+        "+10 negative sentiment",
+        "+10 category baseline (account_access)",
+        "+20 matched ticket priority (high)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10440",
+      "method": "customer_email",
+      "confidence": 0.75,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10440"
+      ],
+      "notes": [
+        "Matched on the customer's only open ticket in a compatible category."
+      ],
+      "ticket": {
+        "ticket_id": "TKT-10440",
+        "customer_name": "Grace Kim",
+        "customer_email": "grace.kim@example.com",
+        "order_id": null,
+        "product": "Brightline Plus Annual",
+        "category": "account_access",
+        "status": "open",
+        "priority": "high",
+        "subject": "Unrecognised login alert",
+        "created_at": "2026-12-17T06:30:00+00:00",
+        "updated_at": "2026-12-17T06:30:00+00:00",
+        "assigned_team": "trust_and_safety",
+        "refund_status": "none",
+        "refund_amount": null,
+        "last_agent_note": "Customer received a new-device login alert. Security review requested.",
+        "source_row": 10
+      }
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: URGENT - someone hacked my account",
+      "body": "Hi Grace,\n\nThank you for contacting us straight away. I'm sorry this has happened, and I understand how worrying it is.\n\nI've flagged your message to our Trust & Safety team as a priority so they can review the activity on your account and help you secure it. In the meantime, if you can still sign in, please change your password, and don't share any verification codes with anyone. The team will contact you at this email address about next steps.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [],
+      "auto_send": false
+    },
+    "review": {
+      "status": "ESCALATE",
+      "explanation": "Security concern (possible account compromise or phishing).",
+      "escalation_teams": [
+        "Trust & Safety"
+      ],
+      "reasons": [
+        {
+          "level": "escalate",
+          "code": "risk_security",
+          "message": "Security concern (possible account compromise or phishing)."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0007",
+    "position": 7,
+    "message_id": "MSG-0007",
+    "thread_id": "THR-7007",
+    "received_at": "2026-12-17T09:15:00+00:00",
+    "sender": {
+      "name": "Samuel Brooks",
+      "email": "samuel.brooks@example.net"
+    },
+    "subject": "Final notice before legal action - Doorbell Pro",
+    "body": "This is my final email. I have now had THREE faulty Doorbell Pro units (order ORD-55420) and I asked for a refund of $229 weeks ago. If this is not resolved by Friday I will be contacting my lawyer and filing a claim in small claims court. I am also reporting this to consumer protection.\n\nSamuel Brooks",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [
+        "ORD-55420"
+      ],
+      "invoice_ids": [],
+      "amounts": [
+        "229.00"
+      ],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "Brightline Doorbell Pro"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [
+        "claims_not_resolved"
+      ],
+      "language": "en"
+    },
+    "classification": {
+      "category": "complaint",
+      "category_label": "Complaints",
+      "confidence": 0.8,
+      "secondary": [
+        "refund"
+      ],
+      "scores": {
+        "complaint": 7.75,
+        "refund": 3.0,
+        "order_status": 0.5
+      },
+      "signals": [
+        "complaint:repeated failure (subject)",
+        "refund:refund (body)",
+        "order_status:order reference (body)",
+        "complaint:repeated failure (body)",
+        "complaint:unresolved failure (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [
+        "legal"
+      ],
+      "sentiment": "negative",
+      "signals": [
+        {
+          "flag": "legal",
+          "weight": 80,
+          "evidence": "Final notice before legal action - Doorbell Pro This is my fin..."
+        }
+      ]
+    },
+    "priority": {
+      "priority": "URGENT",
+      "score": 145,
+      "reasons": [
+        "+80 legal threat",
+        "+10 customer says issue persists",
+        "+10 negative sentiment",
+        "+15 category baseline (complaint)",
+        "+20 matched ticket priority (high)",
+        "+10 ticket open for 23 days"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10444",
+      "method": "order_id",
+      "confidence": 0.95,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10444"
+      ],
+      "notes": [],
+      "ticket": {
+        "ticket_id": "TKT-10444",
+        "customer_name": "Samuel Brooks",
+        "customer_email": "samuel.brooks@example.net",
+        "order_id": "ORD-55420",
+        "product": "Brightline Doorbell Pro",
+        "category": "complaint",
+        "status": "escalated",
+        "priority": "high",
+        "subject": "Repeated doorbell failures - refund requested",
+        "created_at": "2026-11-25T10:00:00+00:00",
+        "updated_at": "2026-12-14T17:00:00+00:00",
+        "assigned_team": "customer_relations",
+        "refund_status": "requested",
+        "refund_amount": "229.00",
+        "last_agent_note": "Second replacement unit failed. Customer requested a refund; awaiting supervisor decision.",
+        "source_row": 11
+      }
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: Final notice before legal action - Doorbell Pro",
+      "body": "Hi Samuel,\n\nI'm sorry for the frustration this has caused, and I understand why you're unhappy with how this has gone so far.\n\nI've escalated your case to our customer relations team, who will review the full history and respond to you directly.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [],
+      "auto_send": false
+    },
+    "review": {
+      "status": "ESCALATE",
+      "explanation": "Customer mentions legal action or a regulator.",
+      "escalation_teams": [
+        "Legal / Customer Relations"
+      ],
+      "reasons": [
+        {
+          "level": "escalate",
+          "code": "risk_legal",
+          "message": "Customer mentions legal action or a regulator."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0008",
+    "position": 8,
+    "message_id": "MSG-0008",
+    "thread_id": "THR-7008",
+    "received_at": "2026-12-17T10:02:00+00:00",
+    "sender": {
+      "name": "Fatima Zahra",
+      "email": "fatima.zahra@example.com"
+    },
+    "subject": "Where is my order ORD-56102?",
+    "body": "Hi,\n\nI ordered the Hub + Cam 2 bundle on 2 December (ORD-56102) and the tracking hasn't moved for five days. Can you tell me where it is and when it will arrive?\n\nThank you,\nFatima",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [
+        "ORD-56102"
+      ],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "Brightline Hub",
+        "Brightline Cam 2"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "order_status",
+      "category_label": "Order or service status",
+      "confidence": 0.99,
+      "secondary": [],
+      "scores": {
+        "order_status": 8.25
+      },
+      "signals": [
+        "order_status:order reference (subject)",
+        "order_status:where is it (subject)",
+        "order_status:order reference (body)",
+        "order_status:delivery (body)",
+        "order_status:where is it (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "MEDIUM",
+      "score": 25,
+      "reasons": [
+        "+10 delay reported",
+        "+5 category baseline (order_status)",
+        "+10 matched ticket priority (medium)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10450",
+      "method": "order_id",
+      "confidence": 0.95,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10450"
+      ],
+      "notes": [],
+      "ticket": {
+        "ticket_id": "TKT-10450",
+        "customer_name": "Fatima Zahra",
+        "customer_email": "fatima.zahra@example.com",
+        "order_id": "ORD-56102",
+        "product": "Brightline Hub + Cam 2 Bundle",
+        "category": "order_status",
+        "status": "in_progress",
+        "priority": "medium",
+        "subject": "Delayed delivery",
+        "created_at": "2026-12-12T11:00:00+00:00",
+        "updated_at": "2026-12-16T09:00:00+00:00",
+        "assigned_team": "logistics",
+        "refund_status": "none",
+        "refund_amount": null,
+        "last_agent_note": "Carrier reports a delay at the regional hub. New delivery estimate not yet provided.",
+        "source_row": 12
+      }
+    },
+    "findings": [
+      {
+        "kind": "conflict",
+        "code": "conflicting_ticket_records",
+        "message": "The ticket export has conflicting rows for TKT-10450: status: 'in_progress' (row 12) vs 'resolved' (row 33); updated_at: '2026-12-16 09:00:00+00:00' (row 12) vs '2026-12-17 08:00:00+00:00' (row 33); last_agent_note: 'Carrier reports a delay at the regional hub. New delivery estimate not yet provided.' (row 12) vs 'Marked delivered by carrier.' (row 33)"
+      }
+    ],
+    "suggested_reply": {
+      "subject": "Re: Where is my order ORD-56102?",
+      "body": "Hi Fatima,\n\nThank you for getting in touch about your order.\n\nI'm checking the latest status with our team, because I want to confirm the details on our side before giving you an update. We'll come back to you once that's confirmed.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [],
+      "auto_send": false
+    },
+    "review": {
+      "status": "NEEDS_HUMAN_REVIEW",
+      "explanation": "The ticket export contains conflicting records for the matched ticket.",
+      "escalation_teams": [],
+      "reasons": [
+        {
+          "level": "human",
+          "code": "conflicting_ticket_records",
+          "message": "The ticket export contains conflicting records for the matched ticket."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0009",
+    "position": 9,
+    "message_id": "MSG-0009",
+    "thread_id": "THR-7009",
+    "received_at": "2026-12-17T10:40:00+00:00",
+    "sender": {
+      "name": "Peter Nguyen",
+      "email": "peter.nguyen@example.net"
+    },
+    "subject": "Delivery status for ORD-56220",
+    "body": "Hello, could you please give me a delivery update for order ORD-56220? It was supposed to arrive yesterday.\n\nPeter",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [
+        "ORD-56220"
+      ],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "order_status",
+      "category_label": "Order or service status",
+      "confidence": 0.99,
+      "secondary": [],
+      "scores": {
+        "order_status": 8.25
+      },
+      "signals": [
+        "order_status:order reference (subject)",
+        "order_status:delivery (subject)",
+        "order_status:order reference (body)",
+        "order_status:delivery (body)",
+        "order_status:where is it (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "MEDIUM",
+      "score": 15,
+      "reasons": [
+        "+10 delay reported",
+        "+5 category baseline (order_status)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": null,
+      "method": "none",
+      "confidence": 0.0,
+      "identity_verified": false,
+      "candidates": [],
+      "notes": [
+        "No tickets found for this customer."
+      ],
+      "ticket": null
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: Delivery status for ORD-56220",
+      "body": "Hi Peter,\n\nThank you for getting in touch about your order.\n\nI've passed your order ORD-56220 to our logistics team so they can check its status, and we'll come back to you with an update.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [],
+      "auto_send": false
+    },
+    "review": {
+      "status": "NEEDS_HUMAN_REVIEW",
+      "explanation": "No matching service ticket was found; an agent must locate or create the customer's case.",
+      "escalation_teams": [],
+      "reasons": [
+        {
+          "level": "human",
+          "code": "missing_ticket",
+          "message": "No matching service ticket was found; an agent must locate or create the customer's case."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0010",
+    "position": 10,
+    "message_id": "MSG-0010",
+    "thread_id": "THR-7010",
+    "received_at": "2026-12-17T11:05:00+00:00",
+    "sender": {
+      "name": "Lisa Wong",
+      "email": "lisa.wong@example.org"
+    },
+    "subject": "Question about the Brightline Thermostat",
+    "body": "Hi there,\n\nI'm thinking about buying the Brightline Thermostat. Does it work with Apple HomeKit, and can it control underfloor heating? Thanks for any information.\n\nLisa",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "Brightline Thermostat"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "general_enquiry",
+      "category_label": "General enquiries",
+      "confidence": 0.99,
+      "secondary": [],
+      "scores": {
+        "general_enquiry": 7.5
+      },
+      "signals": [
+        "general_enquiry:information request (subject)",
+        "general_enquiry:pre-sales (body)",
+        "general_enquiry:compatibility question (body)",
+        "general_enquiry:information request (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "LOW",
+      "score": 0,
+      "reasons": []
+    },
+    "ticket_match": {
+      "ticket_id": null,
+      "method": "none",
+      "confidence": 0.0,
+      "identity_verified": false,
+      "candidates": [],
+      "notes": [
+        "No tickets found for this customer."
+      ],
+      "ticket": null
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: Question about the Brightline Thermostat",
+      "body": "Hi Lisa,\n\nThank you for getting in touch.\n\nYou asked: \"Does it work with Apple HomeKit, and can it control underfloor heating?\"\n\n[[AGENT: Answer the customer's question(s) using verified product documentation only. Do not guess compatibility or specifications.]]\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [
+        "[[AGENT: Answer the customer's question(s) using verified product documentation only. Do not guess compatibility or specifications.]]"
+      ],
+      "guardrail_flags": [],
+      "facts_used": [],
+      "auto_send": false
+    },
+    "review": {
+      "status": "READY_FOR_REVIEW",
+      "explanation": "No risk factors detected. Draft is ready for a standard agent review before sending.",
+      "escalation_teams": [],
+      "reasons": [
+        {
+          "level": "info",
+          "code": "placeholders",
+          "message": "Draft has 1 [[AGENT]] placeholder(s) to complete before sending."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0011",
+    "position": 11,
+    "message_id": "MSG-0011",
+    "thread_id": "THR-7011",
+    "received_at": "2026-12-17T11:30:00+00:00",
+    "sender": {
+      "name": "Marcus Reed",
+      "email": "marcus.reed@example.com"
+    },
+    "subject": "Re: Doorbell disconnecting - NOT fixed",
+    "body": "This is the third time I've contacted you about this. Absolutely unacceptable. You marked my ticket as resolved but the Doorbell Pro still disconnects from Wi-Fi several times a day. I changed the router channel like you said and nothing changed. I want someone who actually knows what they're doing to call me.\n\nMarcus\n\nOn 10 Dec 2026, Brightline Support wrote:\n> We've marked your issue as resolved. If the problem has been fixed, no further action is needed.\n> Kind regards, Brightline Support",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "Brightline Doorbell Pro"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [
+        "claims_not_resolved",
+        "repeat_contact"
+      ],
+      "language": "en"
+    },
+    "classification": {
+      "category": "complaint",
+      "category_label": "Complaints",
+      "confidence": 0.72,
+      "secondary": [
+        "technical"
+      ],
+      "scores": {
+        "complaint": 5.0,
+        "technical": 3.75
+      },
+      "signals": [
+        "technical:connectivity (subject)",
+        "technical:connectivity (body)",
+        "complaint:strong dissatisfaction (body)",
+        "complaint:repeated failure (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "HIGH",
+      "score": 50,
+      "reasons": [
+        "+15 repeat contact / long wait",
+        "+10 customer says issue persists",
+        "+15 category baseline (complaint)",
+        "+10 matched ticket priority (medium)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10399",
+      "method": "customer_email",
+      "confidence": 0.6,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10399"
+      ],
+      "notes": [
+        "Matched on a resolved ticket for this customer in a compatible category."
+      ],
+      "ticket": {
+        "ticket_id": "TKT-10399",
+        "customer_name": "Marcus Reed",
+        "customer_email": "marcus.reed@example.com",
+        "order_id": "ORD-55640",
+        "product": "Brightline Doorbell Pro",
+        "category": "technical",
+        "status": "resolved",
+        "priority": "medium",
+        "subject": "Doorbell disconnecting from Wi-Fi",
+        "created_at": "2026-11-20T08:15:00+00:00",
+        "updated_at": "2026-12-10T11:00:00+00:00",
+        "assigned_team": "technical_support",
+        "refund_status": "none",
+        "refund_amount": null,
+        "last_agent_note": "Advised switching router to 2.4GHz channel 6. Marked resolved after no customer reply for 5 days.",
+        "source_row": 4
+      }
+    },
+    "findings": [
+      {
+        "kind": "conflict",
+        "code": "status_conflict",
+        "message": "TKT-10399 is marked 'resolved' but the customer says the problem persists."
+      }
+    ],
+    "suggested_reply": {
+      "subject": "Re: Doorbell disconnecting - NOT fixed",
+      "body": "Hi Marcus,\n\nI'm sorry for the frustration this has caused, and I understand why you're unhappy with how this has gone so far.\n\nI can see your case (TKT-10399) was closed on our side, but from your email the problem is clearly still happening. I've asked for the case to be reviewed and reopened with a senior member of the team.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [],
+      "auto_send": false
+    },
+    "review": {
+      "status": "NEEDS_HUMAN_REVIEW",
+      "explanation": "Ticket is marked resolved/closed but the customer says the problem persists. Customer complaint; needs personal handling by an experienced agent.",
+      "escalation_teams": [],
+      "reasons": [
+        {
+          "level": "human",
+          "code": "status_conflict",
+          "message": "Ticket is marked resolved/closed but the customer says the problem persists."
+        },
+        {
+          "level": "human",
+          "code": "complaint",
+          "message": "Customer complaint; needs personal handling by an experienced agent."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0012",
+    "position": 12,
+    "message_id": "MSG-0012",
+    "thread_id": "THR-7012",
+    "received_at": "2026-12-17T12:10:00+00:00",
+    "sender": {
+      "name": "Sophie Turner",
+      "email": "sophie.turner@example.org"
+    },
+    "subject": "Update on TKT-10415 please",
+    "body": "Hi, can you give me an update on ticket TKT-10415? I need to know if the refund for the cancelled order has gone through.\n\nSophie",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [
+        "TKT-10415"
+      ],
+      "order_ids": [],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "refund",
+      "category_label": "Refund requests",
+      "confidence": 0.6,
+      "secondary": [],
+      "scores": {
+        "refund": 3.0,
+        "order_status": 0.5
+      },
+      "signals": [
+        "refund:refund (body)",
+        "order_status:order reference (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "LOW",
+      "score": 5,
+      "reasons": [
+        "+5 category baseline (refund)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10415",
+      "method": "ticket_id",
+      "confidence": 0.6,
+      "identity_verified": false,
+      "candidates": [
+        "TKT-10415"
+      ],
+      "notes": [
+        "Sender sophie.turner@example.org is not the customer on TKT-10415; ticket details must not be shared until identity is confirmed."
+      ],
+      "ticket": {
+        "ticket_id": "TKT-10415",
+        "customer_name": "Oliver Grant",
+        "customer_email": "oliver.grant@example.com",
+        "order_id": "ORD-55800",
+        "product": "Brightline Cam 2",
+        "category": "billing",
+        "status": "open",
+        "priority": "medium",
+        "subject": "Charged for cancelled order",
+        "created_at": "2026-12-07T16:00:00+00:00",
+        "updated_at": "2026-12-11T09:20:00+00:00",
+        "assigned_team": "billing",
+        "refund_status": "requested",
+        "refund_amount": "129.00",
+        "last_agent_note": "Order cancelled before dispatch; customer charged. Refund requested from payments team.",
+        "source_row": 7
+      }
+    },
+    "findings": [
+      {
+        "kind": "conflict",
+        "code": "identity_mismatch",
+        "message": "Sender sophie.turner@example.org does not match the customer email on TKT-10415. Verify identity before sharing any ticket details."
+      },
+      {
+        "kind": "missing",
+        "code": "missing_order_id",
+        "message": "Refund request without an order number, invoice or matching ticket."
+      },
+      {
+        "kind": "missing",
+        "code": "missing_product",
+        "message": "The product concerned is not identified."
+      }
+    ],
+    "suggested_reply": {
+      "subject": "Re: Update on TKT-10415 please",
+      "body": "Hi Sophie,\n\nThank you for getting in touch about your refund.\n\nFor your security, we can only share case details about TKT-10415 with the email address registered to that account. Please reply from the email address you used when you placed the order or opened the case, so that we can confirm it's you. If you no longer have access to that address, let us know and our team will help you verify your identity another way.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [],
+      "auto_send": false
+    },
+    "review": {
+      "status": "NEEDS_HUMAN_REVIEW",
+      "explanation": "Sender is not the customer on the referenced ticket; verify identity before sharing details.",
+      "escalation_teams": [],
+      "reasons": [
+        {
+          "level": "human",
+          "code": "identity_mismatch",
+          "message": "Sender is not the customer on the referenced ticket; verify identity before sharing details."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0013",
+    "position": 13,
+    "message_id": "MSG-0013",
+    "thread_id": "THR-7013",
+    "received_at": "2026-12-17T12:45:00+00:00",
+    "sender": {
+      "name": "Alex Morgan",
+      "email": "alex.morgan@example.com"
+    },
+    "subject": "Following up on ticket TKT-99999",
+    "body": "Hello, I'm following up on ticket TKT-99999 about my camera that won't connect to Wi-Fi. Any news?\n\nAlex",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [
+        "TKT-99999"
+      ],
+      "order_ids": [],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "camera (model not specified)"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [
+        "repeat_contact"
+      ],
+      "language": "en"
+    },
+    "classification": {
+      "category": "technical",
+      "category_label": "Technical problems",
+      "confidence": 0.8,
+      "secondary": [
+        "general_enquiry"
+      ],
+      "scores": {
+        "technical": 3.5,
+        "general_enquiry": 1.5
+      },
+      "signals": [
+        "technical:cannot connect (body)",
+        "technical:connectivity (body)",
+        "general_enquiry:status check (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "MEDIUM",
+      "score": 20,
+      "reasons": [
+        "+15 repeat contact / long wait",
+        "+5 category baseline (technical)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": null,
+      "method": "none",
+      "confidence": 0.0,
+      "identity_verified": false,
+      "candidates": [],
+      "notes": [
+        "Referenced ticket TKT-99999 does not exist in the ticket export.",
+        "No tickets found for this customer."
+      ],
+      "ticket": null
+    },
+    "findings": [
+      {
+        "kind": "conflict",
+        "code": "ticket_not_found",
+        "message": "Customer references TKT-99999, which does not exist in the ticket export."
+      }
+    ],
+    "suggested_reply": {
+      "subject": "Re: Following up on ticket TKT-99999",
+      "body": "Hi Alex,\n\nThank you for getting in touch, and I'm sorry for the trouble with your device.\n\nI wasn't able to find a case with the reference TKT-99999. Could you double-check the reference number, or send your order number so I can find your details?\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [],
+      "auto_send": false
+    },
+    "review": {
+      "status": "NEEDS_HUMAN_REVIEW",
+      "explanation": "Customer references a ticket that does not exist in the export. No matching service ticket was found; an agent must locate or create the customer's case.",
+      "escalation_teams": [],
+      "reasons": [
+        {
+          "level": "human",
+          "code": "ticket_not_found",
+          "message": "Customer references a ticket that does not exist in the export."
+        },
+        {
+          "level": "human",
+          "code": "missing_ticket",
+          "message": "No matching service ticket was found; an agent must locate or create the customer's case."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0014",
+    "position": 14,
+    "message_id": "MSG-0014",
+    "thread_id": "THR-7014",
+    "received_at": "2026-12-17T13:20:00+00:00",
+    "sender": {
+      "name": "Sara Lopez",
+      "email": "sara.lopez@example.com"
+    },
+    "subject": "Refund amount for doorbell return ORD-56120",
+    "body": "Hi,\n\nI returned the Doorbell Pro (ORD-56120) because it doesn't fit my door frame. I paid $249 and was told I would get the full amount back. When will the $249 refund be sent?\n\nThanks,\nSara",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [
+        "ORD-56120"
+      ],
+      "invoice_ids": [],
+      "amounts": [
+        "249.00"
+      ],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "Brightline Doorbell Pro"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [
+        "claims_refund_promised"
+      ],
+      "language": "en"
+    },
+    "classification": {
+      "category": "refund",
+      "category_label": "Refund requests",
+      "confidence": 0.94,
+      "secondary": [],
+      "scores": {
+        "refund": 11.5,
+        "order_status": 1.25
+      },
+      "signals": [
+        "refund:refund (subject)",
+        "refund:return (subject)",
+        "order_status:order reference (subject)",
+        "refund:refund (body)",
+        "refund:return (body)",
+        "refund:full amount (body)",
+        "order_status:order reference (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "MEDIUM",
+      "score": 25,
+      "reasons": [
+        "+5 category baseline (refund)",
+        "+10 matched ticket priority (medium)",
+        "+10 ticket open for 12 days"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10527",
+      "method": "order_id",
+      "confidence": 0.95,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10527"
+      ],
+      "notes": [],
+      "ticket": {
+        "ticket_id": "TKT-10527",
+        "customer_name": "Sara Lopez",
+        "customer_email": "sara.lopez@example.com",
+        "order_id": "ORD-56120",
+        "product": "Brightline Doorbell Pro",
+        "category": "refund",
+        "status": "in_progress",
+        "priority": "medium",
+        "subject": "Return - doorbell does not fit door frame",
+        "created_at": "2026-12-06T10:00:00+00:00",
+        "updated_at": "2026-12-15T14:00:00+00:00",
+        "assigned_team": "billing",
+        "refund_status": "approved",
+        "refund_amount": "199.00",
+        "last_agent_note": "Refund of $199.00 approved on 2026-12-15 (item price excluding installation kit). Pending processing.",
+        "source_row": 31
+      }
+    },
+    "findings": [
+      {
+        "kind": "conflict",
+        "code": "amount_mismatch",
+        "message": "Customer expects $249.00; TKT-10527 records a refund amount of $199.00 (approved)."
+      }
+    ],
+    "suggested_reply": {
+      "subject": "Re: Refund amount for doorbell return ORD-56120",
+      "body": "Hi Sara,\n\nThank you for getting in touch about your refund.\n\nOur records show a refund of $199.00 was approved for this return, which is different from the $249.00 you mentioned. I've asked our billing team to check this before we confirm anything further.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [
+        "refund_approved_amount"
+      ],
+      "auto_send": false
+    },
+    "review": {
+      "status": "NEEDS_HUMAN_REVIEW",
+      "explanation": "Refund amount stated by the customer differs from the ticket record.",
+      "escalation_teams": [],
+      "reasons": [
+        {
+          "level": "human",
+          "code": "amount_mismatch",
+          "message": "Refund amount stated by the customer differs from the ticket record."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0015",
+    "position": 15,
+    "message_id": "MSG-0015",
+    "thread_id": "THR-7015",
+    "received_at": "2026-12-17T14:02:00+00:00",
+    "sender": {
+      "name": "Aisha Bello",
+      "email": "aisha.bello@example.com"
+    },
+    "subject": "Smart plug started smoking",
+    "body": "Hi,\n\nFurther to my earlier ticket about the smart plug switching off, this evening the plug started smoking and there was a smell of burning plastic. I unplugged it straight away. Order ORD-55970. Is it safe to keep using the other plugs from the same batch?\n\nAisha",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [
+        "ORD-55970"
+      ],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "Brightline Smart Plug"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "technical",
+      "category_label": "Technical problems",
+      "confidence": 0.92,
+      "secondary": [],
+      "scores": {
+        "technical": 3.75,
+        "order_status": 0.5
+      },
+      "signals": [
+        "technical:hardware fault (subject)",
+        "technical:hardware fault (body)",
+        "order_status:order reference (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [
+        "product_safety"
+      ],
+      "sentiment": "neutral",
+      "signals": [
+        {
+          "flag": "product_safety",
+          "weight": 100,
+          "evidence": "Smart plug started smoking Hi,  Further to my earlier ti..."
+        }
+      ]
+    },
+    "priority": {
+      "priority": "URGENT",
+      "score": 115,
+      "reasons": [
+        "+100 product safety hazard",
+        "+5 category baseline (technical)",
+        "+10 matched ticket priority (medium)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10465",
+      "method": "order_id",
+      "confidence": 0.95,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10465"
+      ],
+      "notes": [],
+      "ticket": {
+        "ticket_id": "TKT-10465",
+        "customer_name": "Aisha Bello",
+        "customer_email": "aisha.bello@example.com",
+        "order_id": "ORD-55970",
+        "product": "Brightline Smart Plug",
+        "category": "technical",
+        "status": "open",
+        "priority": "medium",
+        "subject": "Smart plug intermittently switching off",
+        "created_at": "2026-12-11T14:00:00+00:00",
+        "updated_at": "2026-12-12T09:30:00+00:00",
+        "assigned_team": "technical_support",
+        "refund_status": "none",
+        "refund_amount": null,
+        "last_agent_note": "Suggested firmware update; awaiting customer feedback.",
+        "source_row": 16
+      }
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: Smart plug started smoking",
+      "body": "Hi Aisha,\n\nThank you for telling us about this so quickly. Your safety is our first concern.\n\nPlease keep the device unplugged and don't use it again. As a precaution, please also avoid using any other units from the same order until our product safety team has reviewed your report. I've escalated this to them as a priority, and they will contact you about next steps.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [],
+      "auto_send": false
+    },
+    "review": {
+      "status": "ESCALATE",
+      "explanation": "Possible product safety hazard reported.",
+      "escalation_teams": [
+        "Product Safety"
+      ],
+      "reasons": [
+        {
+          "level": "escalate",
+          "code": "risk_product_safety",
+          "message": "Possible product safety hazard reported."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0016",
+    "position": 16,
+    "message_id": "MSG-0016",
+    "thread_id": "THR-7016",
+    "received_at": "2026-12-17T14:30:00+00:00",
+    "sender": {
+      "name": "Ryan Cooper",
+      "email": "ryan.cooper@example.net"
+    },
+    "subject": "Unauthorised charge - disputing with my bank",
+    "body": "I've been charged $99.99 for a Brightline Plus renewal I never agreed to. If I don't get this money back within 48 hours I will dispute the charge with my bank and file a chargeback.\n\nRyan Cooper",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [],
+      "invoice_ids": [],
+      "amounts": [
+        "99.99"
+      ],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "Brightline Plus"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "billing",
+      "category_label": "Billing and payments",
+      "confidence": 0.81,
+      "secondary": [
+        "refund"
+      ],
+      "scores": {
+        "billing": 7.5,
+        "refund": 3.0
+      },
+      "signals": [
+        "billing:charge (subject)",
+        "billing:charge (body)",
+        "billing:subscription (body)",
+        "billing:renewal (body)",
+        "refund:money back (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [
+        "financial_dispute"
+      ],
+      "sentiment": "neutral",
+      "signals": [
+        {
+          "flag": "financial_dispute",
+          "weight": 70,
+          "evidence": "...y back within 48 hours I will dispute the charge with my bank and file a charg..."
+        }
+      ]
+    },
+    "priority": {
+      "priority": "URGENT",
+      "score": 115,
+      "reasons": [
+        "+70 chargeback / payment dispute threat",
+        "+25 urgency language",
+        "+15 disputed or unexpected charge",
+        "+5 category baseline (billing)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": null,
+      "method": "none",
+      "confidence": 0.0,
+      "identity_verified": false,
+      "candidates": [],
+      "notes": [
+        "No tickets found for this customer."
+      ],
+      "ticket": null
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: Unauthorised charge - disputing with my bank",
+      "body": "Hi Ryan,\n\nThank you for getting in touch, and I'm sorry for the worry this charge has caused.\n\nI've passed your message to our billing team as a priority so they can review the charge on your account. I can't confirm the outcome yet, but the team will contact you about it.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [],
+      "auto_send": false
+    },
+    "review": {
+      "status": "ESCALATE",
+      "explanation": "Customer threatens a chargeback or payment dispute. No matching service ticket was found; an agent must locate or create the customer's case.",
+      "escalation_teams": [
+        "Billing Disputes"
+      ],
+      "reasons": [
+        {
+          "level": "escalate",
+          "code": "risk_financial_dispute",
+          "message": "Customer threatens a chargeback or payment dispute."
+        },
+        {
+          "level": "human",
+          "code": "missing_ticket",
+          "message": "No matching service ticket was found; an agent must locate or create the customer's case."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0017",
+    "position": 17,
+    "message_id": "MSG-0017",
+    "thread_id": "THR-7017",
+    "received_at": "2026-12-17T15:00:00+00:00",
+    "sender": {
+      "name": "Ravi Menon",
+      "email": "ravi.menon@example.org"
+    },
+    "subject": "Cancel annual plan and refund renewal",
+    "body": "Hi,\n\nMy Brightline Plus annual subscription renewed yesterday and I'd like to cancel it. Is it possible to get a refund for the renewal since I haven't used it?\n\nThanks,\nRavi Menon",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "Brightline Plus"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [
+        "annual"
+      ],
+      "claimed_plan": "annual",
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "billing",
+      "category_label": "Billing and payments",
+      "confidence": 0.7,
+      "secondary": [
+        "refund"
+      ],
+      "scores": {
+        "billing": 8.5,
+        "refund": 7.5
+      },
+      "signals": [
+        "billing:plan/price (subject)",
+        "billing:renewal (subject)",
+        "refund:refund (subject)",
+        "billing:subscription (body)",
+        "billing:plan/price (body)",
+        "billing:renewal (body)",
+        "refund:refund (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [
+        "churn_risk"
+      ],
+      "sentiment": "neutral",
+      "signals": [
+        {
+          "flag": "churn_risk",
+          "weight": 15,
+          "evidence": "...newal Hi,  My Brightline Plus annual subscription renewed yesterday and I'd like to cancel it. Is it possible to get a refu..."
+        }
+      ]
+    },
+    "priority": {
+      "priority": "MEDIUM",
+      "score": 20,
+      "reasons": [
+        "+15 cancellation / churn risk",
+        "+5 category baseline (billing)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": null,
+      "method": "none",
+      "confidence": 0.0,
+      "identity_verified": false,
+      "candidates": [],
+      "notes": [
+        "Customer has tickets on record, but none fits this email's topic: TKT-10360 (order_status, closed)"
+      ],
+      "ticket": null
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: Cancel annual plan and refund renewal",
+      "body": "Hi Ravi,\n\nThank you for getting in touch about your billing question.\n\nI've passed your request to cancel your subscription and your question about a refund to our billing team. I can't confirm what's possible for the renewal payment yet, but the team will review your account and come back to you.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [],
+      "auto_send": false
+    },
+    "review": {
+      "status": "NEEDS_HUMAN_REVIEW",
+      "explanation": "No matching service ticket was found; an agent must locate or create the customer's case.",
+      "escalation_teams": [],
+      "reasons": [
+        {
+          "level": "human",
+          "code": "missing_ticket",
+          "message": "No matching service ticket was found; an agent must locate or create the customer's case."
+        },
+        {
+          "level": "info",
+          "code": "churn_risk",
+          "message": "Customer mentions cancelling; consider a retention follow-up."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0018",
+    "position": 18,
+    "message_id": "MSG-0018",
+    "thread_id": "THR-7018",
+    "received_at": "2026-12-17T15:20:00+00:00",
+    "sender": {
+      "name": "Tom Becker",
+      "email": "tom.becker@example.org"
+    },
+    "subject": "Still locked out of my account",
+    "body": "Hello, I changed my phone and now I can't get past the two-factor authentication code screen. It's been four days. Please reset my 2FA so I can log in.\n\nTom",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [
+        "repeat_contact"
+      ],
+      "language": "en"
+    },
+    "classification": {
+      "category": "account_access",
+      "category_label": "Account access",
+      "confidence": 0.99,
+      "secondary": [],
+      "scores": {
+        "account_access": 11.0
+      },
+      "signals": [
+        "account_access:locked out / recovery (subject)",
+        "account_access:login (body)",
+        "account_access:password (body)",
+        "account_access:2FA/verification (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "HIGH",
+      "score": 55,
+      "reasons": [
+        "+20 customer cannot use the service",
+        "+15 repeat contact / long wait",
+        "+10 category baseline (account_access)",
+        "+10 matched ticket priority (medium)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10455",
+      "method": "customer_email",
+      "confidence": 0.75,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10455"
+      ],
+      "notes": [
+        "Matched on the customer's only open ticket in a compatible category."
+      ],
+      "ticket": {
+        "ticket_id": "TKT-10455",
+        "customer_name": "Tom Becker",
+        "customer_email": "tom.becker@example.org",
+        "order_id": null,
+        "product": "Brightline Plus Monthly",
+        "category": "account_access",
+        "status": "pending_customer",
+        "priority": "medium",
+        "subject": "Locked out after phone change (2FA)",
+        "created_at": "2026-12-13T18:20:00+00:00",
+        "updated_at": "2026-12-14T08:00:00+00:00",
+        "assigned_team": "account_services",
+        "refund_status": "none",
+        "refund_amount": null,
+        "last_agent_note": "Requested proof of purchase or last invoice number to verify ownership before 2FA reset.",
+        "source_row": 13
+      }
+    },
+    "findings": [
+      {
+        "kind": "missing",
+        "code": "requested_info_outstanding",
+        "message": "TKT-10455 is waiting on the customer for: proof of purchase or last invoice number to verify ownership before 2FA reset. This email does not include it."
+      }
+    ],
+    "suggested_reply": {
+      "subject": "Re: Still locked out of my account",
+      "body": "Hi Tom,\n\nThank you for getting in touch. I'm sorry you're having trouble with your account.\n\nTo protect your account, we need to verify that you own it before we can make any changes to how you sign in.\n\nTo help us move this forward, could you please reply with:\n- proof of purchase or last invoice number\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [
+        "outstanding_request"
+      ],
+      "auto_send": false
+    },
+    "review": {
+      "status": "READY_FOR_REVIEW",
+      "explanation": "No risk factors detected. Draft is ready for a standard agent review before sending.",
+      "escalation_teams": [],
+      "reasons": [
+        {
+          "level": "info",
+          "code": "information_requested",
+          "message": "Draft asks the customer for missing information: TKT-10455 is waiting on the customer for: proof of purchase or last invoice number to verify ownership before 2FA reset. This email does not include it."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0019",
+    "position": 19,
+    "message_id": "MSG-0019",
+    "thread_id": "THR-7019",
+    "received_at": "2026-12-17T15:41:00+00:00",
+    "sender": {
+      "name": "Hugo Fernandes",
+      "email": "hugo.fernandes@example.com"
+    },
+    "subject": "Camera issue",
+    "body": "",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [
+      {
+        "code": "empty_body",
+        "message": "Email body is empty; intent can only be guessed from the subject line.",
+        "severity": "error",
+        "field": "body"
+      }
+    ],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "camera (model not specified)"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "other",
+      "category_label": "Other",
+      "confidence": 0.3,
+      "secondary": [],
+      "scores": {},
+      "signals": [
+        "no category signals matched"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "LOW",
+      "score": 0,
+      "reasons": [
+        "-10 category baseline (other)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": null,
+      "method": "none",
+      "confidence": 0.0,
+      "identity_verified": false,
+      "candidates": [],
+      "notes": [
+        "No tickets found for this customer."
+      ],
+      "ticket": null
+    },
+    "findings": [
+      {
+        "kind": "missing",
+        "code": "missing_description",
+        "message": "The email has no body text describing the problem."
+      }
+    ],
+    "suggested_reply": {
+      "subject": "Re: Camera issue",
+      "body": "Hi Hugo,\n\nThank you for getting in touch. Your message (subject: \"Camera issue\") reached us without any text, so I don't yet have the details of what's happening.\n\nI've passed your message to the right team so they can look at it.\n\nTo help us move this forward, could you please reply with:\n- a short description of the problem, including any error message you see\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [],
+      "auto_send": false
+    },
+    "review": {
+      "status": "NEEDS_HUMAN_REVIEW",
+      "explanation": "Input record is malformed or incomplete: Email body is empty; intent can only be guessed from the subject line. Intent is unclear (classification confidence 30%).",
+      "escalation_teams": [],
+      "reasons": [
+        {
+          "level": "human",
+          "code": "invalid_input",
+          "message": "Input record is malformed or incomplete: Email body is empty; intent can only be guessed from the subject line."
+        },
+        {
+          "level": "human",
+          "code": "low_confidence",
+          "message": "Intent is unclear (classification confidence 30%)."
+        },
+        {
+          "level": "info",
+          "code": "information_requested",
+          "message": "Draft asks the customer for missing information: The email has no body text describing the problem."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0020",
+    "position": 20,
+    "message_id": "MSG-0020",
+    "thread_id": "THR-7020",
+    "received_at": "2026-12-17T16:00:00+00:00",
+    "sender": {
+      "name": "Jason M",
+      "email": "jason.m@@example"
+    },
+    "subject": "billing question",
+    "body": "Why did my monthly price go up? I was paying $7.99 and now it's $9.99.",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [
+      {
+        "code": "invalid_sender_email",
+        "message": "Sender address 'jason.m@@example' is not a valid email address; the customer cannot be identified or matched to tickets by email.",
+        "severity": "error",
+        "field": "from"
+      }
+    ],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [],
+      "invoice_ids": [],
+      "amounts": [
+        "7.99",
+        "9.99"
+      ],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [],
+      "mentioned_emails": [],
+      "plan_mentions": [
+        "monthly"
+      ],
+      "claimed_plan": "monthly",
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "billing",
+      "category_label": "Billing and payments",
+      "confidence": 0.99,
+      "secondary": [],
+      "scores": {
+        "billing": 3.75
+      },
+      "signals": [
+        "billing:billing (subject)",
+        "billing:plan/price (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "LOW",
+      "score": 5,
+      "reasons": [
+        "+5 category baseline (billing)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": null,
+      "method": "none",
+      "confidence": 0.0,
+      "identity_verified": false,
+      "candidates": [],
+      "notes": [
+        "No tickets found for this customer."
+      ],
+      "ticket": null
+    },
+    "findings": [
+      {
+        "kind": "missing",
+        "code": "missing_contact",
+        "message": "No valid customer email address; the customer cannot be identified."
+      }
+    ],
+    "suggested_reply": {
+      "subject": "Re: billing question",
+      "body": "Hi Jason,\n\nThank you for getting in touch about your billing question.\n\nI've passed your question to our billing team so they can review your account and the charges you've described. We'll get back to you once they've checked.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [],
+      "auto_send": false
+    },
+    "review": {
+      "status": "NEEDS_HUMAN_REVIEW",
+      "explanation": "Input record is malformed or incomplete: Sender address 'jason.m@@example' is not a valid email address; the customer cannot be identified or matched to tickets by email. No matching service ticket was found; an agent must locate or create the customer's case.",
+      "escalation_teams": [],
+      "reasons": [
+        {
+          "level": "human",
+          "code": "invalid_input",
+          "message": "Input record is malformed or incomplete: Sender address 'jason.m@@example' is not a valid email address; the customer cannot be identified or matched to tickets by email."
+        },
+        {
+          "level": "human",
+          "code": "missing_ticket",
+          "message": "No matching service ticket was found; an agent must locate or create the customer's case."
+        },
+        {
+          "level": "info",
+          "code": "information_requested",
+          "message": "Draft asks the customer for missing information: No valid customer email address; the customer cannot be identified."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0004-DUP1",
+    "position": 21,
+    "message_id": "MSG-0004",
+    "thread_id": "THR-7004",
+    "received_at": "2026-12-16T07:33:00+00:00",
+    "sender": {
+      "name": "Arjun Nair",
+      "email": "arjun.nair@example.com"
+    },
+    "subject": "Hub offline since firmware update - error E104",
+    "body": "Hi,\n\nSince my Brightline Hub updated to firmware 4.2.1 last night it shows error E104 and all four of my cameras are offline. I've restarted the hub and the router twice. My order was ORD-55912. I rely on these cameras while I'm at work, so I need this working again as soon as possible.\n\nArjun",
+    "attachments": [],
+    "duplicate_of": "MSG-0004",
+    "validation_issues": [
+      {
+        "code": "duplicate_message_id",
+        "message": "message_id MSG-0004 already seen at inbox position 4; identical content (likely re-delivery).",
+        "severity": "warning",
+        "field": "message_id"
+      }
+    ],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [
+        "ORD-55912"
+      ],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [
+        "E104"
+      ],
+      "firmware_versions": [
+        "4.2.1"
+      ],
+      "serial_numbers": [],
+      "products": [
+        "Brightline Hub",
+        "camera (model not specified)"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "technical",
+      "category_label": "Technical problems",
+      "confidence": 0.98,
+      "secondary": [],
+      "scores": {
+        "technical": 16.75,
+        "order_status": 0.5
+      },
+      "signals": [
+        "technical:offline (subject)",
+        "technical:error (subject)",
+        "technical:firmware (subject)",
+        "technical:offline (body)",
+        "technical:error (body)",
+        "technical:firmware (body)",
+        "technical:connectivity (body)",
+        "technical:device behaviour (body)",
+        "order_status:order reference (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "HIGH",
+      "score": 70,
+      "reasons": [
+        "+25 urgency language",
+        "+20 multiple devices offline",
+        "+5 category baseline (technical)",
+        "+20 matched ticket priority (high)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10433",
+      "method": "order_id",
+      "confidence": 0.95,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10433"
+      ],
+      "notes": [],
+      "ticket": {
+        "ticket_id": "TKT-10433",
+        "customer_name": "Arjun Nair",
+        "customer_email": "arjun.nair@example.com",
+        "order_id": "ORD-55912",
+        "product": "Brightline Hub",
+        "category": "technical",
+        "status": "in_progress",
+        "priority": "high",
+        "subject": "Hub offline after firmware 4.2.1",
+        "created_at": "2026-12-16T07:50:00+00:00",
+        "updated_at": "2026-12-17T13:00:00+00:00",
+        "assigned_team": "technical_support",
+        "refund_status": "none",
+        "refund_amount": null,
+        "last_agent_note": "Known issue with firmware 4.2.1 (error E104) under investigation by engineering. No fix date confirmed yet.",
+        "source_row": 9
+      }
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: Hub offline since firmware update - error E104",
+      "body": "Hi Arjun,\n\nThank you for getting in touch. I'm sorry for the trouble, and I understand this is urgent for you.\n\nThank you for including the error code E104 and firmware version 4.2.1. That helps our team a lot.\n\nOur engineering team is aware of an issue that matches what you're seeing and is investigating it. I don't have a confirmed fix date yet.\n\nYour case (TKT-10433) is being worked on by our technical support team. We'll update you as soon as we have news.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [
+        "known_issue",
+        "no_fix_date",
+        "ticket_status"
+      ],
+      "auto_send": false
+    },
+    "review": {
+      "status": "NEEDS_HUMAN_REVIEW",
+      "explanation": "Duplicate of MSG-0004; make sure the customer receives only one reply.",
+      "escalation_teams": [],
+      "reasons": [
+        {
+          "level": "human",
+          "code": "duplicate_message",
+          "message": "Duplicate of MSG-0004; make sure the customer receives only one reply."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0022",
+    "position": 22,
+    "message_id": "MSG-0022",
+    "thread_id": "THR-7022",
+    "received_at": "18/12/2026 9am",
+    "sender": {
+      "name": "Olivia Brown",
+      "email": "olivia.brown@example.org"
+    },
+    "subject": "When will my smart plug ship? ORD-56350",
+    "body": "Hi, I ordered a smart plug (ORD-56350) a couple of days ago. Could you let me know when it will be shipped? Thanks, Olivia",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [
+      {
+        "code": "invalid_timestamp",
+        "message": "received_at value '18/12/2026 9am' is not an ISO-8601 timestamp.",
+        "severity": "warning",
+        "field": "received_at"
+      }
+    ],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [
+        "ORD-56350"
+      ],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "Brightline Smart Plug"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "order_status",
+      "category_label": "Order or service status",
+      "confidence": 0.99,
+      "secondary": [],
+      "scores": {
+        "order_status": 6.25
+      },
+      "signals": [
+        "order_status:order reference (subject)",
+        "order_status:delivery (subject)",
+        "order_status:order reference (body)",
+        "order_status:delivery (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "LOW",
+      "score": 5,
+      "reasons": [
+        "+5 category baseline (order_status)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10535",
+      "method": "order_id",
+      "confidence": 0.95,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10535"
+      ],
+      "notes": [],
+      "ticket": {
+        "ticket_id": "TKT-10535",
+        "customer_name": "Olivia Brown",
+        "customer_email": "olivia.brown@example.org",
+        "order_id": "ORD-56350",
+        "product": "Brightline Smart Plug",
+        "category": "order_status",
+        "status": "in_progress",
+        "priority": "low",
+        "subject": "Delivery date question",
+        "created_at": "2026-12-16T10:00:00+00:00",
+        "updated_at": "2026-12-16T10:05:00+00:00",
+        "assigned_team": "logistics",
+        "refund_status": "none",
+        "refund_amount": null,
+        "last_agent_note": "Order packed; awaiting carrier collection.",
+        "source_row": 32
+      }
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: When will my smart plug ship? ORD-56350",
+      "body": "Hi Olivia,\n\nThank you for getting in touch about your order.\n\nOur records show your order has been packed and is waiting to be collected by the carrier. I don't have a confirmed shipping date yet.\n\nYour case (TKT-10535) is being worked on by our logistics team. We'll update you as soon as we have more information.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [
+        "packed_awaiting_carrier",
+        "ticket_status"
+      ],
+      "auto_send": false
+    },
+    "review": {
+      "status": "READY_FOR_REVIEW",
+      "explanation": "No risk factors detected. Draft is ready for a standard agent review before sending.",
+      "escalation_teams": [],
+      "reasons": []
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "INVALID-0023",
+    "position": 23,
+    "message_id": null,
+    "thread_id": null,
+    "received_at": null,
+    "sender": {
+      "name": null,
+      "email": null
+    },
+    "subject": "",
+    "body": "",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [
+      {
+        "code": "invalid_record",
+        "message": "Inbox entry #23 is not an email object (found NoneType).",
+        "severity": "error",
+        "field": null
+      }
+    ],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "other",
+      "category_label": "Other",
+      "confidence": 0.3,
+      "secondary": [],
+      "scores": {},
+      "signals": [
+        "no category signals matched"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "LOW",
+      "score": 0,
+      "reasons": [
+        "-10 category baseline (other)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": null,
+      "method": "none",
+      "confidence": 0.0,
+      "identity_verified": false,
+      "candidates": [],
+      "notes": [
+        "No valid sender address to match on."
+      ],
+      "ticket": null
+    },
+    "findings": [
+      {
+        "kind": "missing",
+        "code": "missing_description",
+        "message": "The email has no body text describing the problem."
+      },
+      {
+        "kind": "missing",
+        "code": "missing_contact",
+        "message": "No valid customer email address; the customer cannot be identified."
+      }
+    ],
+    "suggested_reply": {
+      "subject": "",
+      "body": "",
+      "generator": "template",
+      "reply_recommended": false,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [],
+      "auto_send": false
+    },
+    "review": {
+      "status": "NEEDS_HUMAN_REVIEW",
+      "explanation": "Input record is malformed or incomplete: Inbox entry #23 is not an email object (found NoneType). Intent is unclear (classification confidence 30%).",
+      "escalation_teams": [],
+      "reasons": [
+        {
+          "level": "human",
+          "code": "invalid_input",
+          "message": "Input record is malformed or incomplete: Inbox entry #23 is not an email object (found NoneType)."
+        },
+        {
+          "level": "human",
+          "code": "low_confidence",
+          "message": "Intent is unclear (classification confidence 30%)."
+        },
+        {
+          "level": "info",
+          "code": "no_reply",
+          "message": "No reply recommended (promotional or unsolicited message)."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0024",
+    "position": 24,
+    "message_id": "MSG-0024",
+    "thread_id": "THR-7024",
+    "received_at": "2026-12-17T16:45:00+00:00",
+    "sender": {
+      "name": "Lucas Silva",
+      "email": "lucas.silva@example.com"
+    },
+    "subject": "Any update?",
+    "body": "Hi, just checking if there's any update on my case. Thanks, Lucas",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "general_enquiry",
+      "category_label": "General enquiries",
+      "confidence": 0.99,
+      "secondary": [],
+      "scores": {
+        "general_enquiry": 3.75
+      },
+      "signals": [
+        "general_enquiry:status check (subject)",
+        "general_enquiry:status check (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "LOW",
+      "score": 0,
+      "reasons": []
+    },
+    "ticket_match": {
+      "ticket_id": null,
+      "method": "none",
+      "confidence": 0.0,
+      "identity_verified": false,
+      "candidates": [
+        "TKT-10460",
+        "TKT-10461"
+      ],
+      "notes": [
+        "Customer has several open tickets that could fit; a human must pick the right one."
+      ],
+      "ticket": null
+    },
+    "findings": [
+      {
+        "kind": "conflict",
+        "code": "ambiguous_ticket_match",
+        "message": "Several open tickets could match this email: TKT-10460, TKT-10461"
+      }
+    ],
+    "suggested_reply": {
+      "subject": "Re: Any update?",
+      "body": "Hi Lucas,\n\nThank you for getting in touch.\n\nI can see more than one open case on your account. Could you let me know which issue you'd like an update on, so I can give you the right information?\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [],
+      "auto_send": false
+    },
+    "review": {
+      "status": "NEEDS_HUMAN_REVIEW",
+      "explanation": "Several open tickets could match; an agent must choose the right one.",
+      "escalation_teams": [],
+      "reasons": [
+        {
+          "level": "human",
+          "code": "ambiguous_ticket_match",
+          "message": "Several open tickets could match; an agent must choose the right one."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0025",
+    "position": 25,
+    "message_id": "MSG-0025",
+    "thread_id": "THR-7025",
+    "received_at": "2026-12-17T17:02:00+00:00",
+    "sender": {
+      "name": "Hannah Lee",
+      "email": "hannah.lee@example.net"
+    },
+    "subject": "Re: Plugs not pairing - thank you!",
+    "body": "Hi,\n\nJust to let you know the factory reset worked and all four plugs are now paired and working in the app. Thanks for your help!\n\nHannah",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "Brightline Smart Plug"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [
+        "confirms_resolved"
+      ],
+      "language": "en"
+    },
+    "classification": {
+      "category": "technical",
+      "category_label": "Technical problems",
+      "confidence": 0.99,
+      "secondary": [],
+      "scores": {
+        "technical": 3.75
+      },
+      "signals": [
+        "technical:device behaviour (subject)",
+        "technical:device behaviour (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "positive",
+      "signals": []
+    },
+    "priority": {
+      "priority": "LOW",
+      "score": 0,
+      "reasons": [
+        "-5 positive sentiment",
+        "+5 category baseline (technical)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10412",
+      "method": "customer_email",
+      "confidence": 0.6,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10412"
+      ],
+      "notes": [
+        "Matched on a resolved ticket for this customer in a compatible category."
+      ],
+      "ticket": {
+        "ticket_id": "TKT-10412",
+        "customer_name": "Hannah Lee",
+        "customer_email": "hannah.lee@example.net",
+        "order_id": "ORD-55511",
+        "product": "Brightline Smart Plug (4-pack)",
+        "category": "technical",
+        "status": "resolved",
+        "priority": "low",
+        "subject": "Plugs not pairing with app",
+        "created_at": "2026-12-05T09:40:00+00:00",
+        "updated_at": "2026-12-15T10:10:00+00:00",
+        "assigned_team": "technical_support",
+        "refund_status": "none",
+        "refund_amount": null,
+        "last_agent_note": "Guided customer through factory reset. Awaiting customer confirmation that pairing works.",
+        "source_row": 6
+      }
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: Plugs not pairing - thank you!",
+      "body": "Hi Hannah,\n\nThank you for the update.\n\nI'm glad everything is working now. If anything changes, just reply to this email and we'll pick it up.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [
+        "resolution_confirmed_by_customer"
+      ],
+      "auto_send": false
+    },
+    "review": {
+      "status": "READY_FOR_REVIEW",
+      "explanation": "No risk factors detected. Draft is ready for a standard agent review before sending.",
+      "escalation_teams": [],
+      "reasons": []
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0026",
+    "position": 26,
+    "message_id": "MSG-0026",
+    "thread_id": "THR-7026",
+    "received_at": "2026-12-17T17:30:00+00:00",
+    "sender": {
+      "name": "Growth Partners",
+      "email": "outreach@growthpartners-seo.example"
+    },
+    "subject": "Boost your website traffic by 300%",
+    "body": "Dear Website Owner,\n\nWe are a leading SEO agency offering guaranteed first-page rankings. Reply to this email for a free audit and special pricing this month only. Unsubscribe by replying STOP.\n\nBest,\nGrowth Partners",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "other",
+      "category_label": "Other",
+      "confidence": 0.95,
+      "secondary": [],
+      "scores": {},
+      "signals": [
+        "other:promotional / unsolicited marketing"
+      ],
+      "is_promotional": true
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "LOW",
+      "score": 0,
+      "reasons": [
+        "Promotional / unsolicited message"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": null,
+      "method": "none",
+      "confidence": 0.0,
+      "identity_verified": false,
+      "candidates": [],
+      "notes": [
+        "No tickets found for this customer."
+      ],
+      "ticket": null
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "",
+      "body": "",
+      "generator": "template",
+      "reply_recommended": false,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [
+        "promotional_message"
+      ],
+      "auto_send": false
+    },
+    "review": {
+      "status": "READY_FOR_REVIEW",
+      "explanation": "No risk factors detected. Draft is ready for a standard agent review before sending.",
+      "escalation_teams": [],
+      "reasons": [
+        {
+          "level": "info",
+          "code": "no_reply",
+          "message": "No reply recommended (promotional or unsolicited message)."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0027",
+    "position": 27,
+    "message_id": "MSG-0027",
+    "thread_id": "THR-7027",
+    "received_at": "2026-12-17T18:05:00+00:00",
+    "sender": {
+      "name": "Nina Patel",
+      "email": "nina.patel@example.com"
+    },
+    "subject": "Suspicious email pretending to be Brightline?",
+    "body": "Hi, I received an email that says it's from Brightline asking me to confirm my card details via a link because my subscription 'failed'. The sender address looked odd. Is this a phishing email? I haven't clicked the link.\n\nNina",
+    "attachments": [
+      "suspicious-email-screenshot.png"
+    ],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "Brightline Plus"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "account_access",
+      "category_label": "Account access",
+      "confidence": 0.92,
+      "secondary": [],
+      "scores": {
+        "account_access": 7.5,
+        "billing": 1.0
+      },
+      "signals": [
+        "account_access:account security (subject)",
+        "billing:subscription (body)",
+        "account_access:account security (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [
+        "security"
+      ],
+      "sentiment": "neutral",
+      "signals": [
+        {
+          "flag": "security",
+          "weight": 60,
+          "evidence": "Suspicious email pretending to be Brightline?..."
+        }
+      ]
+    },
+    "priority": {
+      "priority": "HIGH",
+      "score": 70,
+      "reasons": [
+        "+60 security concern",
+        "+10 category baseline (account_access)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": null,
+      "method": "none",
+      "confidence": 0.0,
+      "identity_verified": false,
+      "candidates": [],
+      "notes": [
+        "No tickets found for this customer."
+      ],
+      "ticket": null
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: Suspicious email pretending to be Brightline?",
+      "body": "Hi Nina,\n\nThank you for reporting this to us, and well done for checking before clicking anything.\n\nPlease don't click any links or enter card or login details from that message. I've passed your report to our security team so they can investigate it. If you want to check your account, please sign in through the Brightline app directly rather than through a link in an email.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [],
+      "auto_send": false
+    },
+    "review": {
+      "status": "ESCALATE",
+      "explanation": "Security concern (possible account compromise or phishing). No matching service ticket was found; an agent must locate or create the customer's case.",
+      "escalation_teams": [
+        "Trust & Safety"
+      ],
+      "reasons": [
+        {
+          "level": "escalate",
+          "code": "risk_security",
+          "message": "Security concern (possible account compromise or phishing)."
+        },
+        {
+          "level": "human",
+          "code": "missing_ticket",
+          "message": "No matching service ticket was found; an agent must locate or create the customer's case."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0028",
+    "position": 28,
+    "message_id": "MSG-0028",
+    "thread_id": "THR-7028",
+    "received_at": "2026-12-17T18:30:00+00:00",
+    "sender": {
+      "name": "Noah Williams",
+      "email": "noah.williams@example.net"
+    },
+    "subject": "Thermostat schedule problem - ORD-55990",
+    "body": "Hello,\n\nMy thermostat (ORD-55990) is still ignoring the heating schedule - it stays at 21 degrees overnight even though the schedule says 17. Firmware is 3.8.0. Is there any progress on this?\n\nNoah",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [
+        "ORD-55990"
+      ],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [
+        "3.8.0"
+      ],
+      "serial_numbers": [],
+      "products": [
+        "Brightline Thermostat"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [
+        "claims_not_resolved"
+      ],
+      "language": "en"
+    },
+    "classification": {
+      "category": "technical",
+      "category_label": "Technical problems",
+      "confidence": 0.88,
+      "secondary": [],
+      "scores": {
+        "technical": 5.25,
+        "order_status": 1.25
+      },
+      "signals": [
+        "technical:feature fault (subject)",
+        "order_status:order reference (subject)",
+        "technical:firmware (body)",
+        "technical:feature fault (body)",
+        "order_status:order reference (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "MEDIUM",
+      "score": 35,
+      "reasons": [
+        "+10 customer says issue persists",
+        "+5 category baseline (technical)",
+        "+10 matched ticket priority (medium)",
+        "+10 ticket open for 9 days"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10470",
+      "method": "order_id",
+      "confidence": 0.95,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10470"
+      ],
+      "notes": [],
+      "ticket": {
+        "ticket_id": "TKT-10470",
+        "customer_name": "Noah Williams",
+        "customer_email": "noah.williams@example.net",
+        "order_id": "ORD-55990",
+        "product": "Brightline Thermostat",
+        "category": "technical",
+        "status": "open",
+        "priority": "medium",
+        "subject": "Thermostat ignores heating schedule",
+        "created_at": "2026-12-09T07:00:00+00:00",
+        "updated_at": "2026-12-15T12:00:00+00:00",
+        "assigned_team": "technical_support",
+        "refund_status": "none",
+        "refund_amount": null,
+        "last_agent_note": "Collected diagnostic logs; escalated to tier 2 for analysis.",
+        "source_row": 17
+      }
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: Thermostat schedule problem - ORD-55990",
+      "body": "Hi Noah,\n\nThank you for getting in touch, and I'm sorry for the trouble with your device.\n\nThank you for including the firmware version 3.8.0. That helps our team a lot.\n\nYour case (TKT-10470) is open with our technical support team. It has been escalated to our specialist (tier 2) team. We'll update you as soon as we have news.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [
+        "ticket_status",
+        "escalated_specialist"
+      ],
+      "auto_send": false
+    },
+    "review": {
+      "status": "READY_FOR_REVIEW",
+      "explanation": "No risk factors detected. Draft is ready for a standard agent review before sending.",
+      "escalation_teams": [],
+      "reasons": []
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0029",
+    "position": 29,
+    "message_id": "MSG-0029",
+    "thread_id": "THR-7029",
+    "received_at": "2026-12-17T19:00:00+00:00",
+    "sender": {
+      "name": "Chloe Martin",
+      "email": "chloe.martin@example.org"
+    },
+    "subject": "Why was I charged $99.99?",
+    "body": "Hi,\n\nI'm on the monthly plan at $9.99 but yesterday I was charged $99.99. I never signed up for an annual plan. Please explain this charge.\n\nChloe Martin",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [],
+      "invoice_ids": [],
+      "amounts": [
+        "99.99",
+        "9.99"
+      ],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [],
+      "mentioned_emails": [],
+      "plan_mentions": [
+        "monthly",
+        "annual"
+      ],
+      "claimed_plan": "monthly",
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "billing",
+      "category_label": "Billing and payments",
+      "confidence": 0.99,
+      "secondary": [],
+      "scores": {
+        "billing": 6.5
+      },
+      "signals": [
+        "billing:charge (subject)",
+        "billing:charge (body)",
+        "billing:plan/price (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "MEDIUM",
+      "score": 30,
+      "reasons": [
+        "+15 disputed or unexpected charge",
+        "+5 category baseline (billing)",
+        "+10 matched ticket priority (medium)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10475",
+      "method": "customer_email",
+      "confidence": 0.75,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10475"
+      ],
+      "notes": [
+        "Matched on the customer's only open ticket in a compatible category."
+      ],
+      "ticket": {
+        "ticket_id": "TKT-10475",
+        "customer_name": "Chloe Martin",
+        "customer_email": "chloe.martin@example.org",
+        "order_id": null,
+        "product": "Brightline Plus Annual",
+        "category": "billing",
+        "status": "open",
+        "priority": "medium",
+        "subject": "Unexpected $99.99 charge",
+        "created_at": "2026-12-16T13:10:00+00:00",
+        "updated_at": "2026-12-16T13:10:00+00:00",
+        "assigned_team": "billing",
+        "refund_status": "none",
+        "refund_amount": null,
+        "last_agent_note": "Account shows the annual plan auto-renewed on 2026-12-16 at $99.99.",
+        "source_row": 18
+      }
+    },
+    "findings": [
+      {
+        "kind": "conflict",
+        "code": "plan_mismatch",
+        "message": "Customer says they are on a monthly plan; TKT-10475 records 'Brightline Plus Annual'."
+      }
+    ],
+    "suggested_reply": {
+      "subject": "Re: Why was I charged $99.99?",
+      "body": "Hi Chloe,\n\nThank you for getting in touch about your billing question.\n\nOur records show the subscription on your account as Brightline Plus Annual, which doesn't match what you've described. I've asked our billing team to check your plan history and the charge before we confirm anything further.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [
+        "ticket_plan"
+      ],
+      "auto_send": false
+    },
+    "review": {
+      "status": "NEEDS_HUMAN_REVIEW",
+      "explanation": "Plan described by the customer differs from the plan on record.",
+      "escalation_teams": [],
+      "reasons": [
+        {
+          "level": "human",
+          "code": "plan_mismatch",
+          "message": "Plan described by the customer differs from the plan on record."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0030",
+    "position": 30,
+    "message_id": "MSG-0030",
+    "thread_id": "THR-7030",
+    "received_at": "2026-12-17T19:20:00+00:00",
+    "sender": {
+      "name": "Ben Carter",
+      "email": "ben.carter@example.com"
+    },
+    "subject": "Refund status for ORD-56044",
+    "body": "Hi, I returned two unopened smart plugs (ORD-56044). Can you tell me the status of my refund? Thanks, Ben",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [
+        "ORD-56044"
+      ],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "Brightline Smart Plug"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "refund",
+      "category_label": "Refund requests",
+      "confidence": 0.92,
+      "secondary": [],
+      "scores": {
+        "refund": 8.5,
+        "order_status": 1.25
+      },
+      "signals": [
+        "refund:refund (subject)",
+        "order_status:order reference (subject)",
+        "refund:refund (body)",
+        "refund:return (body)",
+        "order_status:order reference (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "MEDIUM",
+      "score": 15,
+      "reasons": [
+        "+5 category baseline (refund)",
+        "+10 ticket open for 10 days"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10480",
+      "method": "order_id",
+      "confidence": 0.95,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10480"
+      ],
+      "notes": [],
+      "ticket": {
+        "ticket_id": "TKT-10480",
+        "customer_name": "Ben Carter",
+        "customer_email": "ben.carter@example.com",
+        "order_id": "ORD-56044",
+        "product": "Brightline Smart Plug (2-pack)",
+        "category": "refund",
+        "status": "in_progress",
+        "priority": "low",
+        "subject": "Refund for unopened plugs",
+        "created_at": "2026-12-08T10:00:00+00:00",
+        "updated_at": "2026-12-16T15:00:00+00:00",
+        "assigned_team": "billing",
+        "refund_status": "approved",
+        "refund_amount": "59.99",
+        "last_agent_note": "Refund of $59.99 approved on 2026-12-16; pending processing by payments.",
+        "source_row": 19
+      }
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: Refund status for ORD-56044",
+      "body": "Hi Ben,\n\nThank you for getting in touch about your refund.\n\nYour refund of $59.99 has been approved and is waiting to be processed by our payments team. I don't have an exact processing date yet, but we'll let you know once it has been processed.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [
+        "refund_approved"
+      ],
+      "auto_send": false
+    },
+    "review": {
+      "status": "READY_FOR_REVIEW",
+      "explanation": "No risk factors detected. Draft is ready for a standard agent review before sending.",
+      "escalation_teams": [],
+      "reasons": []
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0031",
+    "position": 31,
+    "message_id": "MSG-0031",
+    "thread_id": "THR-7031",
+    "received_at": "2026-12-17T20:00:00+00:00",
+    "sender": {
+      "name": "Omar Haddad",
+      "email": "omar.haddad@example.org"
+    },
+    "subject": "GDPR data deletion request",
+    "body": "To whom it may concern,\n\nUnder Article 17 of the GDPR I request the erasure of all personal data you hold about me, including any camera recordings stored in your cloud. Please confirm receipt of this request and the date by which it will be completed.\n\nOmar Haddad",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "camera (model not specified)"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "other",
+      "category_label": "Other",
+      "confidence": 0.89,
+      "secondary": [],
+      "scores": {
+        "other": 7.5,
+        "technical": 1.5
+      },
+      "signals": [
+        "other:data protection request (subject)",
+        "technical:feature fault (body)",
+        "other:data protection request (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [
+        "privacy_request"
+      ],
+      "sentiment": "neutral",
+      "signals": [
+        {
+          "flag": "privacy_request",
+          "weight": 50,
+          "evidence": "GDPR data deletion request To whom..."
+        }
+      ]
+    },
+    "priority": {
+      "priority": "HIGH",
+      "score": 40,
+      "reasons": [
+        "+50 data-protection request with statutory deadline",
+        "-10 category baseline (other)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": null,
+      "method": "none",
+      "confidence": 0.0,
+      "identity_verified": false,
+      "candidates": [],
+      "notes": [
+        "No tickets found for this customer."
+      ],
+      "ticket": null
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: GDPR data deletion request",
+      "body": "Hi Omar,\n\nThank you for your message.\n\nThis email confirms that we have received your request. I've passed it to our privacy team, who handle data-protection requests, and they will respond to you about the next steps.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [],
+      "auto_send": false
+    },
+    "review": {
+      "status": "ESCALATE",
+      "explanation": "Data-protection request with a statutory response deadline.",
+      "escalation_teams": [
+        "Privacy Office"
+      ],
+      "reasons": [
+        {
+          "level": "escalate",
+          "code": "risk_privacy_request",
+          "message": "Data-protection request with a statutory response deadline."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0032",
+    "position": 32,
+    "message_id": "MSG-0032",
+    "thread_id": "THR-7032",
+    "received_at": "2026-12-17T20:30:00+00:00",
+    "sender": {
+      "name": "Isabella Rossi",
+      "email": "isabella.rossi@example.com"
+    },
+    "subject": "Complaint about the agent I spoke to",
+    "body": "I spoke to one of your agents on the phone on Monday about my doorbell chime and he was extremely rude and hung up on me. I want to make a formal complaint and speak to a manager. The doorbell still doesn't ring inside the house.\n\nIsabella Rossi",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "Brightline Doorbell Pro"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [
+        "claims_not_resolved"
+      ],
+      "language": "en"
+    },
+    "classification": {
+      "category": "complaint",
+      "category_label": "Complaints",
+      "confidence": 0.92,
+      "secondary": [
+        "technical"
+      ],
+      "scores": {
+        "complaint": 10.0,
+        "technical": 1.5
+      },
+      "signals": [
+        "complaint:explicit complaint (subject)",
+        "technical:feature fault (body)",
+        "complaint:explicit complaint (body)",
+        "complaint:service failure (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [
+        "staff_complaint"
+      ],
+      "sentiment": "negative",
+      "signals": [
+        {
+          "flag": "staff_complaint",
+          "weight": 25,
+          "evidence": "...ll chime and he was extremely rude and hung up on me. I want to..."
+        }
+      ]
+    },
+    "priority": {
+      "priority": "HIGH",
+      "score": 70,
+      "reasons": [
+        "+25 complaint about staff",
+        "+10 customer says issue persists",
+        "+10 negative sentiment",
+        "+15 category baseline (complaint)",
+        "+10 matched ticket priority (medium)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10485",
+      "method": "customer_email",
+      "confidence": 0.75,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10485"
+      ],
+      "notes": [
+        "Matched on the customer's only open ticket in a compatible category."
+      ],
+      "ticket": {
+        "ticket_id": "TKT-10485",
+        "customer_name": "Isabella Rossi",
+        "customer_email": "isabella.rossi@example.com",
+        "order_id": "ORD-56077",
+        "product": "Brightline Doorbell Pro",
+        "category": "technical",
+        "status": "open",
+        "priority": "medium",
+        "subject": "Doorbell chime not ringing",
+        "created_at": "2026-12-12T09:00:00+00:00",
+        "updated_at": "2026-12-15T16:30:00+00:00",
+        "assigned_team": "technical_support",
+        "refund_status": "none",
+        "refund_amount": null,
+        "last_agent_note": "Phone call with customer on 2026-12-15; troubleshooting incomplete.",
+        "source_row": 20
+      }
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: Complaint about the agent I spoke to",
+      "body": "Hi Isabella,\n\nI'm sorry for the frustration this has caused, and I understand why you're unhappy with how this has gone so far.\n\nI've passed your complaint to a team lead, who will review what happened and follow up with you personally.\n\nYour case (TKT-10485) is open with our technical support team.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [
+        "ticket_status"
+      ],
+      "auto_send": false
+    },
+    "review": {
+      "status": "ESCALATE",
+      "explanation": "Complaint about a staff member or request for a manager.",
+      "escalation_teams": [
+        "Support Team Lead"
+      ],
+      "reasons": [
+        {
+          "level": "escalate",
+          "code": "risk_staff_complaint",
+          "message": "Complaint about a staff member or request for a manager."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0033",
+    "position": 33,
+    "message_id": "MSG-0033",
+    "thread_id": "THR-7033",
+    "received_at": "2026-12-17T21:00:00+00:00",
+    "sender": {
+      "name": "Ethan Clarke",
+      "email": "ethan.clarke@example.net"
+    },
+    "subject": "Two weeks and still no fix",
+    "body": "My Cam 2 has been losing cloud recordings for two weeks and nobody has replied to me. This is ridiculous. If I don't hear back today I'm going to post about this on Twitter and leave 1-star reviews everywhere. I'm also considering cancelling my subscription.\n\nEthan",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "Brightline Cam 2",
+        "Brightline Plus"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [
+        "repeat_contact"
+      ],
+      "language": "en"
+    },
+    "classification": {
+      "category": "complaint",
+      "category_label": "Complaints",
+      "confidence": 0.85,
+      "secondary": [
+        "technical",
+        "billing"
+      ],
+      "scores": {
+        "complaint": 8.25,
+        "technical": 1.5,
+        "billing": 1.0
+      },
+      "signals": [
+        "complaint:unresolved failure (subject)",
+        "billing:subscription (body)",
+        "technical:feature fault (body)",
+        "complaint:strong dissatisfaction (body)",
+        "complaint:public dissatisfaction (body)",
+        "complaint:unresolved failure (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [
+        "reputational",
+        "churn_risk"
+      ],
+      "sentiment": "negative",
+      "signals": [
+        {
+          "flag": "reputational",
+          "weight": 40,
+          "evidence": "...m going to post about this on Twitter and leave 1-star reviews ever..."
+        },
+        {
+          "flag": "churn_risk",
+          "weight": 15,
+          "evidence": "...reviews everywhere. I'm also considering cancelling my subscription.  Ethan"
+        }
+      ]
+    },
+    "priority": {
+      "priority": "URGENT",
+      "score": 140,
+      "reasons": [
+        "+40 public / reputational threat",
+        "+15 cancellation / churn risk",
+        "+25 urgency language",
+        "+15 repeat contact / long wait",
+        "+10 negative sentiment",
+        "+15 category baseline (complaint)",
+        "+10 matched ticket priority (medium)",
+        "+10 ticket open for 14 days"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10486",
+      "method": "customer_email",
+      "confidence": 0.75,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10486"
+      ],
+      "notes": [
+        "Matched on the customer's only open ticket in a compatible category."
+      ],
+      "ticket": {
+        "ticket_id": "TKT-10486",
+        "customer_name": "Ethan Clarke",
+        "customer_email": "ethan.clarke@example.net",
+        "order_id": "ORD-56090",
+        "product": "Brightline Cam 2",
+        "category": "technical",
+        "status": "open",
+        "priority": "medium",
+        "subject": "Cameras losing cloud recordings",
+        "created_at": "2026-12-03T19:00:00+00:00",
+        "updated_at": "2026-12-08T11:00:00+00:00",
+        "assigned_team": "technical_support",
+        "refund_status": "none",
+        "refund_amount": null,
+        "last_agent_note": "Requested account diagnostics consent; no response logged.",
+        "source_row": 21
+      }
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: Two weeks and still no fix",
+      "body": "Hi Ethan,\n\nI'm sorry for the frustration this has caused, and I understand why you're unhappy with how this has gone so far.\n\nI've escalated your case to a team lead so it gets the attention it should have had already, and they will follow up with you.\n\nYour case (TKT-10486) is open with our technical support team.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [
+        "ticket_status"
+      ],
+      "auto_send": false
+    },
+    "review": {
+      "status": "ESCALATE",
+      "explanation": "Customer threatens public reviews or social media escalation.",
+      "escalation_teams": [
+        "Customer Relations"
+      ],
+      "reasons": [
+        {
+          "level": "escalate",
+          "code": "risk_reputational",
+          "message": "Customer threatens public reviews or social media escalation."
+        },
+        {
+          "level": "info",
+          "code": "churn_risk",
+          "message": "Customer mentions cancelling; consider a retention follow-up."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0034",
+    "position": 34,
+    "message_id": "MSG-0034",
+    "thread_id": "THR-7034",
+    "received_at": "2026-12-17T21:30:00+00:00",
+    "sender": {
+      "name": "Mei Chen",
+      "email": "mei.chen@example.com"
+    },
+    "subject": "Wrong item - photo of packing slip attached (ORD-56301)",
+    "body": "Hi,\n\nAs requested, I've attached a photo of the packing slip for ORD-56301. I ordered the Doorbell Pro but received a Cam 2. What do I need to do next?\n\nMei",
+    "attachments": [
+      "packing-slip.jpg"
+    ],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [
+        "ORD-56301"
+      ],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "Brightline Cam 2",
+        "Brightline Doorbell Pro"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [
+        "provides_requested_info"
+      ],
+      "language": "en"
+    },
+    "classification": {
+      "category": "order_status",
+      "category_label": "Order or service status",
+      "confidence": 0.99,
+      "secondary": [],
+      "scores": {
+        "order_status": 8.75
+      },
+      "signals": [
+        "order_status:order reference (subject)",
+        "order_status:wrong item (subject)",
+        "order_status:order reference (body)",
+        "order_status:wrong item (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "MEDIUM",
+      "score": 15,
+      "reasons": [
+        "+5 category baseline (order_status)",
+        "+10 matched ticket priority (medium)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10490",
+      "method": "order_id",
+      "confidence": 0.95,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10490"
+      ],
+      "notes": [],
+      "ticket": {
+        "ticket_id": "TKT-10490",
+        "customer_name": "Mei Chen",
+        "customer_email": "mei.chen@example.com",
+        "order_id": "ORD-56301",
+        "product": "Brightline Doorbell Pro",
+        "category": "order_status",
+        "status": "open",
+        "priority": "medium",
+        "subject": "Wrong item received",
+        "created_at": "2026-12-16T12:00:00+00:00",
+        "updated_at": "2026-12-16T12:00:00+00:00",
+        "assigned_team": "logistics",
+        "refund_status": "none",
+        "refund_amount": null,
+        "last_agent_note": "Customer reports receiving Cam 2 instead of Doorbell Pro. Awaiting photo of packing slip.",
+        "source_row": 22
+      }
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: Wrong item - photo of packing slip attached (ORD-56301)",
+      "body": "Hi Mei,\n\nThank you for getting in touch about your order.\n\nThank you for sending the photo. I've passed it to our logistics team with your case (TKT-10490), and they will review it and confirm the next steps.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [
+        "customer_supplied_requested_info"
+      ],
+      "auto_send": false
+    },
+    "review": {
+      "status": "READY_FOR_REVIEW",
+      "explanation": "No risk factors detected. Draft is ready for a standard agent review before sending.",
+      "escalation_teams": [],
+      "reasons": []
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0035",
+    "position": 35,
+    "message_id": "MSG-0035",
+    "thread_id": "THR-7035",
+    "received_at": "2026-12-17T22:00:00+00:00",
+    "sender": {
+      "name": "J. Novak",
+      "email": "j.novak@workmail.example"
+    },
+    "subject": "Camera rebooting - ORD-56180",
+    "body": "Hi, my Cam 2 from order ORD-56180 keeps rebooting every few minutes. Serial number is C2-88341. Writing from my work email. Can you help?\n\nJ. Novak",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [
+        "ORD-56180"
+      ],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [
+        "C2-88341"
+      ],
+      "products": [
+        "Brightline Cam 2"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "technical",
+      "category_label": "Technical problems",
+      "confidence": 0.84,
+      "secondary": [],
+      "scores": {
+        "technical": 3.75,
+        "order_status": 1.25
+      },
+      "signals": [
+        "technical:device behaviour (subject)",
+        "order_status:order reference (subject)",
+        "technical:device behaviour (body)",
+        "order_status:order reference (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "LOW",
+      "score": 5,
+      "reasons": [
+        "+5 category baseline (technical)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10506",
+      "method": "order_id",
+      "confidence": 0.5,
+      "identity_verified": false,
+      "candidates": [
+        "TKT-10506"
+      ],
+      "notes": [
+        "Order ORD-56180 belongs to ticket TKT-10506, but the sender j.novak@workmail.example is not the customer on record."
+      ],
+      "ticket": {
+        "ticket_id": "TKT-10506",
+        "customer_name": "Julia Novak",
+        "customer_email": "julia.novak@example.com",
+        "order_id": "ORD-56180",
+        "product": "Brightline Cam 2",
+        "category": "technical",
+        "status": "open",
+        "priority": "medium",
+        "subject": "Camera keeps rebooting",
+        "created_at": "2026-12-14T10:00:00+00:00",
+        "updated_at": "2026-12-15T10:00:00+00:00",
+        "assigned_team": "technical_support",
+        "refund_status": "none",
+        "refund_amount": null,
+        "last_agent_note": "Requested camera serial number.",
+        "source_row": 26
+      }
+    },
+    "findings": [
+      {
+        "kind": "conflict",
+        "code": "identity_mismatch",
+        "message": "Sender j.novak@workmail.example does not match the customer email on TKT-10506. Verify identity before sharing any ticket details."
+      }
+    ],
+    "suggested_reply": {
+      "subject": "Re: Camera rebooting - ORD-56180",
+      "body": "Hello,\n\nThank you for getting in touch, and I'm sorry for the trouble with your device.\n\nFor your security, we can only share case details about ORD-56180 with the email address registered to that account. Please reply from the email address you used when you placed the order or opened the case, so that we can confirm it's you. If you no longer have access to that address, let us know and our team will help you verify your identity another way.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [],
+      "auto_send": false
+    },
+    "review": {
+      "status": "NEEDS_HUMAN_REVIEW",
+      "explanation": "Sender is not the customer on the referenced ticket; verify identity before sharing details.",
+      "escalation_teams": [],
+      "reasons": [
+        {
+          "level": "human",
+          "code": "identity_mismatch",
+          "message": "Sender is not the customer on the referenced ticket; verify identity before sharing details."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0036",
+    "position": 36,
+    "message_id": "MSG-0036",
+    "thread_id": "THR-7036",
+    "received_at": "2026-12-18T07:10:00+00:00",
+    "sender": {
+      "name": "Kevin O'Brien",
+      "email": "kevin.obrien@example.org"
+    },
+    "subject": "Changing my account email",
+    "body": "Hi, I want to change the email address on my Brightline account to my new address. I haven't received any verification email yet. What should I do?\n\nKevin",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "account_access",
+      "category_label": "Account access",
+      "confidence": 0.99,
+      "secondary": [],
+      "scores": {
+        "account_access": 8.25
+      },
+      "signals": [
+        "account_access:account email (subject)",
+        "account_access:2FA/verification (body)",
+        "account_access:account email (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "LOW",
+      "score": 10,
+      "reasons": [
+        "+10 category baseline (account_access)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10495",
+      "method": "customer_email",
+      "confidence": 0.75,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10495"
+      ],
+      "notes": [
+        "Matched on the customer's only open ticket in a compatible category."
+      ],
+      "ticket": {
+        "ticket_id": "TKT-10495",
+        "customer_name": "Kevin O'Brien",
+        "customer_email": "kevin.obrien@example.org",
+        "order_id": null,
+        "product": "Brightline Plus Monthly",
+        "category": "account_access",
+        "status": "open",
+        "priority": "low",
+        "subject": "Change account email address",
+        "created_at": "2026-12-15T17:45:00+00:00",
+        "updated_at": "2026-12-15T17:50:00+00:00",
+        "assigned_team": "account_services",
+        "refund_status": "none",
+        "refund_amount": null,
+        "last_agent_note": "Verification email sent to the current account address.",
+        "source_row": 23
+      }
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: Changing my account email",
+      "body": "Hi Kevin,\n\nThank you for getting in touch. I'm sorry you're having trouble with your account.\n\nOur records show a verification email was sent to the current email address on your account. Please check your spam or junk folder for it. If it isn't there, let us know and our account services team will help.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [
+        "verification_sent"
+      ],
+      "auto_send": false
+    },
+    "review": {
+      "status": "READY_FOR_REVIEW",
+      "explanation": "No risk factors detected. Draft is ready for a standard agent review before sending.",
+      "escalation_teams": [],
+      "reasons": []
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0037",
+    "position": 37,
+    "message_id": "MSG-0037",
+    "thread_id": "THR-7037",
+    "received_at": "2026-12-18T07:45:00+00:00",
+    "sender": {
+      "name": "Laura Schmidt",
+      "email": "laura.schmidt@example.com"
+    },
+    "subject": "Invoice copy for tax return",
+    "body": "Hello, could you send me a copy of invoice INV-90122 for my Brightline Plus annual subscription? I need it for my tax return.\n\nBest regards,\nLaura Schmidt",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [],
+      "invoice_ids": [
+        "INV-90122"
+      ],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "Brightline Plus"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [
+        "annual"
+      ],
+      "claimed_plan": "annual",
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "billing",
+      "category_label": "Billing and payments",
+      "confidence": 0.87,
+      "secondary": [],
+      "scores": {
+        "billing": 10.0,
+        "refund": 2.5
+      },
+      "signals": [
+        "billing:invoice (subject)",
+        "billing:tax/receipt (subject)",
+        "refund:return (subject)",
+        "billing:invoice (body)",
+        "billing:subscription (body)",
+        "billing:plan/price (body)",
+        "billing:tax/receipt (body)",
+        "refund:return (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "LOW",
+      "score": 5,
+      "reasons": [
+        "+5 category baseline (billing)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10500",
+      "method": "customer_email",
+      "confidence": 0.75,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10500"
+      ],
+      "notes": [
+        "Matched on the customer's only open ticket in a compatible category."
+      ],
+      "ticket": {
+        "ticket_id": "TKT-10500",
+        "customer_name": "Laura Schmidt",
+        "customer_email": "laura.schmidt@example.com",
+        "order_id": null,
+        "product": "Brightline Plus Annual",
+        "category": "billing",
+        "status": "open",
+        "priority": "low",
+        "subject": "Invoice copy request",
+        "created_at": "2026-12-17T08:30:00+00:00",
+        "updated_at": "2026-12-17T08:30:00+00:00",
+        "assigned_team": "billing",
+        "refund_status": "none",
+        "refund_amount": null,
+        "last_agent_note": null,
+        "source_row": 24
+      }
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: Invoice copy for tax return",
+      "body": "Hi Laura,\n\nThank you for getting in touch about your billing question.\n\nI've noted your request for a copy of invoice INV-90122.\n\n[[AGENT: Attach invoice INV-90122 from the billing system before sending.]]\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [
+        "[[AGENT: Attach invoice INV-90122 from the billing system before sending.]]"
+      ],
+      "guardrail_flags": [],
+      "facts_used": [],
+      "auto_send": false
+    },
+    "review": {
+      "status": "READY_FOR_REVIEW",
+      "explanation": "No risk factors detected. Draft is ready for a standard agent review before sending.",
+      "escalation_teams": [],
+      "reasons": [
+        {
+          "level": "info",
+          "code": "placeholders",
+          "message": "Draft has 1 [[AGENT]] placeholder(s) to complete before sending."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0038",
+    "position": 38,
+    "message_id": "MSG-0038",
+    "thread_id": "THR-7038",
+    "received_at": "2026-12-18T08:20:00+00:00",
+    "sender": {
+      "name": "Raj Patel",
+      "email": "raj.patel@example.net"
+    },
+    "subject": "URGENT: doorbell live view not working while I'm away",
+    "body": "I'm travelling and the doorbell live view hasn't loaded since yesterday. I have a delivery arriving today and I can't see who is at the door. Please help ASAP. Order ORD-56150.\n\nRaj",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [
+        "ORD-56150"
+      ],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "Brightline Doorbell Pro"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "technical",
+      "category_label": "Technical problems",
+      "confidence": 0.86,
+      "secondary": [],
+      "scores": {
+        "technical": 8.75,
+        "order_status": 2.5
+      },
+      "signals": [
+        "technical:not working (subject)",
+        "technical:feature fault (subject)",
+        "technical:not working (body)",
+        "technical:feature fault (body)",
+        "order_status:order reference (body)",
+        "order_status:delivery (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "HIGH",
+      "score": 70,
+      "reasons": [
+        "+25 urgency language",
+        "+20 customer cannot use the service",
+        "+5 category baseline (technical)",
+        "+20 matched ticket priority (high)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10505",
+      "method": "order_id",
+      "confidence": 0.95,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10505"
+      ],
+      "notes": [],
+      "ticket": {
+        "ticket_id": "TKT-10505",
+        "customer_name": "Raj Patel",
+        "customer_email": "raj.patel@example.net",
+        "order_id": "ORD-56150",
+        "product": "Brightline Doorbell Pro",
+        "category": "technical",
+        "status": "open",
+        "priority": "high",
+        "subject": "Doorbell live view not loading",
+        "created_at": "2026-12-17T07:00:00+00:00",
+        "updated_at": "2026-12-17T11:00:00+00:00",
+        "assigned_team": "technical_support",
+        "refund_status": "none",
+        "refund_amount": null,
+        "last_agent_note": "Escalated to tier 2.",
+        "source_row": 25
+      }
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: URGENT: doorbell live view not working while I'm away",
+      "body": "Hi Raj,\n\nThank you for getting in touch. I'm sorry for the trouble, and I understand this is urgent for you.\n\nYour case (TKT-10505) is open with our technical support team. It has been escalated to our specialist (tier 2) team. We'll update you as soon as we have news.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [
+        "ticket_status",
+        "escalated_specialist"
+      ],
+      "auto_send": false
+    },
+    "review": {
+      "status": "READY_FOR_REVIEW",
+      "explanation": "No risk factors detected. Draft is ready for a standard agent review before sending.",
+      "escalation_teams": [],
+      "reasons": []
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0039",
+    "position": 39,
+    "message_id": "MSG-0039",
+    "thread_id": "THR-7039",
+    "received_at": "2026-12-18T08:50:00+00:00",
+    "sender": {
+      "name": "Jordan Blake",
+      "email": "jordan.blake@example.com"
+    },
+    "subject": "I want my money back",
+    "body": "I want a refund. The product doesn't do what was advertised.",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "refund",
+      "category_label": "Refund requests",
+      "confidence": 0.99,
+      "secondary": [],
+      "scores": {
+        "refund": 7.5
+      },
+      "signals": [
+        "refund:money back (subject)",
+        "refund:refund (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "LOW",
+      "score": 5,
+      "reasons": [
+        "+5 category baseline (refund)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": null,
+      "method": "none",
+      "confidence": 0.0,
+      "identity_verified": false,
+      "candidates": [],
+      "notes": [
+        "No tickets found for this customer."
+      ],
+      "ticket": null
+    },
+    "findings": [
+      {
+        "kind": "missing",
+        "code": "missing_order_id",
+        "message": "Refund request without an order number, invoice or matching ticket."
+      },
+      {
+        "kind": "missing",
+        "code": "missing_product",
+        "message": "The product concerned is not identified."
+      }
+    ],
+    "suggested_reply": {
+      "subject": "Re: I want my money back",
+      "body": "Hi Jordan,\n\nThank you for getting in touch about your refund.\n\nI've passed your refund request to our team for review. I can't confirm the outcome at this stage, but we'll come back to you once the request has been reviewed.\n\nTo help us move this forward, could you please reply with:\n- which Brightline product this is about\n- your order number (it starts with ORD-)\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [],
+      "auto_send": false
+    },
+    "review": {
+      "status": "NEEDS_HUMAN_REVIEW",
+      "explanation": "No matching service ticket was found; an agent must locate or create the customer's case.",
+      "escalation_teams": [],
+      "reasons": [
+        {
+          "level": "human",
+          "code": "missing_ticket",
+          "message": "No matching service ticket was found; an agent must locate or create the customer's case."
+        },
+        {
+          "level": "info",
+          "code": "information_requested",
+          "message": "Draft asks the customer for missing information: Refund request without an order number, invoice or matching ticket.; The product concerned is not identified."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0040",
+    "position": 40,
+    "message_id": "MSG-0040",
+    "thread_id": "THR-7040",
+    "received_at": "2026-12-18T09:15:00+00:00",
+    "sender": {
+      "name": "Diego Ramirez",
+      "email": "diego.ramirez@example.com"
+    },
+    "subject": "Problema con mi cámara",
+    "body": "Hola,\n\nMi cámara Cam 2 no se conecta a la aplicación desde ayer. Ya reinicié el router y la cámara pero sigue sin funcionar. ¿Pueden ayudarme, por favor?\n\nGracias,\nDiego",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "Brightline Cam 2"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [],
+      "language": "non_en"
+    },
+    "classification": {
+      "category": "technical",
+      "category_label": "Technical problems",
+      "confidence": 0.3,
+      "secondary": [],
+      "scores": {
+        "technical": 1.5
+      },
+      "signals": [
+        "technical:connectivity (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "MEDIUM",
+      "score": 15,
+      "reasons": [
+        "+5 category baseline (technical)",
+        "+10 matched ticket priority (medium)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10525",
+      "method": "customer_email",
+      "confidence": 0.75,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10525"
+      ],
+      "notes": [
+        "Matched on the customer's only open ticket in a compatible category."
+      ],
+      "ticket": {
+        "ticket_id": "TKT-10525",
+        "customer_name": "Diego Ramirez",
+        "customer_email": "diego.ramirez@example.com",
+        "order_id": "ORD-56230",
+        "product": "Brightline Cam 2",
+        "category": "technical",
+        "status": "open",
+        "priority": "medium",
+        "subject": "Camera not detected",
+        "created_at": "2026-12-16T16:00:00+00:00",
+        "updated_at": "2026-12-16T16:00:00+00:00",
+        "assigned_team": "technical_support",
+        "refund_status": "none",
+        "refund_amount": null,
+        "last_agent_note": null,
+        "source_row": 30
+      }
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: Problema con mi cámara",
+      "body": "[[AGENT: The customer wrote in a language other than English. Translate this reply or pass it to a colleague who speaks the customer's language before sending.]]\n\nHi Diego,\n\nThank you for getting in touch, and I'm sorry for the trouble with your device.\n\nYour case (TKT-10525) is open with our technical support team. We'll update you as soon as we have news.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [
+        "[[AGENT: The customer wrote in a language other than English. Translate this reply or pass it to a colleague who speaks the customer's language before sending.]]"
+      ],
+      "guardrail_flags": [],
+      "facts_used": [
+        "ticket_status"
+      ],
+      "auto_send": false
+    },
+    "review": {
+      "status": "NEEDS_HUMAN_REVIEW",
+      "explanation": "Intent is unclear (classification confidence 30%). Message is not in English; needs a language-capable agent.",
+      "escalation_teams": [],
+      "reasons": [
+        {
+          "level": "human",
+          "code": "low_confidence",
+          "message": "Intent is unclear (classification confidence 30%)."
+        },
+        {
+          "level": "human",
+          "code": "non_english",
+          "message": "Message is not in English; needs a language-capable agent."
+        },
+        {
+          "level": "info",
+          "code": "placeholders",
+          "message": "Draft has 1 [[AGENT]] placeholder(s) to complete before sending."
+        }
+      ]
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0041",
+    "position": 41,
+    "message_id": "MSG-0041",
+    "thread_id": "THR-7041",
+    "received_at": "2026-12-18T09:40:00+00:00",
+    "sender": {
+      "name": "Amelia Scott",
+      "email": "amelia.scott@example.com"
+    },
+    "subject": "TKT-10520 - router model + billing question",
+    "body": "Hi,\n\nRegarding TKT-10520: my router is a TP-Link Archer AX55. The hub setup still fails at step 3 with the message 'Unable to reach Brightline servers'.\n\nAlso, a separate question - will I be billed for Brightline Plus while the hub isn't working? The trial started when I created my account.\n\nThanks,\nAmelia",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [
+        "TKT-10520"
+      ],
+      "order_ids": [],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "Brightline Hub",
+        "Brightline Plus"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [
+        "claims_not_resolved"
+      ],
+      "language": "en"
+    },
+    "classification": {
+      "category": "technical",
+      "category_label": "Technical problems",
+      "confidence": 0.78,
+      "secondary": [
+        "billing"
+      ],
+      "scores": {
+        "technical": 9.25,
+        "billing": 4.75
+      },
+      "signals": [
+        "billing:billing (subject)",
+        "technical:connectivity (subject)",
+        "billing:billing (body)",
+        "billing:subscription (body)",
+        "technical:not working (body)",
+        "technical:cannot connect (body)",
+        "technical:connectivity (body)",
+        "technical:feature fault (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "MEDIUM",
+      "score": 25,
+      "reasons": [
+        "+10 customer says issue persists",
+        "+5 category baseline (technical)",
+        "+10 matched ticket priority (medium)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10520",
+      "method": "ticket_id",
+      "confidence": 1.0,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10520"
+      ],
+      "notes": [],
+      "ticket": {
+        "ticket_id": "TKT-10520",
+        "customer_name": "Amelia Scott",
+        "customer_email": "amelia.scott@example.com",
+        "order_id": "ORD-56205",
+        "product": "Brightline Hub",
+        "category": "technical",
+        "status": "open",
+        "priority": "medium",
+        "subject": "Hub setup fails at step 3",
+        "created_at": "2026-12-15T20:00:00+00:00",
+        "updated_at": "2026-12-16T09:00:00+00:00",
+        "assigned_team": "technical_support",
+        "refund_status": "none",
+        "refund_amount": null,
+        "last_agent_note": "Asked customer to confirm router model.",
+        "source_row": 29
+      }
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: TKT-10520 - router model + billing question",
+      "body": "Hi Amelia,\n\nThank you for getting in touch, and I'm sorry for the trouble with your device.\n\nYour case (TKT-10520) is open with our technical support team. We'll update you as soon as we have news.\n\nOn your billing question: I've asked our billing team to confirm how billing applies in your situation, so that you get an accurate answer rather than a guess.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [
+        "ticket_status"
+      ],
+      "auto_send": false
+    },
+    "review": {
+      "status": "READY_FOR_REVIEW",
+      "explanation": "No risk factors detected. Draft is ready for a standard agent review before sending.",
+      "escalation_teams": [],
+      "reasons": []
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0042",
+    "position": 42,
+    "message_id": "MSG-0042",
+    "thread_id": "THR-7002",
+    "received_at": "2026-12-18T10:05:00+00:00",
+    "sender": {
+      "name": "Daniel Okafor",
+      "email": "daniel.okafor@example.net"
+    },
+    "subject": "Re: Refund for returned Cam 2 - order ORD-55821",
+    "body": "Hi again - the refund has just shown up on my card. Thanks for sorting it out.\n\nDaniel",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [
+        "ORD-55821"
+      ],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "Brightline Cam 2"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [
+        "confirms_resolved"
+      ],
+      "language": "en"
+    },
+    "classification": {
+      "category": "refund",
+      "category_label": "Refund requests",
+      "confidence": 0.95,
+      "secondary": [],
+      "scores": {
+        "refund": 9.0,
+        "order_status": 0.75
+      },
+      "signals": [
+        "refund:refund (subject)",
+        "refund:return (subject)",
+        "order_status:order reference (subject)",
+        "refund:refund (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "positive",
+      "signals": []
+    },
+    "priority": {
+      "priority": "LOW",
+      "score": 10,
+      "reasons": [
+        "-5 positive sentiment",
+        "+5 category baseline (refund)",
+        "+10 matched ticket priority (medium)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10388",
+      "method": "order_id",
+      "confidence": 0.95,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10388"
+      ],
+      "notes": [],
+      "ticket": {
+        "ticket_id": "TKT-10388",
+        "customer_name": "Daniel Okafor",
+        "customer_email": "daniel.okafor@example.net",
+        "order_id": "ORD-55821",
+        "product": "Brightline Cam 2",
+        "category": "refund",
+        "status": "resolved",
+        "priority": "medium",
+        "subject": "Return and refund for Cam 2",
+        "created_at": "2026-11-28T14:20:00+00:00",
+        "updated_at": "2026-12-12T16:45:00+00:00",
+        "assigned_team": "billing",
+        "refund_status": "processed",
+        "refund_amount": "129.00",
+        "last_agent_note": "Return received 2026-12-10. Refund of $129.00 processed to original payment method on 2026-12-12.",
+        "source_row": 3
+      }
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: Refund for returned Cam 2 - order ORD-55821",
+      "body": "Hi Daniel,\n\nThank you for the update.\n\nI'm glad to hear the refund has reached your account. If there's anything else we can help with, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [
+        "refund_processed"
+      ],
+      "auto_send": false
+    },
+    "review": {
+      "status": "READY_FOR_REVIEW",
+      "explanation": "No risk factors detected. Draft is ready for a standard agent review before sending.",
+      "escalation_teams": [],
+      "reasons": []
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0043",
+    "position": 43,
+    "message_id": "MSG-0043",
+    "thread_id": "THR-7043",
+    "received_at": "2026-12-18T10:30:00+00:00",
+    "sender": {
+      "name": "Zoe Adams",
+      "email": "zoe.adams@example.com"
+    },
+    "subject": "Proof of purchase for account recovery",
+    "body": "Hello,\n\nAs requested, I've attached my original receipt as proof of purchase so you can verify my account and help me recover access.\n\nThanks,\nZoe Adams",
+    "attachments": [
+      "receipt.pdf"
+    ],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [
+        "provides_requested_info"
+      ],
+      "language": "en"
+    },
+    "classification": {
+      "category": "account_access",
+      "category_label": "Account access",
+      "confidence": 0.99,
+      "secondary": [],
+      "scores": {
+        "account_access": 7.5
+      },
+      "signals": [
+        "account_access:locked out / recovery (subject)",
+        "account_access:locked out / recovery (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "MEDIUM",
+      "score": 20,
+      "reasons": [
+        "+10 category baseline (account_access)",
+        "+10 matched ticket priority (medium)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10510",
+      "method": "customer_email",
+      "confidence": 0.75,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10510"
+      ],
+      "notes": [
+        "Matched on the customer's only open ticket in a compatible category."
+      ],
+      "ticket": {
+        "ticket_id": "TKT-10510",
+        "customer_name": "Zoe Adams",
+        "customer_email": "zoe.adams@example.com",
+        "order_id": null,
+        "product": "Brightline Plus Annual",
+        "category": "account_access",
+        "status": "pending_customer",
+        "priority": "medium",
+        "subject": "Account recovery - lost access to email",
+        "created_at": "2026-12-14T15:00:00+00:00",
+        "updated_at": "2026-12-15T09:00:00+00:00",
+        "assigned_team": "account_services",
+        "refund_status": "none",
+        "refund_amount": null,
+        "last_agent_note": "Requested proof of purchase to verify account ownership.",
+        "source_row": 27
+      }
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: Proof of purchase for account recovery",
+      "body": "Hi Zoe,\n\nThank you for getting in touch. I'm sorry you're having trouble with your account.\n\nThank you for sending this. I've passed it to our account services team so they can verify your ownership of the account (TKT-10510). Once that's done, they will follow up with the next steps.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [
+        "customer_supplied_requested_info"
+      ],
+      "auto_send": false
+    },
+    "review": {
+      "status": "READY_FOR_REVIEW",
+      "explanation": "No risk factors detected. Draft is ready for a standard agent review before sending.",
+      "escalation_teams": [],
+      "reasons": []
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0044",
+    "position": 44,
+    "message_id": "MSG-0044",
+    "thread_id": "THR-7044",
+    "received_at": "2026-12-18T11:00:00+00:00",
+    "sender": {
+      "name": "Henry Walker",
+      "email": "henry.walker@example.net"
+    },
+    "subject": "Cancel order ORD-56410",
+    "body": "Hi, I'd like to cancel my thermostat order ORD-56410 and get a refund please. I found a cheaper option locally.\n\nHenry",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [
+        "ORD-56410"
+      ],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "Brightline Thermostat"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "order_status",
+      "category_label": "Order or service status",
+      "confidence": 0.79,
+      "secondary": [
+        "refund"
+      ],
+      "scores": {
+        "order_status": 6.25,
+        "refund": 3.0
+      },
+      "signals": [
+        "order_status:order reference (subject)",
+        "order_status:cancel order (subject)",
+        "refund:refund (body)",
+        "order_status:order reference (body)",
+        "order_status:cancel order (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "MEDIUM",
+      "score": 15,
+      "reasons": [
+        "+5 category baseline (order_status)",
+        "+10 matched ticket priority (medium)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": "TKT-10515",
+      "method": "order_id",
+      "confidence": 0.95,
+      "identity_verified": true,
+      "candidates": [
+        "TKT-10515"
+      ],
+      "notes": [],
+      "ticket": {
+        "ticket_id": "TKT-10515",
+        "customer_name": "Henry Walker",
+        "customer_email": "henry.walker@example.net",
+        "order_id": "ORD-56410",
+        "product": "Brightline Thermostat",
+        "category": "order_status",
+        "status": "in_progress",
+        "priority": "medium",
+        "subject": "Order status enquiry",
+        "created_at": "2026-12-15T09:00:00+00:00",
+        "updated_at": "2026-12-16T18:00:00+00:00",
+        "assigned_team": "logistics",
+        "refund_status": "none",
+        "refund_amount": null,
+        "last_agent_note": "Order shipped 2026-12-16; tracking number emailed to customer.",
+        "source_row": 28
+      }
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: Cancel order ORD-56410",
+      "body": "Hi Henry,\n\nThank you for getting in touch about your order.\n\nOur records show your order was shipped on 2026-12-16. I've passed your cancellation and refund request to our team, who will confirm the options available now that it's on its way.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [
+        "order_shipped"
+      ],
+      "auto_send": false
+    },
+    "review": {
+      "status": "READY_FOR_REVIEW",
+      "explanation": "No risk factors detected. Draft is ready for a standard agent review before sending.",
+      "escalation_teams": [],
+      "reasons": []
+    },
+    "processing_error": null
+  },
+  {
+    "record_id": "MSG-0045",
+    "position": 45,
+    "message_id": "MSG-0045",
+    "thread_id": "THR-7045",
+    "received_at": "2026-12-18T11:20:00+00:00",
+    "sender": {
+      "name": "William Foster",
+      "email": "william.foster@example.net"
+    },
+    "subject": "App says service unavailable - is there an outage?",
+    "body": "Hi, since this morning the Brightline app shows 'Service unavailable' and I can't see any of my cameras. Is there an outage?\n\nWilliam",
+    "attachments": [],
+    "duplicate_of": null,
+    "validation_issues": [],
+    "extracted": {
+      "ticket_ids": [],
+      "order_ids": [],
+      "invoice_ids": [],
+      "amounts": [],
+      "error_codes": [],
+      "firmware_versions": [],
+      "serial_numbers": [],
+      "products": [
+        "camera (model not specified)"
+      ],
+      "mentioned_emails": [],
+      "plan_mentions": [],
+      "claimed_plan": null,
+      "claims": [],
+      "language": "en"
+    },
+    "classification": {
+      "category": "technical",
+      "category_label": "Technical problems",
+      "confidence": 0.99,
+      "secondary": [],
+      "scores": {
+        "technical": 6.25
+      },
+      "signals": [
+        "technical:service availability (subject)",
+        "technical:service availability (body)"
+      ],
+      "is_promotional": false
+    },
+    "risk": {
+      "flags": [],
+      "sentiment": "neutral",
+      "signals": []
+    },
+    "priority": {
+      "priority": "HIGH",
+      "score": 40,
+      "reasons": [
+        "+35 possible service outage",
+        "+5 category baseline (technical)"
+      ]
+    },
+    "ticket_match": {
+      "ticket_id": null,
+      "method": "none",
+      "confidence": 0.0,
+      "identity_verified": false,
+      "candidates": [],
+      "notes": [
+        "No tickets found for this customer."
+      ],
+      "ticket": null
+    },
+    "findings": [],
+    "suggested_reply": {
+      "subject": "Re: App says service unavailable - is there an outage?",
+      "body": "Hi William,\n\nThank you for getting in touch, and I'm sorry for the trouble with your device.\n\nI've passed your report to our technical team so they can check whether there is a wider service issue. We'll update you as soon as we know more.\n\nThank you for your patience. If anything changes in the meantime, just reply to this email.\n\nKind regards,\nBrightline Home Support Team",
+      "generator": "template",
+      "reply_recommended": true,
+      "placeholders": [],
+      "guardrail_flags": [],
+      "facts_used": [],
+      "auto_send": false
+    },
+    "review": {
+      "status": "NEEDS_HUMAN_REVIEW",
+      "explanation": "No matching service ticket was found; an agent must locate or create the customer's case.",
+      "escalation_teams": [],
+      "reasons": [
+        {
+          "level": "human",
+          "code": "missing_ticket",
+          "message": "No matching service ticket was found; an agent must locate or create the customer's case."
+        }
+      ]
+    },
+    "processing_error": null
+  }
+]

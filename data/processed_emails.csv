@@ -1,0 +1,463 @@
+record_id,position,message_id,received_at,sender_name,sender_email,subject,category,secondary_categories,classification_confidence,priority,priority_score,review_status,review_explanation,escalation_teams,risk_flags,sentiment,matched_ticket_id,match_method,match_confidence,identity_verified,missing_information,conflicts,validation_issues,reply_generator,reply_recommended,reply_placeholders,guardrail_flags,suggested_reply_subject,suggested_reply
+MSG-0001,1,MSG-0001,2026-12-15T08:12:00+00:00,Priya Sharma,priya.sharma@example.com,Charged twice for Brightline Plus this month,billing,,0.99,MEDIUM,30,READY_FOR_REVIEW,No risk factors detected. Draft is ready for a standard agent review before sending.,,,neutral,TKT-10421,customer_email,0.75,true,,,,template,true,0,,Re: Charged twice for Brightline Plus this month,"Hi Priya,
+
+Thank you for getting in touch about your billing question.
+
+Your case (TKT-10421) is open with our billing team. The team is reviewing the charges you've described on invoice INV-88213. I can't confirm the outcome yet, but we'll update you as soon as the review is complete.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0002,2,MSG-0002,2026-12-15T09:03:00+00:00,Daniel Okafor,daniel.okafor@example.net,Refund for returned Cam 2 - order ORD-55821,refund,,0.85,MEDIUM,15,READY_FOR_REVIEW,No risk factors detected. Draft is ready for a standard agent review before sending.,,,neutral,TKT-10388,order_id,0.95,true,,,,template,true,0,,Re: Refund for returned Cam 2 - order ORD-55821,"Hi Daniel,
+
+Thank you for getting in touch about your refund.
+
+Our records show a refund of $129.00 was processed to your original payment method on 2026-12-12. Depending on your bank, it can take a few business days for a refund to appear on your statement.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0003,3,MSG-0003,2026-12-15T10:47:00+00:00,Elena Petrova,elena.petrova@example.com,Re: Refund request - thermostat,refund,,0.76,HIGH,40,NEEDS_HUMAN_REVIEW,"Customer says a refund was promised, but no approved refund is on record.",,,neutral,TKT-10402,order_id,0.95,true,,"Customer says a refund was promised, but TKT-10402 shows refund status 'under_review'. No refund has been approved in the records.",,template,true,0,,Re: Refund request - thermostat,"Hi Elena,
+
+Thank you for getting in touch about your refund.
+
+I can see your refund request on our system. It is still being reviewed and no decision has been made yet, so I can't confirm the outcome at this stage. I've also noted what you were told previously, so the team can take that into account.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0004,4,MSG-0004,2026-12-16T07:31:00+00:00,Arjun Nair,arjun.nair@example.com,Hub offline since firmware update - error E104,technical,,0.98,HIGH,70,READY_FOR_REVIEW,No risk factors detected. Draft is ready for a standard agent review before sending.,,,neutral,TKT-10433,order_id,0.95,true,,,,template,true,0,,Re: Hub offline since firmware update - error E104,"Hi Arjun,
+
+Thank you for getting in touch. I'm sorry for the trouble, and I understand this is urgent for you.
+
+Thank you for including the error code E104 and firmware version 4.2.1. That helps our team a lot.
+
+Our engineering team is aware of an issue that matches what you're seeing and is investigating it. I don't have a confirmed fix date yet.
+
+Your case (TKT-10433) is being worked on by our technical support team. We'll update you as soon as we have news.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0005,5,MSG-0005,2026-12-16T08:05:00+00:00,Maya Johnson,maya.johnson@example.com,Can't log in - password reset email never arrives,account_access,,0.99,MEDIUM,30,NEEDS_HUMAN_REVIEW,No matching service ticket was found; an agent must locate or create the customer's case.,,,neutral,,none,0.00,false,,,,template,true,0,,Re: Can't log in - password reset email never arrives,"Hi Maya,
+
+Thank you for getting in touch. I'm sorry you're having trouble with your account.
+
+I've passed your request to our account services team. For your security, they may need to confirm that you own the account before making any changes.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0006,6,MSG-0006,2026-12-17T06:44:00+00:00,Grace Kim,grace.kim@example.com,URGENT - someone hacked my account,account_access,,0.99,URGENT,165,ESCALATE,Security concern (possible account compromise or phishing).,Trust & Safety,security,negative,TKT-10440,customer_email,0.75,true,,,,template,true,0,,Re: URGENT - someone hacked my account,"Hi Grace,
+
+Thank you for contacting us straight away. I'm sorry this has happened, and I understand how worrying it is.
+
+I've flagged your message to our Trust & Safety team as a priority so they can review the activity on your account and help you secure it. In the meantime, if you can still sign in, please change your password, and don't share any verification codes with anyone. The team will contact you at this email address about next steps.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0007,7,MSG-0007,2026-12-17T09:15:00+00:00,Samuel Brooks,samuel.brooks@example.net,Final notice before legal action - Doorbell Pro,complaint,refund,0.80,URGENT,145,ESCALATE,Customer mentions legal action or a regulator.,Legal / Customer Relations,legal,negative,TKT-10444,order_id,0.95,true,,,,template,true,0,,Re: Final notice before legal action - Doorbell Pro,"Hi Samuel,
+
+I'm sorry for the frustration this has caused, and I understand why you're unhappy with how this has gone so far.
+
+I've escalated your case to our customer relations team, who will review the full history and respond to you directly.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0008,8,MSG-0008,2026-12-17T10:02:00+00:00,Fatima Zahra,fatima.zahra@example.com,Where is my order ORD-56102?,order_status,,0.99,MEDIUM,25,NEEDS_HUMAN_REVIEW,The ticket export contains conflicting records for the matched ticket.,,,neutral,TKT-10450,order_id,0.95,true,,The ticket export has conflicting rows for TKT-10450: status: 'in_progress' (row 12) vs 'resolved' (row 33); updated_at: '2026-12-16 09:00:00+00:00' (row 12) vs '2026-12-17 08:00:00+00:00' (row 33); last_agent_note: 'Carrier reports a delay at the regional hub. New delivery estimate not yet provided.' (row 12) vs 'Marked delivered by carrier.' (row 33),,template,true,0,,Re: Where is my order ORD-56102?,"Hi Fatima,
+
+Thank you for getting in touch about your order.
+
+I'm checking the latest status with our team, because I want to confirm the details on our side before giving you an update. We'll come back to you once that's confirmed.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0009,9,MSG-0009,2026-12-17T10:40:00+00:00,Peter Nguyen,peter.nguyen@example.net,Delivery status for ORD-56220,order_status,,0.99,MEDIUM,15,NEEDS_HUMAN_REVIEW,No matching service ticket was found; an agent must locate or create the customer's case.,,,neutral,,none,0.00,false,,,,template,true,0,,Re: Delivery status for ORD-56220,"Hi Peter,
+
+Thank you for getting in touch about your order.
+
+I've passed your order ORD-56220 to our logistics team so they can check its status, and we'll come back to you with an update.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0010,10,MSG-0010,2026-12-17T11:05:00+00:00,Lisa Wong,lisa.wong@example.org,Question about the Brightline Thermostat,general_enquiry,,0.99,LOW,0,READY_FOR_REVIEW,No risk factors detected. Draft is ready for a standard agent review before sending.,,,neutral,,none,0.00,false,,,,template,true,1,,Re: Question about the Brightline Thermostat,"Hi Lisa,
+
+Thank you for getting in touch.
+
+You asked: ""Does it work with Apple HomeKit, and can it control underfloor heating?""
+
+[[AGENT: Answer the customer's question(s) using verified product documentation only. Do not guess compatibility or specifications.]]
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0011,11,MSG-0011,2026-12-17T11:30:00+00:00,Marcus Reed,marcus.reed@example.com,Re: Doorbell disconnecting - NOT fixed,complaint,technical,0.72,HIGH,50,NEEDS_HUMAN_REVIEW,Ticket is marked resolved/closed but the customer says the problem persists. Customer complaint; needs personal handling by an experienced agent.,,,neutral,TKT-10399,customer_email,0.60,true,,TKT-10399 is marked 'resolved' but the customer says the problem persists.,,template,true,0,,Re: Doorbell disconnecting - NOT fixed,"Hi Marcus,
+
+I'm sorry for the frustration this has caused, and I understand why you're unhappy with how this has gone so far.
+
+I can see your case (TKT-10399) was closed on our side, but from your email the problem is clearly still happening. I've asked for the case to be reviewed and reopened with a senior member of the team.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0012,12,MSG-0012,2026-12-17T12:10:00+00:00,Sophie Turner,sophie.turner@example.org,Update on TKT-10415 please,refund,,0.60,LOW,5,NEEDS_HUMAN_REVIEW,Sender is not the customer on the referenced ticket; verify identity before sharing details.,,,neutral,TKT-10415,ticket_id,0.60,false,"Refund request without an order number, invoice or matching ticket.; The product concerned is not identified.",Sender sophie.turner@example.org does not match the customer email on TKT-10415. Verify identity before sharing any ticket details.,,template,true,0,,Re: Update on TKT-10415 please,"Hi Sophie,
+
+Thank you for getting in touch about your refund.
+
+For your security, we can only share case details about TKT-10415 with the email address registered to that account. Please reply from the email address you used when you placed the order or opened the case, so that we can confirm it's you. If you no longer have access to that address, let us know and our team will help you verify your identity another way.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0013,13,MSG-0013,2026-12-17T12:45:00+00:00,Alex Morgan,alex.morgan@example.com,Following up on ticket TKT-99999,technical,general_enquiry,0.80,MEDIUM,20,NEEDS_HUMAN_REVIEW,Customer references a ticket that does not exist in the export. No matching service ticket was found; an agent must locate or create the customer's case.,,,neutral,,none,0.00,false,,"Customer references TKT-99999, which does not exist in the ticket export.",,template,true,0,,Re: Following up on ticket TKT-99999,"Hi Alex,
+
+Thank you for getting in touch, and I'm sorry for the trouble with your device.
+
+I wasn't able to find a case with the reference TKT-99999. Could you double-check the reference number, or send your order number so I can find your details?
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0014,14,MSG-0014,2026-12-17T13:20:00+00:00,Sara Lopez,sara.lopez@example.com,Refund amount for doorbell return ORD-56120,refund,,0.94,MEDIUM,25,NEEDS_HUMAN_REVIEW,Refund amount stated by the customer differs from the ticket record.,,,neutral,TKT-10527,order_id,0.95,true,,Customer expects $249.00; TKT-10527 records a refund amount of $199.00 (approved).,,template,true,0,,Re: Refund amount for doorbell return ORD-56120,"Hi Sara,
+
+Thank you for getting in touch about your refund.
+
+Our records show a refund of $199.00 was approved for this return, which is different from the $249.00 you mentioned. I've asked our billing team to check this before we confirm anything further.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0015,15,MSG-0015,2026-12-17T14:02:00+00:00,Aisha Bello,aisha.bello@example.com,Smart plug started smoking,technical,,0.92,URGENT,115,ESCALATE,Possible product safety hazard reported.,Product Safety,product_safety,neutral,TKT-10465,order_id,0.95,true,,,,template,true,0,,Re: Smart plug started smoking,"Hi Aisha,
+
+Thank you for telling us about this so quickly. Your safety is our first concern.
+
+Please keep the device unplugged and don't use it again. As a precaution, please also avoid using any other units from the same order until our product safety team has reviewed your report. I've escalated this to them as a priority, and they will contact you about next steps.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0016,16,MSG-0016,2026-12-17T14:30:00+00:00,Ryan Cooper,ryan.cooper@example.net,Unauthorised charge - disputing with my bank,billing,refund,0.81,URGENT,115,ESCALATE,Customer threatens a chargeback or payment dispute. No matching service ticket was found; an agent must locate or create the customer's case.,Billing Disputes,financial_dispute,neutral,,none,0.00,false,,,,template,true,0,,Re: Unauthorised charge - disputing with my bank,"Hi Ryan,
+
+Thank you for getting in touch, and I'm sorry for the worry this charge has caused.
+
+I've passed your message to our billing team as a priority so they can review the charge on your account. I can't confirm the outcome yet, but the team will contact you about it.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0017,17,MSG-0017,2026-12-17T15:00:00+00:00,Ravi Menon,ravi.menon@example.org,Cancel annual plan and refund renewal,billing,refund,0.70,MEDIUM,20,NEEDS_HUMAN_REVIEW,No matching service ticket was found; an agent must locate or create the customer's case.,,churn_risk,neutral,,none,0.00,false,,,,template,true,0,,Re: Cancel annual plan and refund renewal,"Hi Ravi,
+
+Thank you for getting in touch about your billing question.
+
+I've passed your request to cancel your subscription and your question about a refund to our billing team. I can't confirm what's possible for the renewal payment yet, but the team will review your account and come back to you.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0018,18,MSG-0018,2026-12-17T15:20:00+00:00,Tom Becker,tom.becker@example.org,Still locked out of my account,account_access,,0.99,HIGH,55,READY_FOR_REVIEW,No risk factors detected. Draft is ready for a standard agent review before sending.,,,neutral,TKT-10455,customer_email,0.75,true,TKT-10455 is waiting on the customer for: proof of purchase or last invoice number to verify ownership before 2FA reset. This email does not include it.,,,template,true,0,,Re: Still locked out of my account,"Hi Tom,
+
+Thank you for getting in touch. I'm sorry you're having trouble with your account.
+
+To protect your account, we need to verify that you own it before we can make any changes to how you sign in.
+
+To help us move this forward, could you please reply with:
+- proof of purchase or last invoice number
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0019,19,MSG-0019,2026-12-17T15:41:00+00:00,Hugo Fernandes,hugo.fernandes@example.com,Camera issue,other,,0.30,LOW,0,NEEDS_HUMAN_REVIEW,Input record is malformed or incomplete: Email body is empty; intent can only be guessed from the subject line. Intent is unclear (classification confidence 30%).,,,neutral,,none,0.00,false,The email has no body text describing the problem.,,error:empty_body,template,true,0,,Re: Camera issue,"Hi Hugo,
+
+Thank you for getting in touch. Your message (subject: ""Camera issue"") reached us without any text, so I don't yet have the details of what's happening.
+
+I've passed your message to the right team so they can look at it.
+
+To help us move this forward, could you please reply with:
+- a short description of the problem, including any error message you see
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0020,20,MSG-0020,2026-12-17T16:00:00+00:00,Jason M,jason.m@@example,billing question,billing,,0.99,LOW,5,NEEDS_HUMAN_REVIEW,Input record is malformed or incomplete: Sender address 'jason.m@@example' is not a valid email address; the customer cannot be identified or matched to tickets by email. No matching service ticket was found; an agent must locate or create the customer's case.,,,neutral,,none,0.00,false,No valid customer email address; the customer cannot be identified.,,error:invalid_sender_email,template,true,0,,Re: billing question,"Hi Jason,
+
+Thank you for getting in touch about your billing question.
+
+I've passed your question to our billing team so they can review your account and the charges you've described. We'll get back to you once they've checked.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0004-DUP1,21,MSG-0004,2026-12-16T07:33:00+00:00,Arjun Nair,arjun.nair@example.com,Hub offline since firmware update - error E104,technical,,0.98,HIGH,70,NEEDS_HUMAN_REVIEW,Duplicate of MSG-0004; make sure the customer receives only one reply.,,,neutral,TKT-10433,order_id,0.95,true,,,warning:duplicate_message_id,template,true,0,,Re: Hub offline since firmware update - error E104,"Hi Arjun,
+
+Thank you for getting in touch. I'm sorry for the trouble, and I understand this is urgent for you.
+
+Thank you for including the error code E104 and firmware version 4.2.1. That helps our team a lot.
+
+Our engineering team is aware of an issue that matches what you're seeing and is investigating it. I don't have a confirmed fix date yet.
+
+Your case (TKT-10433) is being worked on by our technical support team. We'll update you as soon as we have news.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0022,22,MSG-0022,18/12/2026 9am,Olivia Brown,olivia.brown@example.org,When will my smart plug ship? ORD-56350,order_status,,0.99,LOW,5,READY_FOR_REVIEW,No risk factors detected. Draft is ready for a standard agent review before sending.,,,neutral,TKT-10535,order_id,0.95,true,,,warning:invalid_timestamp,template,true,0,,Re: When will my smart plug ship? ORD-56350,"Hi Olivia,
+
+Thank you for getting in touch about your order.
+
+Our records show your order has been packed and is waiting to be collected by the carrier. I don't have a confirmed shipping date yet.
+
+Your case (TKT-10535) is being worked on by our logistics team. We'll update you as soon as we have more information.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+INVALID-0023,23,,,,,,other,,0.30,LOW,0,NEEDS_HUMAN_REVIEW,Input record is malformed or incomplete: Inbox entry #23 is not an email object (found NoneType). Intent is unclear (classification confidence 30%).,,,neutral,,none,0.00,false,The email has no body text describing the problem.; No valid customer email address; the customer cannot be identified.,,error:invalid_record,template,false,0,,,
+MSG-0024,24,MSG-0024,2026-12-17T16:45:00+00:00,Lucas Silva,lucas.silva@example.com,Any update?,general_enquiry,,0.99,LOW,0,NEEDS_HUMAN_REVIEW,Several open tickets could match; an agent must choose the right one.,,,neutral,,none,0.00,false,,"Several open tickets could match this email: TKT-10460, TKT-10461",,template,true,0,,Re: Any update?,"Hi Lucas,
+
+Thank you for getting in touch.
+
+I can see more than one open case on your account. Could you let me know which issue you'd like an update on, so I can give you the right information?
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0025,25,MSG-0025,2026-12-17T17:02:00+00:00,Hannah Lee,hannah.lee@example.net,Re: Plugs not pairing - thank you!,technical,,0.99,LOW,0,READY_FOR_REVIEW,No risk factors detected. Draft is ready for a standard agent review before sending.,,,positive,TKT-10412,customer_email,0.60,true,,,,template,true,0,,Re: Plugs not pairing - thank you!,"Hi Hannah,
+
+Thank you for the update.
+
+I'm glad everything is working now. If anything changes, just reply to this email and we'll pick it up.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0026,26,MSG-0026,2026-12-17T17:30:00+00:00,Growth Partners,outreach@growthpartners-seo.example,Boost your website traffic by 300%,other,,0.95,LOW,0,READY_FOR_REVIEW,No risk factors detected. Draft is ready for a standard agent review before sending.,,,neutral,,none,0.00,false,,,,template,false,0,,,
+MSG-0027,27,MSG-0027,2026-12-17T18:05:00+00:00,Nina Patel,nina.patel@example.com,Suspicious email pretending to be Brightline?,account_access,,0.92,HIGH,70,ESCALATE,Security concern (possible account compromise or phishing). No matching service ticket was found; an agent must locate or create the customer's case.,Trust & Safety,security,neutral,,none,0.00,false,,,,template,true,0,,Re: Suspicious email pretending to be Brightline?,"Hi Nina,
+
+Thank you for reporting this to us, and well done for checking before clicking anything.
+
+Please don't click any links or enter card or login details from that message. I've passed your report to our security team so they can investigate it. If you want to check your account, please sign in through the Brightline app directly rather than through a link in an email.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0028,28,MSG-0028,2026-12-17T18:30:00+00:00,Noah Williams,noah.williams@example.net,Thermostat schedule problem - ORD-55990,technical,,0.88,MEDIUM,35,READY_FOR_REVIEW,No risk factors detected. Draft is ready for a standard agent review before sending.,,,neutral,TKT-10470,order_id,0.95,true,,,,template,true,0,,Re: Thermostat schedule problem - ORD-55990,"Hi Noah,
+
+Thank you for getting in touch, and I'm sorry for the trouble with your device.
+
+Thank you for including the firmware version 3.8.0. That helps our team a lot.
+
+Your case (TKT-10470) is open with our technical support team. It has been escalated to our specialist (tier 2) team. We'll update you as soon as we have news.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0029,29,MSG-0029,2026-12-17T19:00:00+00:00,Chloe Martin,chloe.martin@example.org,Why was I charged $99.99?,billing,,0.99,MEDIUM,30,NEEDS_HUMAN_REVIEW,Plan described by the customer differs from the plan on record.,,,neutral,TKT-10475,customer_email,0.75,true,,Customer says they are on a monthly plan; TKT-10475 records 'Brightline Plus Annual'.,,template,true,0,,Re: Why was I charged $99.99?,"Hi Chloe,
+
+Thank you for getting in touch about your billing question.
+
+Our records show the subscription on your account as Brightline Plus Annual, which doesn't match what you've described. I've asked our billing team to check your plan history and the charge before we confirm anything further.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0030,30,MSG-0030,2026-12-17T19:20:00+00:00,Ben Carter,ben.carter@example.com,Refund status for ORD-56044,refund,,0.92,MEDIUM,15,READY_FOR_REVIEW,No risk factors detected. Draft is ready for a standard agent review before sending.,,,neutral,TKT-10480,order_id,0.95,true,,,,template,true,0,,Re: Refund status for ORD-56044,"Hi Ben,
+
+Thank you for getting in touch about your refund.
+
+Your refund of $59.99 has been approved and is waiting to be processed by our payments team. I don't have an exact processing date yet, but we'll let you know once it has been processed.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0031,31,MSG-0031,2026-12-17T20:00:00+00:00,Omar Haddad,omar.haddad@example.org,GDPR data deletion request,other,,0.89,HIGH,40,ESCALATE,Data-protection request with a statutory response deadline.,Privacy Office,privacy_request,neutral,,none,0.00,false,,,,template,true,0,,Re: GDPR data deletion request,"Hi Omar,
+
+Thank you for your message.
+
+This email confirms that we have received your request. I've passed it to our privacy team, who handle data-protection requests, and they will respond to you about the next steps.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0032,32,MSG-0032,2026-12-17T20:30:00+00:00,Isabella Rossi,isabella.rossi@example.com,Complaint about the agent I spoke to,complaint,technical,0.92,HIGH,70,ESCALATE,Complaint about a staff member or request for a manager.,Support Team Lead,staff_complaint,negative,TKT-10485,customer_email,0.75,true,,,,template,true,0,,Re: Complaint about the agent I spoke to,"Hi Isabella,
+
+I'm sorry for the frustration this has caused, and I understand why you're unhappy with how this has gone so far.
+
+I've passed your complaint to a team lead, who will review what happened and follow up with you personally.
+
+Your case (TKT-10485) is open with our technical support team.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0033,33,MSG-0033,2026-12-17T21:00:00+00:00,Ethan Clarke,ethan.clarke@example.net,Two weeks and still no fix,complaint,technical; billing,0.85,URGENT,140,ESCALATE,Customer threatens public reviews or social media escalation.,Customer Relations,reputational; churn_risk,negative,TKT-10486,customer_email,0.75,true,,,,template,true,0,,Re: Two weeks and still no fix,"Hi Ethan,
+
+I'm sorry for the frustration this has caused, and I understand why you're unhappy with how this has gone so far.
+
+I've escalated your case to a team lead so it gets the attention it should have had already, and they will follow up with you.
+
+Your case (TKT-10486) is open with our technical support team.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0034,34,MSG-0034,2026-12-17T21:30:00+00:00,Mei Chen,mei.chen@example.com,Wrong item - photo of packing slip attached (ORD-56301),order_status,,0.99,MEDIUM,15,READY_FOR_REVIEW,No risk factors detected. Draft is ready for a standard agent review before sending.,,,neutral,TKT-10490,order_id,0.95,true,,,,template,true,0,,Re: Wrong item - photo of packing slip attached (ORD-56301),"Hi Mei,
+
+Thank you for getting in touch about your order.
+
+Thank you for sending the photo. I've passed it to our logistics team with your case (TKT-10490), and they will review it and confirm the next steps.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0035,35,MSG-0035,2026-12-17T22:00:00+00:00,J. Novak,j.novak@workmail.example,Camera rebooting - ORD-56180,technical,,0.84,LOW,5,NEEDS_HUMAN_REVIEW,Sender is not the customer on the referenced ticket; verify identity before sharing details.,,,neutral,TKT-10506,order_id,0.50,false,,Sender j.novak@workmail.example does not match the customer email on TKT-10506. Verify identity before sharing any ticket details.,,template,true,0,,Re: Camera rebooting - ORD-56180,"Hello,
+
+Thank you for getting in touch, and I'm sorry for the trouble with your device.
+
+For your security, we can only share case details about ORD-56180 with the email address registered to that account. Please reply from the email address you used when you placed the order or opened the case, so that we can confirm it's you. If you no longer have access to that address, let us know and our team will help you verify your identity another way.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0036,36,MSG-0036,2026-12-18T07:10:00+00:00,Kevin O'Brien,kevin.obrien@example.org,Changing my account email,account_access,,0.99,LOW,10,READY_FOR_REVIEW,No risk factors detected. Draft is ready for a standard agent review before sending.,,,neutral,TKT-10495,customer_email,0.75,true,,,,template,true,0,,Re: Changing my account email,"Hi Kevin,
+
+Thank you for getting in touch. I'm sorry you're having trouble with your account.
+
+Our records show a verification email was sent to the current email address on your account. Please check your spam or junk folder for it. If it isn't there, let us know and our account services team will help.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0037,37,MSG-0037,2026-12-18T07:45:00+00:00,Laura Schmidt,laura.schmidt@example.com,Invoice copy for tax return,billing,,0.87,LOW,5,READY_FOR_REVIEW,No risk factors detected. Draft is ready for a standard agent review before sending.,,,neutral,TKT-10500,customer_email,0.75,true,,,,template,true,1,,Re: Invoice copy for tax return,"Hi Laura,
+
+Thank you for getting in touch about your billing question.
+
+I've noted your request for a copy of invoice INV-90122.
+
+[[AGENT: Attach invoice INV-90122 from the billing system before sending.]]
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0038,38,MSG-0038,2026-12-18T08:20:00+00:00,Raj Patel,raj.patel@example.net,URGENT: doorbell live view not working while I'm away,technical,,0.86,HIGH,70,READY_FOR_REVIEW,No risk factors detected. Draft is ready for a standard agent review before sending.,,,neutral,TKT-10505,order_id,0.95,true,,,,template,true,0,,Re: URGENT: doorbell live view not working while I'm away,"Hi Raj,
+
+Thank you for getting in touch. I'm sorry for the trouble, and I understand this is urgent for you.
+
+Your case (TKT-10505) is open with our technical support team. It has been escalated to our specialist (tier 2) team. We'll update you as soon as we have news.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0039,39,MSG-0039,2026-12-18T08:50:00+00:00,Jordan Blake,jordan.blake@example.com,I want my money back,refund,,0.99,LOW,5,NEEDS_HUMAN_REVIEW,No matching service ticket was found; an agent must locate or create the customer's case.,,,neutral,,none,0.00,false,"Refund request without an order number, invoice or matching ticket.; The product concerned is not identified.",,,template,true,0,,Re: I want my money back,"Hi Jordan,
+
+Thank you for getting in touch about your refund.
+
+I've passed your refund request to our team for review. I can't confirm the outcome at this stage, but we'll come back to you once the request has been reviewed.
+
+To help us move this forward, could you please reply with:
+- which Brightline product this is about
+- your order number (it starts with ORD-)
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0040,40,MSG-0040,2026-12-18T09:15:00+00:00,Diego Ramirez,diego.ramirez@example.com,Problema con mi cámara,technical,,0.30,MEDIUM,15,NEEDS_HUMAN_REVIEW,Intent is unclear (classification confidence 30%). Message is not in English; needs a language-capable agent.,,,neutral,TKT-10525,customer_email,0.75,true,,,,template,true,1,,Re: Problema con mi cámara,"[[AGENT: The customer wrote in a language other than English. Translate this reply or pass it to a colleague who speaks the customer's language before sending.]]
+
+Hi Diego,
+
+Thank you for getting in touch, and I'm sorry for the trouble with your device.
+
+Your case (TKT-10525) is open with our technical support team. We'll update you as soon as we have news.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0041,41,MSG-0041,2026-12-18T09:40:00+00:00,Amelia Scott,amelia.scott@example.com,TKT-10520 - router model + billing question,technical,billing,0.78,MEDIUM,25,READY_FOR_REVIEW,No risk factors detected. Draft is ready for a standard agent review before sending.,,,neutral,TKT-10520,ticket_id,1.00,true,,,,template,true,0,,Re: TKT-10520 - router model + billing question,"Hi Amelia,
+
+Thank you for getting in touch, and I'm sorry for the trouble with your device.
+
+Your case (TKT-10520) is open with our technical support team. We'll update you as soon as we have news.
+
+On your billing question: I've asked our billing team to confirm how billing applies in your situation, so that you get an accurate answer rather than a guess.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0042,42,MSG-0042,2026-12-18T10:05:00+00:00,Daniel Okafor,daniel.okafor@example.net,Re: Refund for returned Cam 2 - order ORD-55821,refund,,0.95,LOW,10,READY_FOR_REVIEW,No risk factors detected. Draft is ready for a standard agent review before sending.,,,positive,TKT-10388,order_id,0.95,true,,,,template,true,0,,Re: Refund for returned Cam 2 - order ORD-55821,"Hi Daniel,
+
+Thank you for the update.
+
+I'm glad to hear the refund has reached your account. If there's anything else we can help with, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0043,43,MSG-0043,2026-12-18T10:30:00+00:00,Zoe Adams,zoe.adams@example.com,Proof of purchase for account recovery,account_access,,0.99,MEDIUM,20,READY_FOR_REVIEW,No risk factors detected. Draft is ready for a standard agent review before sending.,,,neutral,TKT-10510,customer_email,0.75,true,,,,template,true,0,,Re: Proof of purchase for account recovery,"Hi Zoe,
+
+Thank you for getting in touch. I'm sorry you're having trouble with your account.
+
+Thank you for sending this. I've passed it to our account services team so they can verify your ownership of the account (TKT-10510). Once that's done, they will follow up with the next steps.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0044,44,MSG-0044,2026-12-18T11:00:00+00:00,Henry Walker,henry.walker@example.net,Cancel order ORD-56410,order_status,refund,0.79,MEDIUM,15,READY_FOR_REVIEW,No risk factors detected. Draft is ready for a standard agent review before sending.,,,neutral,TKT-10515,order_id,0.95,true,,,,template,true,0,,Re: Cancel order ORD-56410,"Hi Henry,
+
+Thank you for getting in touch about your order.
+
+Our records show your order was shipped on 2026-12-16. I've passed your cancellation and refund request to our team, who will confirm the options available now that it's on its way.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"
+MSG-0045,45,MSG-0045,2026-12-18T11:20:00+00:00,William Foster,william.foster@example.net,App says service unavailable - is there an outage?,technical,,0.99,HIGH,40,NEEDS_HUMAN_REVIEW,No matching service ticket was found; an agent must locate or create the customer's case.,,,neutral,,none,0.00,false,,,,template,true,0,,Re: App says service unavailable - is there an outage?,"Hi William,
+
+Thank you for getting in touch, and I'm sorry for the trouble with your device.
+
+I've passed your report to our technical team so they can check whether there is a wider service issue. We'll update you as soon as we know more.
+
+Thank you for your patience. If anything changes in the meantime, just reply to this email.
+
+Kind regards,
+Brightline Home Support Team"

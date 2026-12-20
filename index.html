@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- "server" = live FastAPI backend; the static exporter rewrites this to "static" -->
+  <meta name="sic-mode" content="static">
+  <title>Support Inbox Copilot</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 rx=%223%22 fill=%22%232370cd%22/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="static/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">✉</span>
+      <div>
+        <h1>Support Inbox Copilot</h1>
+        <p class="muted small" id="generated-at">Loading…</p>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <span class="safety-badge" title="This system never sends email. Every reply is a draft for a human agent.">
+        Drafts only · nothing is sent
+      </span>
+      <div class="downloads" aria-label="Download outputs">
+        <a href="api/download/json" class="btn btn-ghost" data-download="json">JSON</a>
+        <a href="api/download/csv" class="btn btn-ghost" data-download="csv">CSV</a>
+        <a href="api/download/summary" class="btn btn-ghost" data-download="summary">Summary</a>
+      </div>
+      <button id="reprocess" class="btn btn-primary" type="button">Reprocess inbox</button>
+    </div>
+  </header>
+
+  <div id="static-banner" class="static-banner hidden" role="note">
+    Live demo: results were precomputed from the repository's sample data by CI on the latest push.
+    Run the app locally (<code>make run</code>) to reprocess or use your own files.
+  </div>
+
+  <main class="page">
+    <section class="kpis" aria-label="Processing totals">
+      <div class="kpi">
+        <span class="kpi-label">Emails processed</span>
+        <span class="kpi-value" id="kpi-total">–</span>
+        <span class="kpi-sub" id="kpi-reconcile"></span>
+      </div>
+      <button class="kpi kpi-status" data-status="READY_FOR_REVIEW" type="button">
+        <span class="kpi-label"><span class="status-icon good" aria-hidden="true">✓</span>Ready for review</span>
+        <span class="kpi-value" id="kpi-ready">–</span>
+        <span class="kpi-sub">Standard agent check, then send</span>
+      </button>
+      <button class="kpi kpi-status" data-status="NEEDS_HUMAN_REVIEW" type="button">
+        <span class="kpi-label"><span class="status-icon warning" aria-hidden="true">!</span>Needs human review</span>
+        <span class="kpi-value" id="kpi-needs">–</span>
+        <span class="kpi-sub">Missing or conflicting context</span>
+      </button>
+      <button class="kpi kpi-status" data-status="ESCALATE" type="button">
+        <span class="kpi-label"><span class="status-icon critical" aria-hidden="true">▲</span>Escalate</span>
+        <span class="kpi-value" id="kpi-escalate">–</span>
+        <span class="kpi-sub">Security, legal, safety &amp; disputes</span>
+      </button>
+      <div class="kpi">
+        <span class="kpi-label">Matched to a ticket</span>
+        <span class="kpi-value" id="kpi-matched">–</span>
+        <span class="kpi-sub" id="kpi-matched-sub"></span>
+      </div>
+    </section>
+
+    <section class="charts">
+      <article class="card">
+        <header class="card-head">
+          <h2>Classification summary</h2>
+          <button class="link-btn table-toggle" data-target="category" type="button">Show table</button>
+        </header>
+        <div class="bars" id="category-chart" role="list"></div>
+        <table class="data-table hidden" id="category-table"><thead><tr><th>Category</th><th class="num">Emails</th></tr></thead><tbody></tbody></table>
+      </article>
+      <article class="card">
+        <header class="card-head">
+          <h2>Priority breakdown</h2>
+          <button class="link-btn table-toggle" data-target="priority" type="button">Show table</button>
+        </header>
+        <div class="bars" id="priority-chart" role="list"></div>
+        <table class="data-table hidden" id="priority-table"><thead><tr><th>Priority</th><th class="num">Emails</th></tr></thead><tbody></tbody></table>
+        <p class="muted small chart-note">Click a bar to filter the email list.</p>
+      </article>
+    </section>
+
+    <section class="workspace">
+      <aside class="list-pane card">
+        <div class="filters" role="search">
+          <input id="search" type="search" placeholder="Search sender, subject, ticket…" aria-label="Search emails">
+          <div class="filter-row">
+            <select id="filter-status" aria-label="Filter by review status">
+              <option value="">All statuses</option>
+              <option value="ESCALATE">Escalate</option>
+              <option value="NEEDS_HUMAN_REVIEW">Needs human review</option>
+              <option value="READY_FOR_REVIEW">Ready for review</option>
+            </select>
+            <select id="filter-category" aria-label="Filter by category"><option value="">All categories</option></select>
+            <select id="filter-priority" aria-label="Filter by priority">
+              <option value="">All priorities</option>
+              <option>URGENT</option><option>HIGH</option><option>MEDIUM</option><option>LOW</option>
+            </select>
+          </div>
+          <div class="list-meta"><span id="list-count" class="muted small"></span><button id="clear-filters" class="link-btn" type="button">Clear filters</button></div>
+        </div>
+        <ul id="email-list" class="email-list" aria-label="Processed emails"></ul>
+      </aside>
+
+      <section class="detail-pane card" id="detail" aria-live="polite">
+        <div class="empty-state">
+          <p>Select an email to see the original message, matched ticket, suggested reply and review decision.</p>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <div id="tooltip" class="tooltip hidden" role="tooltip"></div>
+  <div id="toast" class="toast hidden" role="status"></div>
+  <script src="static/app.js"></script>
+</body>
+</html>
