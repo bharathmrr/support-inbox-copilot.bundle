@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install
+        run: pip install -e ".[dev]"
+      - name: Lint
+        run: |
+          ruff check src tests
+          ruff format --check src tests
+      - name: Test
+        run: pytest
+      - name: Process supplied inbox and verify reconciliation
+        run: |
+          support-inbox-copilot process --output /tmp/out
+          python -c "import json,sys; s=json.load(open('/tmp/out/processing_summary.json')); sys.exit(0 if s['reconciliation']['every_input_has_result'] else 1)"
