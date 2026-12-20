@@ -74,20 +74,37 @@ def _serve(settings: Settings) -> int:
     return 0
 
 
+def _export_static(settings: Settings, out: str) -> int:
+    from .web.static_export import export_static_site
+
+    try:
+        site, result = export_static_site(settings, out)
+    except DataLoadError as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 2
+    _print_summary(result.summary)
+    print(f"  static site    : {site}/index.html")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         prog="support-inbox-copilot", description=__doc__.splitlines()[0]
     )
     parser.add_argument("-v", "--verbose", action="store_true", help="debug logging")
     sub = parser.add_subparsers(dest="command")
-    for name in ("process", "serve", "run"):
+    for name in ("process", "serve", "run", "export-static"):
         p = sub.add_parser(name)
         p.add_argument("--inbox", help="path to the inbox JSON export")
         p.add_argument("--tickets", help="path to the ticket export (.csv or .json)")
         p.add_argument("--output", help="output directory")
-        if name != "process":
+        if name in ("serve", "run"):
             p.add_argument("--host")
             p.add_argument("--port", type=int)
+        if name == "export-static":
+            p.add_argument(
+                "--out", default="site", help="directory for the static site (default: site)"
+            )
     args = parser.parse_args(argv)
     logging.basicConfig(
         level=logging.DEBUG if args.verbose else logging.WARNING,
@@ -103,6 +120,8 @@ def main(argv: list[str] | None = None) -> int:
         return _process(settings)
     if command == "serve":
         return _serve(settings)
+    if command == "export-static":
+        return _export_static(settings, args.out)
     code = _process(settings)
     return code if code else _serve(settings)
 

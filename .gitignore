@@ -16,6 +16,9 @@ venv/
 .coverage
 htmlcov/
 
+# Generated static site (built by CI for GitHub Pages)
+site/
+
 # Local configuration (never commit secrets)
 .env
 

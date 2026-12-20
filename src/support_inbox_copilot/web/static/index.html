@@ -3,9 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- "server" = live FastAPI backend; the static exporter rewrites this to "static" -->
+  <meta name="sic-mode" content="server">
   <title>Support Inbox Copilot</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 rx=%223%22 fill=%22%232370cd%22/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="/static/styles.css">
+  <link rel="stylesheet" href="static/styles.css">
 </head>
 <body>
   <header class="topbar">
@@ -21,13 +23,18 @@
         Drafts only · nothing is sent
       </span>
       <div class="downloads" aria-label="Download outputs">
-        <a href="/api/download/json" class="btn btn-ghost">JSON</a>
-        <a href="/api/download/csv" class="btn btn-ghost">CSV</a>
-        <a href="/api/download/summary" class="btn btn-ghost">Summary</a>
+        <a href="api/download/json" class="btn btn-ghost" data-download="json">JSON</a>
+        <a href="api/download/csv" class="btn btn-ghost" data-download="csv">CSV</a>
+        <a href="api/download/summary" class="btn btn-ghost" data-download="summary">Summary</a>
       </div>
       <button id="reprocess" class="btn btn-primary" type="button">Reprocess inbox</button>
     </div>
   </header>
+
+  <div id="static-banner" class="static-banner hidden" role="note">
+    Live demo: results were precomputed from the repository's sample data by CI on the latest push.
+    Run the app locally (<code>make run</code>) to reprocess or use your own files.
+  </div>
 
   <main class="page">
     <section class="kpis" aria-label="Processing totals">
@@ -110,6 +117,6 @@
 
   <div id="tooltip" class="tooltip hidden" role="tooltip"></div>
   <div id="toast" class="toast hidden" role="status"></div>
-  <script src="/static/app.js"></script>
+  <script src="static/app.js"></script>
 </body>
 </html>

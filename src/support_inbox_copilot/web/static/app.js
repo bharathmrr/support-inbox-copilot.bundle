@@ -12,6 +12,15 @@ const STATUS_ICONS = { READY_FOR_REVIEW: ["good", "✓"], NEEDS_HUMAN_REVIEW: ["
 const PRIORITIES = ["URGENT", "HIGH", "MEDIUM", "LOW"];
 const PLACEHOLDER_RE = /\[\[AGENT:[^\]]*\]\]/g;
 
+const STATIC_MODE = document.querySelector('meta[name="sic-mode"]')?.content === "static";
+const STATIC_DOWNLOADS = {
+  json: "data/processed_emails.json",
+  csv: "data/processed_emails.csv",
+  summary: "data/processing_summary.json",
+};
+const STATUS_ORDER = { ESCALATE: 0, NEEDS_HUMAN_REVIEW: 1, READY_FOR_REVIEW: 2 };
+const PRIORITY_RANK = { URGENT: 0, HIGH: 1, MEDIUM: 2, LOW: 3 };
+
 const state = { summary: null, items: [], selected: null, filters: { status: "", category: "", priority: "", q: "" } };
 
 function el(tag, attrs = {}, ...children) {
@@ -30,6 +39,10 @@ function el(tag, attrs = {}, ...children) {
   return node;
 }
 
+// ---------------------------------------------------------------- data sources
+// Server mode talks to the FastAPI backend. Static mode (GitHub Pages) loads the
+// exported JSON once and applies the same filtering and ordering in the browser.
+
 async function api(path, options) {
   const response = await fetch(path, options);
   if (!response.ok) {
@@ -38,6 +51,76 @@ async function api(path, options) {
   }
   return response.json();
 }
+
+function toRow(email) {
+  return {
+    record_id: email.record_id,
+    received_at: email.received_at,
+    sender: email.sender,
+    subject: email.subject,
+    category: email.classification.category,
+    category_label: email.classification.category_label,
+    priority: email.priority.priority,
+    status: email.review.status,
+    ticket_id: email.ticket_match.ticket_id,
+    risk_flags: email.risk.flags,
+    has_issues: email.validation_issues.length > 0,
+  };
+}
+
+function matchesQuery(email, q) {
+  const haystack = [email.record_id, email.subject, email.body, email.sender.name, email.sender.email, email.ticket_match.ticket_id]
+    .map((v) => v || "")
+    .join(" ")
+    .toLowerCase();
+  return haystack.includes(q.toLowerCase());
+}
+
+function createApiSource() {
+  return {
+    summary: () => api("api/summary"),
+    list: (filters) => {
+      const params = new URLSearchParams();
+      for (const [key, value] of Object.entries(filters)) if (value) params.set(key, value);
+      return api(`api/emails?${params}`);
+    },
+    detail: (id) => api(`api/emails/${encodeURIComponent(id)}`),
+    reprocess: () => api("api/process", { method: "POST" }),
+  };
+}
+
+function createStaticSource() {
+  let loaded = null;
+  const load = () => {
+    loaded ??= Promise.all([api(STATIC_DOWNLOADS.json), api(STATIC_DOWNLOADS.summary)]);
+    return loaded;
+  };
+  return {
+    summary: async () => (await load())[1],
+    list: async (filters) => {
+      let items = (await load())[0];
+      if (filters.status) items = items.filter((e) => e.review.status === filters.status);
+      if (filters.category) items = items.filter((e) => e.classification.category === filters.category);
+      if (filters.priority) items = items.filter((e) => e.priority.priority === filters.priority);
+      if (filters.q) items = items.filter((e) => matchesQuery(e, filters.q));
+      items = [...items].sort(
+        (a, b) =>
+          (STATUS_ORDER[a.review.status] ?? 9) - (STATUS_ORDER[b.review.status] ?? 9) ||
+          PRIORITY_RANK[a.priority.priority] - PRIORITY_RANK[b.priority.priority] ||
+          a.position - b.position,
+      );
+      return { count: items.length, items: items.map(toRow) };
+    },
+    detail: async (id) => {
+      const email = (await load())[0].find((e) => e.record_id === id);
+      if (!email) throw new Error(`No processed email with id ${id}`);
+      return email;
+    },
+    reprocess: null,
+  };
+}
+
+const source = STATIC_MODE ? createStaticSource() : createApiSource();
 
 function toast(message) {
   const node = document.getElementById("toast");
@@ -127,9 +210,7 @@ function renderBars(kind, rows) {
 // ---------------------------------------------------------------- list
 
 async function loadList() {
-  const params = new URLSearchParams();
-  for (const [key, value] of Object.entries(state.filters)) if (value) params.set(key, value);
-  const data = await api(`/api/emails?${params}`);
+  const data = await source.list(state.filters);
   state.items = data.items;
   renderList();
 }
@@ -184,7 +265,7 @@ async function selectEmail(recordId) {
   state.selected = recordId;
   document.querySelectorAll(".email-item").forEach((node) => node.classList.toggle("selected", node.dataset.id === recordId));
   try {
-    renderDetail(await api(`/api/emails/${encodeURIComponent(recordId)}`));
+    renderDetail(await source.detail(recordId));
   } catch (err) {
     toast(err.message);
   }
@@ -369,7 +450,7 @@ function renderDetail(email) {
 // ---------------------------------------------------------------- wiring
 
 async function refreshAll() {
-  state.summary = await api("/api/summary");
+  state.summary = await source.summary();
   renderSummary(state.summary);
   await loadList();
   if (state.selected && state.items.some((i) => i.record_id === state.selected)) {
@@ -409,11 +490,20 @@ function wire() {
     }),
   );
   const reprocess = document.getElementById("reprocess");
+  if (STATIC_MODE) {
+    reprocess.classList.add("hidden");
+    document.getElementById("static-banner").classList.remove("hidden");
+    document.querySelectorAll("[data-download]").forEach((link) => {
+      link.href = STATIC_DOWNLOADS[link.dataset.download];
+      link.setAttribute("download", "");
+    });
+    return;
+  }
   reprocess.addEventListener("click", async () => {
     reprocess.disabled = true;
     reprocess.textContent = "Processing…";
     try {
-      await api("/api/process", { method: "POST" });
+      await source.reprocess();
       await refreshAll();
       toast("Inbox reprocessed and output files regenerated.");
     } catch (err) {
