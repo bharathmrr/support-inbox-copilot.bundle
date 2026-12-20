@@ -1,0 +1,183 @@
+{
+  "generated_at": "2026-12-20T14:45:39+00:00",
+  "reference_time": "2026-12-18T11:20:00+00:00",
+  "auto_send": false,
+  "note": "Drafts only. No email was sent by this system.",
+  "inputs": {
+    "inbox_path": "data/client-inbox.json",
+    "inbox_sha256": "93309abc7b1a6531b97e20a088f588ca612b3b1da1127fdfe0557afb85a378bd",
+    "inbox_metadata": {
+      "mailbox": "support@brightline-home.example",
+      "exported_at": "2026-12-18T12:00:00Z",
+      "note": "SYNTHETIC DATASET for development and testing. All people, addresses, orders and tickets are fictional."
+    },
+    "tickets_path": "data/service-tickets.csv",
+    "tickets_sha256": "2e3ea5394cf36cf9414135a2645967a9ad4a0180c630b2b562059c0eb6a26a80",
+    "ticket_rows_read": 34,
+    "tickets_loaded": 32
+  },
+  "totals": {
+    "input_records": 45,
+    "processed": 45,
+    "ready_for_review": 18,
+    "needs_human_review": 19,
+    "escalate": 8,
+    "with_matched_ticket": 30,
+    "replies_recommended": 43
+  },
+  "by_status": {
+    "READY_FOR_REVIEW": 18,
+    "NEEDS_HUMAN_REVIEW": 19,
+    "ESCALATE": 8
+  },
+  "by_category": {
+    "billing": 6,
+    "refund": 7,
+    "technical": 11,
+    "account_access": 6,
+    "order_status": 5,
+    "general_enquiry": 2,
+    "complaint": 4,
+    "other": 4
+  },
+  "category_labels": {
+    "billing": "Billing and payments",
+    "refund": "Refund requests",
+    "technical": "Technical problems",
+    "account_access": "Account access",
+    "order_status": "Order or service status",
+    "general_enquiry": "General enquiries",
+    "complaint": "Complaints",
+    "other": "Other"
+  },
+  "by_priority": {
+    "URGENT": 5,
+    "HIGH": 10,
+    "MEDIUM": 16,
+    "LOW": 14
+  },
+  "by_match_method": {
+    "customer_email": 12,
+    "order_id": 16,
+    "none": 15,
+    "ticket_id": 2
+  },
+  "risk_flags": {
+    "security": 2,
+    "legal": 1,
+    "product_safety": 1,
+    "financial_dispute": 1,
+    "churn_risk": 2,
+    "privacy_request": 1,
+    "staff_complaint": 1,
+    "reputational": 1
+  },
+  "escalation_teams": {
+    "Trust & Safety": 2,
+    "Legal / Customer Relations": 1,
+    "Product Safety": 1,
+    "Billing Disputes": 1,
+    "Privacy Office": 1,
+    "Support Team Lead": 1,
+    "Customer Relations": 1
+  },
+  "review_reason_counts": {
+    "missing_ticket": 9,
+    "information_requested": 4,
+    "placeholders": 3,
+    "invalid_input": 3,
+    "low_confidence": 3,
+    "risk_security": 2,
+    "identity_mismatch": 2,
+    "churn_risk": 2,
+    "no_reply": 2,
+    "unverified_refund_promise": 1,
+    "risk_legal": 1,
+    "conflicting_ticket_records": 1,
+    "status_conflict": 1,
+    "complaint": 1,
+    "ticket_not_found": 1,
+    "amount_mismatch": 1,
+    "risk_product_safety": 1,
+    "risk_financial_dispute": 1,
+    "duplicate_message": 1,
+    "ambiguous_ticket_match": 1,
+    "plan_mismatch": 1,
+    "risk_privacy_request": 1,
+    "risk_staff_complaint": 1,
+    "risk_reputational": 1,
+    "non_english": 1
+  },
+  "finding_counts": {
+    "identity_mismatch": 2,
+    "missing_order_id": 2,
+    "missing_product": 2,
+    "missing_description": 2,
+    "missing_contact": 2,
+    "unverified_refund_promise": 1,
+    "conflicting_ticket_records": 1,
+    "status_conflict": 1,
+    "ticket_not_found": 1,
+    "amount_mismatch": 1,
+    "requested_info_outstanding": 1,
+    "ambiguous_ticket_match": 1,
+    "plan_mismatch": 1
+  },
+  "email_validation_issue_counts": {
+    "empty_body": 1,
+    "invalid_sender_email": 1,
+    "duplicate_message_id": 1,
+    "invalid_timestamp": 1,
+    "invalid_record": 1
+  },
+  "ticket_validation_issues": [
+    {
+      "row": 33,
+      "ticket_id": "TKT-10450",
+      "code": "duplicate_ticket_conflict",
+      "message": "Duplicate ticket_id TKT-10450 with conflicting data: status: 'in_progress' (row 12) vs 'resolved' (row 33); updated_at: '2026-12-16 09:00:00+00:00' (row 12) vs '2026-12-17 08:00:00+00:00' (row 33); last_agent_note: 'Carrier reports a delay at the regional hub. New delivery estimate not yet provided.' (row 12) vs 'Marked delivered by carrier.' (row 33)",
+      "severity": "warning",
+      "field": "ticket_id"
+    },
+    {
+      "row": 34,
+      "ticket_id": null,
+      "code": "missing_ticket_id",
+      "message": "Row has no ticket_id and was excluded.",
+      "severity": "error",
+      "field": "ticket_id"
+    },
+    {
+      "row": 35,
+      "ticket_id": "TKT-10540",
+      "code": "invalid_customer_email",
+      "message": "customer_email 'peter.lang.example.com' is invalid; ticket cannot be matched by email.",
+      "severity": "warning",
+      "field": "customer_email"
+    },
+    {
+      "row": 35,
+      "ticket_id": "TKT-10540",
+      "code": "invalid_timestamp",
+      "message": "created_at value 'not-a-date' is not ISO-8601.",
+      "severity": "warning",
+      "field": "created_at"
+    }
+  ],
+  "guardrails": {
+    "drafts_with_guardrail_edits": 0,
+    "drafts_with_placeholders": 3
+  },
+  "llm": {
+    "provider": "none",
+    "enabled": false,
+    "attempts": 0,
+    "fallbacks": 0
+  },
+  "processing_errors": [],
+  "reconciliation": {
+    "every_input_has_result": true,
+    "missing_input_positions": [],
+    "unique_record_ids": true
+  }
+}
