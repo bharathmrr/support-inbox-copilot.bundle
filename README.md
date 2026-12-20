@@ -2,6 +2,8 @@
 
 AI-assisted triage for a customer-support inbox. Support Inbox Copilot reads every incoming email, matches it to the customer's service ticket, works out what the customer wants and how urgent it is, drafts a professional reply using **only verified ticket facts**, and routes each email to `READY_FOR_REVIEW`, `NEEDS_HUMAN_REVIEW` or `ESCALATE`, with a plain-English explanation.
 
+**Live demo:** [https://bharathmrr.github.io/support-inbox-copilot.bundle/](https://bharathmrr.github.io/support-inbox-copilot.bundle/). This is the dashboard with results for the sample data, rebuilt by GitHub Actions on every push to `main`.
+
 > **Drafts only.** The system never sends email. There is no send endpoint, and every reply is a draft for a human agent to read, edit and send.
 
 ```bash
@@ -63,7 +65,8 @@ make run          # creates .venv, installs, processes the inbox, opens the dash
 | Web API | FastAPI + Uvicorn | Typed endpoints, test client, small footprint |
 | Front end | Plain HTML/CSS/JS served by FastAPI | No build step, no Node toolchain |
 | Optional LLM | Anthropic Messages API via `urllib` | No SDK dependency; key read from the environment |
-| Quality | pytest, ruff, GitHub Actions | 162 tests, lint and format gates in CI |
+| Quality | pytest, ruff, GitHub Actions | 165 tests, lint and format gates in CI |
+| Hosting | GitHub Pages (static live demo), Docker | Free, deployed automatically from `main` |
 | Packaging | `pyproject.toml`, Makefile, Dockerfile | One-command local run or container |
 
 ## Installation
@@ -116,6 +119,7 @@ If the provider is set but the key is missing, the app logs a warning and uses t
 support-inbox-copilot run        # process, then serve the dashboard (default)
 support-inbox-copilot process    # process only; writes output/ files and prints a summary
 support-inbox-copilot serve      # dashboard over existing output (processes first if missing)
+support-inbox-copilot export-static --out site   # static dashboard (no server needed), used for the live demo
 
 # options for any command
 --inbox path/to/inbox.json --tickets path/to/tickets.csv --output out/ [--host 0.0.0.0 --port 9000]
@@ -134,6 +138,10 @@ Support Inbox Copilot - processing complete
   every email has a result: yes
   emails sent          : 0 (drafts only)
 ```
+
+### Live demo (GitHub Pages)
+
+`.github/workflows/pages.yml` runs on every push to `main`. It installs the package, runs `support-inbox-copilot export-static`, and publishes the result to GitHub Pages. The static build is the same dashboard in read-only mode: it loads the three output files and filters them in the browser. Reprocessing and custom data need the full app (`make run` or Docker), and any host that runs a Python web process can serve that with `support-inbox-copilot run --host 0.0.0.0 --port $PORT`.
 
 ### API
 
@@ -255,7 +263,7 @@ make test            # or: pytest
 make lint            # ruff check + format check
 ```
 
-162 tests, all passing. Unit tests sit beside each module's concerns, and `test_supplied_dataset.py` pins the expected outcome for specific records in `data/`.
+165 tests, all passing. Unit tests sit beside each module's concerns, and `test_supplied_dataset.py` pins the expected outcome for specific records in `data/`.
 
 | File | Covers |
 |---|---|
@@ -264,6 +272,7 @@ make lint            # ruff check + format check
 | `test_classification_and_priority.py` | Representative cases per category, complaint dominance, spam, empty messages, quote stripping, each risk flag (including "unauthorised *charge*" ≠ security), priority scoring |
 | `test_reply_guardrails.py` | Every promise rule with and without evidence, per-clause negation, invented ids/amounts/dates, sentence removal, no data leaks to non-owners, refunds under review never promised, LLM rejection, fallback and acceptance |
 | `test_supplied_dataset.py` | Matching, classification and priority expectations on real records; each escalation goes to the right team; conflicts, missing context and bad input need a human; clean cases are ready; a whole-inbox sweep showing no draft contains an unsupported claim |
+| `test_static_export.py` | Static live-demo build: static mode, relative asset paths, data files, rebuilds, CLI |
 | `test_pipeline_and_outputs.py`, `test_api.py` | Every input gets exactly one result, files are consistent, CSV handles multi-line text, runs are deterministic, one failing email doesn't stop the batch, fail-fast on missing files; API filters, 404s, downloads, reprocessing, and **no send endpoint exists** |
 
 ## Limitations and future improvements
@@ -275,6 +284,7 @@ make lint            # ruff check + format check
 - **Draft edits aren't saved** and review outcomes aren't recorded. A small database for agent edits, approve/reject actions and audit trails would also give the feedback loop needed to improve classification.
 - **Batch, file-based processing.** A production version would read from a mail provider (Gmail or Microsoft Graph) and a helpdesk API (Zendesk, Freshdesk), process incrementally, and push drafts back as helpdesk drafts. Sending would stay with humans.
 - **Docker.** The Dockerfile and compose file are included but weren't built in the development environment, which had no Docker daemon. CI covers the Python package on 3.11–3.13.
+- **The live demo is read-only.** It shows results precomputed from the sample data. Hosting the full app (with reprocessing) needs a Python host such as Render, Railway or Fly.io.
 
 ## License
 

@@ -13,7 +13,7 @@ This document explains how Support Inbox Copilot is put together and why.
 
 ```
             ┌──────────────────────────────────────────────┐
- interface  │ cli.py            web/app.py + static/       │
+ interface  │ cli.py   web/app.py + static/   static_export  │
             ├──────────────────────────────────────────────┤
  orchestr.  │ pipeline.py  (EmailProcessor, run_pipeline)  │
             ├──────────────────────────────────────────────┤
@@ -86,6 +86,15 @@ Two families of checks run sentence by sentence:
 | LLM provider | Implement the `DraftPolisher` protocol (`name`, `polish(draft, email) -> str`, raising `LLMError` on failure) |
 | Escalation policy | Edit `ESCALATION_RULES` / `TICKET_REQUIRED` in `review.py` |
 | Brand / signature | `SIC_COMPANY_NAME`, `SIC_SUPPORT_TEAM_NAME` |
+
+## Two ways to serve the dashboard
+
+The front end (`web/static/`) runs against either data source, selected by a `sic-mode` meta tag:
+
+- **server**: talks to the FastAPI JSON API (`make run`). Supports reprocessing.
+- **static**: `support-inbox-copilot export-static` runs the pipeline, copies the assets, writes the three output files to `data/` and switches the meta tag. The browser loads those files and applies the same filtering and ordering as the API. GitHub Pages hosts this build as the live demo.
+
+All asset and API URLs are relative, so both builds work at a domain root or under a sub-path such as `/<repo>/` on GitHub Pages.
 
 ## Security and privacy notes
 
