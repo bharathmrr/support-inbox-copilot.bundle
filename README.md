@@ -71,8 +71,8 @@ make run          # creates .venv, installs, processes the inbox, opens the dash
 Requirements: Python 3.11 or newer.
 
 ```bash
-git clone https://github.com/bharathmrr/support-inbox-copilot.git
-cd support-inbox-copilot
+git clone https://github.com/bharathmrr/support-inbox-copilot.bundle.git
+cd support-inbox-copilot.bundle
 make run
 ```
 
@@ -275,3 +275,7 @@ make lint            # ruff check + format check
 - **Draft edits aren't saved** and review outcomes aren't recorded. A small database for agent edits, approve/reject actions and audit trails would also give the feedback loop needed to improve classification.
 - **Batch, file-based processing.** A production version would read from a mail provider (Gmail or Microsoft Graph) and a helpdesk API (Zendesk, Freshdesk), process incrementally, and push drafts back as helpdesk drafts. Sending would stay with humans.
 - **Docker.** The Dockerfile and compose file are included but weren't built in the development environment, which had no Docker daemon. CI covers the Python package on 3.11–3.13.
+
+## License
+
+Released under the GNU General Public License v3.0. See [LICENSE](LICENSE).
