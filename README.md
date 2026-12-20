@@ -141,7 +141,7 @@ Support Inbox Copilot - processing complete
 
 ### Live demo (GitHub Pages)
 
-`.github/workflows/pages.yml` runs on every push to `main`. It installs the package, runs `support-inbox-copilot export-static`, and publishes the result to GitHub Pages. The static build is the same dashboard in read-only mode: it loads the three output files and filters them in the browser. Reprocessing and custom data need the full app (`make run` or Docker), and any host that runs a Python web process can serve that with `support-inbox-copilot run --host 0.0.0.0 --port $PORT`.
+`.github/workflows/pages.yml` runs on every push to `main`. It installs the package, runs `support-inbox-copilot export-static`, and publishes the result to the `gh-pages` branch, which GitHub Pages serves. The static build is the same dashboard in read-only mode: it loads the three output files and filters them in the browser. Reprocessing and custom data need the full app (`make run` or Docker), and any host that runs a Python web process can serve that with `support-inbox-copilot run --host 0.0.0.0 --port $PORT`.
 
 ### API
 
