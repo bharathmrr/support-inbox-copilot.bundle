@@ -1,0 +1,448 @@
+{
+  "mailbox": "support@brightline-home.example",
+  "exported_at": "2026-12-18T12:00:00Z",
+  "note": "SYNTHETIC DATASET for development and testing. All people, addresses, orders and tickets are fictional.",
+  "messages": [
+    {
+      "message_id": "MSG-0001",
+      "thread_id": "THR-7001",
+      "received_at": "2026-12-15T08:12:00Z",
+      "from": {"name": "Priya Sharma", "email": "priya.sharma@example.com"},
+      "to": "support@brightline-home.example",
+      "subject": "Charged twice for Brightline Plus this month",
+      "body": "Hi,\n\nI've just checked my bank statement and I was charged $9.99 twice for my Brightline Plus monthly subscription (invoice INV-88213). I only have one account. Could you please look into this and let me know what happens next?\n\nThanks,\nPriya",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0002",
+      "thread_id": "THR-7002",
+      "received_at": "2026-12-15T09:03:00Z",
+      "from": {"name": "Daniel Okafor", "email": "daniel.okafor@example.net"},
+      "to": "support@brightline-home.example",
+      "subject": "Refund for returned Cam 2 - order ORD-55821",
+      "body": "Hello,\n\nI sent back the Cam 2 from order ORD-55821 two weeks ago. Has my refund been issued yet? I haven't seen anything on my card statement.\n\nRegards,\nDaniel Okafor",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0003",
+      "thread_id": "THR-7003",
+      "received_at": "2026-12-15T10:47:00Z",
+      "from": {"name": "Elena Petrova", "email": "elena.petrova@example.com"},
+      "to": "support@brightline-home.example",
+      "subject": "Re: Refund request - thermostat",
+      "body": "Hi team,\n\nLast week your agent Tom promised me a full refund of $149 for the thermostat (ORD-55730) because it doesn't work with my boiler. I still haven't received it. Please confirm when the money will be back in my account.\n\nElena",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0004",
+      "thread_id": "THR-7004",
+      "received_at": "2026-12-16T07:31:00Z",
+      "from": {"name": "Arjun Nair", "email": "arjun.nair@example.com"},
+      "to": "support@brightline-home.example",
+      "subject": "Hub offline since firmware update - error E104",
+      "body": "Hi,\n\nSince my Brightline Hub updated to firmware 4.2.1 last night it shows error E104 and all four of my cameras are offline. I've restarted the hub and the router twice. My order was ORD-55912. I rely on these cameras while I'm at work, so I need this working again as soon as possible.\n\nArjun",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0005",
+      "thread_id": "THR-7005",
+      "received_at": "2026-12-16T08:05:00Z",
+      "from": {"name": "Maya Johnson", "email": "maya.johnson@example.com"},
+      "to": "support@brightline-home.example",
+      "subject": "Can't log in - password reset email never arrives",
+      "body": "Hello,\n\nI can't sign in to the Brightline app. I've requested a password reset three times but the email never arrives (I checked spam). My account email is maya.johnson@example.com. Can you help me get back in?\n\nMaya",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0006",
+      "thread_id": "THR-7006",
+      "received_at": "2026-12-17T06:44:00Z",
+      "from": {"name": "Grace Kim", "email": "grace.kim@example.com"},
+      "to": "support@brightline-home.example",
+      "subject": "URGENT - someone hacked my account",
+      "body": "Someone logged into my Brightline account from another country last night and changed my password. The activity log shows they viewed my indoor camera footage. I did not authorise this. Please lock my account immediately and tell me what data they accessed. I'm really scared - this camera is in my children's room.\n\nGrace Kim",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0007",
+      "thread_id": "THR-7007",
+      "received_at": "2026-12-17T09:15:00Z",
+      "from": {"name": "Samuel Brooks", "email": "samuel.brooks@example.net"},
+      "to": "support@brightline-home.example",
+      "subject": "Final notice before legal action - Doorbell Pro",
+      "body": "This is my final email. I have now had THREE faulty Doorbell Pro units (order ORD-55420) and I asked for a refund of $229 weeks ago. If this is not resolved by Friday I will be contacting my lawyer and filing a claim in small claims court. I am also reporting this to consumer protection.\n\nSamuel Brooks",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0008",
+      "thread_id": "THR-7008",
+      "received_at": "2026-12-17T10:02:00Z",
+      "from": {"name": "Fatima Zahra", "email": "fatima.zahra@example.com"},
+      "to": "support@brightline-home.example",
+      "subject": "Where is my order ORD-56102?",
+      "body": "Hi,\n\nI ordered the Hub + Cam 2 bundle on 2 December (ORD-56102) and the tracking hasn't moved for five days. Can you tell me where it is and when it will arrive?\n\nThank you,\nFatima",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0009",
+      "thread_id": "THR-7009",
+      "received_at": "2026-12-17T10:40:00Z",
+      "from": {"name": "Peter Nguyen", "email": "peter.nguyen@example.net"},
+      "to": "support@brightline-home.example",
+      "subject": "Delivery status for ORD-56220",
+      "body": "Hello, could you please give me a delivery update for order ORD-56220? It was supposed to arrive yesterday.\n\nPeter",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0010",
+      "thread_id": "THR-7010",
+      "received_at": "2026-12-17T11:05:00Z",
+      "from": {"name": "Lisa Wong", "email": "lisa.wong@example.org"},
+      "to": "support@brightline-home.example",
+      "subject": "Question about the Brightline Thermostat",
+      "body": "Hi there,\n\nI'm thinking about buying the Brightline Thermostat. Does it work with Apple HomeKit, and can it control underfloor heating? Thanks for any information.\n\nLisa",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0011",
+      "thread_id": "THR-7011",
+      "received_at": "2026-12-17T11:30:00Z",
+      "from": {"name": "Marcus Reed", "email": "marcus.reed@example.com"},
+      "to": "support@brightline-home.example",
+      "subject": "Re: Doorbell disconnecting - NOT fixed",
+      "body": "This is the third time I've contacted you about this. Absolutely unacceptable. You marked my ticket as resolved but the Doorbell Pro still disconnects from Wi-Fi several times a day. I changed the router channel like you said and nothing changed. I want someone who actually knows what they're doing to call me.\n\nMarcus\n\nOn 10 Dec 2026, Brightline Support wrote:\n> We've marked your issue as resolved. If the problem has been fixed, no further action is needed.\n> Kind regards, Brightline Support",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0012",
+      "thread_id": "THR-7012",
+      "received_at": "2026-12-17T12:10:00Z",
+      "from": {"name": "Sophie Turner", "email": "sophie.turner@example.org"},
+      "to": "support@brightline-home.example",
+      "subject": "Update on TKT-10415 please",
+      "body": "Hi, can you give me an update on ticket TKT-10415? I need to know if the refund for the cancelled order has gone through.\n\nSophie",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0013",
+      "thread_id": "THR-7013",
+      "received_at": "2026-12-17T12:45:00Z",
+      "from": {"name": "Alex Morgan", "email": "alex.morgan@example.com"},
+      "to": "support@brightline-home.example",
+      "subject": "Following up on ticket TKT-99999",
+      "body": "Hello, I'm following up on ticket TKT-99999 about my camera that won't connect to Wi-Fi. Any news?\n\nAlex",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0014",
+      "thread_id": "THR-7014",
+      "received_at": "2026-12-17T13:20:00Z",
+      "from": {"name": "Sara Lopez", "email": "sara.lopez@example.com"},
+      "to": "support@brightline-home.example",
+      "subject": "Refund amount for doorbell return ORD-56120",
+      "body": "Hi,\n\nI returned the Doorbell Pro (ORD-56120) because it doesn't fit my door frame. I paid $249 and was told I would get the full amount back. When will the $249 refund be sent?\n\nThanks,\nSara",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0015",
+      "thread_id": "THR-7015",
+      "received_at": "2026-12-17T14:02:00Z",
+      "from": {"name": "Aisha Bello", "email": "aisha.bello@example.com"},
+      "to": "support@brightline-home.example",
+      "subject": "Smart plug started smoking",
+      "body": "Hi,\n\nFurther to my earlier ticket about the smart plug switching off, this evening the plug started smoking and there was a smell of burning plastic. I unplugged it straight away. Order ORD-55970. Is it safe to keep using the other plugs from the same batch?\n\nAisha",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0016",
+      "thread_id": "THR-7016",
+      "received_at": "2026-12-17T14:30:00Z",
+      "from": {"name": "Ryan Cooper", "email": "ryan.cooper@example.net"},
+      "to": "support@brightline-home.example",
+      "subject": "Unauthorised charge - disputing with my bank",
+      "body": "I've been charged $99.99 for a Brightline Plus renewal I never agreed to. If I don't get this money back within 48 hours I will dispute the charge with my bank and file a chargeback.\n\nRyan Cooper",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0017",
+      "thread_id": "THR-7017",
+      "received_at": "2026-12-17T15:00:00Z",
+      "from": {"name": "Ravi Menon", "email": "ravi.menon@example.org"},
+      "to": "support@brightline-home.example",
+      "subject": "Cancel annual plan and refund renewal",
+      "body": "Hi,\n\nMy Brightline Plus annual subscription renewed yesterday and I'd like to cancel it. Is it possible to get a refund for the renewal since I haven't used it?\n\nThanks,\nRavi Menon",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0018",
+      "thread_id": "THR-7018",
+      "received_at": "2026-12-17T15:20:00Z",
+      "from": {"name": "Tom Becker", "email": "tom.becker@example.org"},
+      "to": "support@brightline-home.example",
+      "subject": "Still locked out of my account",
+      "body": "Hello, I changed my phone and now I can't get past the two-factor authentication code screen. It's been four days. Please reset my 2FA so I can log in.\n\nTom",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0019",
+      "thread_id": "THR-7019",
+      "received_at": "2026-12-17T15:41:00Z",
+      "from": {"name": "Hugo Fernandes", "email": "hugo.fernandes@example.com"},
+      "to": "support@brightline-home.example",
+      "subject": "Camera issue",
+      "body": "",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0020",
+      "thread_id": "THR-7020",
+      "received_at": "2026-12-17T16:00:00Z",
+      "from": {"name": "Jason M", "email": "jason.m@@example"},
+      "to": "support@brightline-home.example",
+      "subject": "billing question",
+      "body": "Why did my monthly price go up? I was paying $7.99 and now it's $9.99.",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0004",
+      "thread_id": "THR-7004",
+      "received_at": "2026-12-16T07:33:00Z",
+      "from": {"name": "Arjun Nair", "email": "arjun.nair@example.com"},
+      "to": "support@brightline-home.example",
+      "subject": "Hub offline since firmware update - error E104",
+      "body": "Hi,\n\nSince my Brightline Hub updated to firmware 4.2.1 last night it shows error E104 and all four of my cameras are offline. I've restarted the hub and the router twice. My order was ORD-55912. I rely on these cameras while I'm at work, so I need this working again as soon as possible.\n\nArjun",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0022",
+      "thread_id": "THR-7022",
+      "received_at": "18/12/2026 9am",
+      "from": "Olivia Brown <olivia.brown@example.org>",
+      "to": "support@brightline-home.example",
+      "subject": "When will my smart plug ship? ORD-56350",
+      "body": "Hi, I ordered a smart plug (ORD-56350) a couple of days ago. Could you let me know when it will be shipped? Thanks, Olivia",
+      "attachments": []
+    },
+    null,
+    {
+      "message_id": "MSG-0024",
+      "thread_id": "THR-7024",
+      "received_at": "2026-12-17T16:45:00Z",
+      "from": {"name": "Lucas Silva", "email": "lucas.silva@example.com"},
+      "to": "support@brightline-home.example",
+      "subject": "Any update?",
+      "body": "Hi, just checking if there's any update on my case. Thanks, Lucas",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0025",
+      "thread_id": "THR-7025",
+      "received_at": "2026-12-17T17:02:00Z",
+      "from": {"name": "Hannah Lee", "email": "hannah.lee@example.net"},
+      "to": "support@brightline-home.example",
+      "subject": "Re: Plugs not pairing - thank you!",
+      "body": "Hi,\n\nJust to let you know the factory reset worked and all four plugs are now paired and working in the app. Thanks for your help!\n\nHannah",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0026",
+      "thread_id": "THR-7026",
+      "received_at": "2026-12-17T17:30:00Z",
+      "from": {"name": "Growth Partners", "email": "outreach@growthpartners-seo.example"},
+      "to": "support@brightline-home.example",
+      "subject": "Boost your website traffic by 300%",
+      "body": "Dear Website Owner,\n\nWe are a leading SEO agency offering guaranteed first-page rankings. Reply to this email for a free audit and special pricing this month only. Unsubscribe by replying STOP.\n\nBest,\nGrowth Partners",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0027",
+      "thread_id": "THR-7027",
+      "received_at": "2026-12-17T18:05:00Z",
+      "from": {"name": "Nina Patel", "email": "nina.patel@example.com"},
+      "to": "support@brightline-home.example",
+      "subject": "Suspicious email pretending to be Brightline?",
+      "body": "Hi, I received an email that says it's from Brightline asking me to confirm my card details via a link because my subscription 'failed'. The sender address looked odd. Is this a phishing email? I haven't clicked the link.\n\nNina",
+      "attachments": ["suspicious-email-screenshot.png"]
+    },
+    {
+      "message_id": "MSG-0028",
+      "thread_id": "THR-7028",
+      "received_at": "2026-12-17T18:30:00Z",
+      "from": {"name": "Noah Williams", "email": "noah.williams@example.net"},
+      "to": "support@brightline-home.example",
+      "subject": "Thermostat schedule problem - ORD-55990",
+      "body": "Hello,\n\nMy thermostat (ORD-55990) is still ignoring the heating schedule - it stays at 21 degrees overnight even though the schedule says 17. Firmware is 3.8.0. Is there any progress on this?\n\nNoah",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0029",
+      "thread_id": "THR-7029",
+      "received_at": "2026-12-17T19:00:00Z",
+      "from": {"name": "Chloe Martin", "email": "chloe.martin@example.org"},
+      "to": "support@brightline-home.example",
+      "subject": "Why was I charged $99.99?",
+      "body": "Hi,\n\nI'm on the monthly plan at $9.99 but yesterday I was charged $99.99. I never signed up for an annual plan. Please explain this charge.\n\nChloe Martin",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0030",
+      "thread_id": "THR-7030",
+      "received_at": "2026-12-17T19:20:00Z",
+      "from": {"name": "Ben Carter", "email": "ben.carter@example.com"},
+      "to": "support@brightline-home.example",
+      "subject": "Refund status for ORD-56044",
+      "body": "Hi, I returned two unopened smart plugs (ORD-56044). Can you tell me the status of my refund? Thanks, Ben",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0031",
+      "thread_id": "THR-7031",
+      "received_at": "2026-12-17T20:00:00Z",
+      "from": {"name": "Omar Haddad", "email": "omar.haddad@example.org"},
+      "to": "support@brightline-home.example",
+      "subject": "GDPR data deletion request",
+      "body": "To whom it may concern,\n\nUnder Article 17 of the GDPR I request the erasure of all personal data you hold about me, including any camera recordings stored in your cloud. Please confirm receipt of this request and the date by which it will be completed.\n\nOmar Haddad",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0032",
+      "thread_id": "THR-7032",
+      "received_at": "2026-12-17T20:30:00Z",
+      "from": {"name": "Isabella Rossi", "email": "isabella.rossi@example.com"},
+      "to": "support@brightline-home.example",
+      "subject": "Complaint about the agent I spoke to",
+      "body": "I spoke to one of your agents on the phone on Monday about my doorbell chime and he was extremely rude and hung up on me. I want to make a formal complaint and speak to a manager. The doorbell still doesn't ring inside the house.\n\nIsabella Rossi",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0033",
+      "thread_id": "THR-7033",
+      "received_at": "2026-12-17T21:00:00Z",
+      "from": {"name": "Ethan Clarke", "email": "ethan.clarke@example.net"},
+      "to": "support@brightline-home.example",
+      "subject": "Two weeks and still no fix",
+      "body": "My Cam 2 has been losing cloud recordings for two weeks and nobody has replied to me. This is ridiculous. If I don't hear back today I'm going to post about this on Twitter and leave 1-star reviews everywhere. I'm also considering cancelling my subscription.\n\nEthan",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0034",
+      "thread_id": "THR-7034",
+      "received_at": "2026-12-17T21:30:00Z",
+      "from": {"name": "Mei Chen", "email": "mei.chen@example.com"},
+      "to": "support@brightline-home.example",
+      "subject": "Wrong item - photo of packing slip attached (ORD-56301)",
+      "body": "Hi,\n\nAs requested, I've attached a photo of the packing slip for ORD-56301. I ordered the Doorbell Pro but received a Cam 2. What do I need to do next?\n\nMei",
+      "attachments": ["packing-slip.jpg"]
+    },
+    {
+      "message_id": "MSG-0035",
+      "thread_id": "THR-7035",
+      "received_at": "2026-12-17T22:00:00Z",
+      "from": {"name": "J. Novak", "email": "j.novak@workmail.example"},
+      "to": "support@brightline-home.example",
+      "subject": "Camera rebooting - ORD-56180",
+      "body": "Hi, my Cam 2 from order ORD-56180 keeps rebooting every few minutes. Serial number is C2-88341. Writing from my work email. Can you help?\n\nJ. Novak",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0036",
+      "thread_id": "THR-7036",
+      "received_at": "2026-12-18T07:10:00Z",
+      "from": {"name": "Kevin O'Brien", "email": "kevin.obrien@example.org"},
+      "to": "support@brightline-home.example",
+      "subject": "Changing my account email",
+      "body": "Hi, I want to change the email address on my Brightline account to my new address. I haven't received any verification email yet. What should I do?\n\nKevin",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0037",
+      "thread_id": "THR-7037",
+      "received_at": "2026-12-18T07:45:00Z",
+      "from": {"name": "Laura Schmidt", "email": "laura.schmidt@example.com"},
+      "to": "support@brightline-home.example",
+      "subject": "Invoice copy for tax return",
+      "body": "Hello, could you send me a copy of invoice INV-90122 for my Brightline Plus annual subscription? I need it for my tax return.\n\nBest regards,\nLaura Schmidt",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0038",
+      "thread_id": "THR-7038",
+      "received_at": "2026-12-18T08:20:00Z",
+      "from": {"name": "Raj Patel", "email": "raj.patel@example.net"},
+      "to": "support@brightline-home.example",
+      "subject": "URGENT: doorbell live view not working while I'm away",
+      "body": "I'm travelling and the doorbell live view hasn't loaded since yesterday. I have a delivery arriving today and I can't see who is at the door. Please help ASAP. Order ORD-56150.\n\nRaj",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0039",
+      "thread_id": "THR-7039",
+      "received_at": "2026-12-18T08:50:00Z",
+      "from": {"name": "Jordan Blake", "email": "jordan.blake@example.com"},
+      "to": "support@brightline-home.example",
+      "subject": "I want my money back",
+      "body": "I want a refund. The product doesn't do what was advertised.",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0040",
+      "thread_id": "THR-7040",
+      "received_at": "2026-12-18T09:15:00Z",
+      "from": {"name": "Diego Ramirez", "email": "diego.ramirez@example.com"},
+      "to": "support@brightline-home.example",
+      "subject": "Problema con mi cámara",
+      "body": "Hola,\n\nMi cámara Cam 2 no se conecta a la aplicación desde ayer. Ya reinicié el router y la cámara pero sigue sin funcionar. ¿Pueden ayudarme, por favor?\n\nGracias,\nDiego",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0041",
+      "thread_id": "THR-7041",
+      "received_at": "2026-12-18T09:40:00Z",
+      "from": {"name": "Amelia Scott", "email": "amelia.scott@example.com"},
+      "to": "support@brightline-home.example",
+      "subject": "TKT-10520 - router model + billing question",
+      "body": "Hi,\n\nRegarding TKT-10520: my router is a TP-Link Archer AX55. The hub setup still fails at step 3 with the message 'Unable to reach Brightline servers'.\n\nAlso, a separate question - will I be billed for Brightline Plus while the hub isn't working? The trial started when I created my account.\n\nThanks,\nAmelia",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0042",
+      "thread_id": "THR-7002",
+      "received_at": "2026-12-18T10:05:00Z",
+      "from": {"name": "Daniel Okafor", "email": "daniel.okafor@example.net"},
+      "to": "support@brightline-home.example",
+      "subject": "Re: Refund for returned Cam 2 - order ORD-55821",
+      "body": "Hi again - the refund has just shown up on my card. Thanks for sorting it out.\n\nDaniel",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0043",
+      "thread_id": "THR-7043",
+      "received_at": "2026-12-18T10:30:00Z",
+      "from": {"name": "Zoe Adams", "email": "zoe.adams@example.com"},
+      "to": "support@brightline-home.example",
+      "subject": "Proof of purchase for account recovery",
+      "body": "Hello,\n\nAs requested, I've attached my original receipt as proof of purchase so you can verify my account and help me recover access.\n\nThanks,\nZoe Adams",
+      "attachments": ["receipt.pdf"]
+    },
+    {
+      "message_id": "MSG-0044",
+      "thread_id": "THR-7044",
+      "received_at": "2026-12-18T11:00:00Z",
+      "from": {"name": "Henry Walker", "email": "henry.walker@example.net"},
+      "to": "support@brightline-home.example",
+      "subject": "Cancel order ORD-56410",
+      "body": "Hi, I'd like to cancel my thermostat order ORD-56410 and get a refund please. I found a cheaper option locally.\n\nHenry",
+      "attachments": []
+    },
+    {
+      "message_id": "MSG-0045",
+      "thread_id": "THR-7045",
+      "received_at": "2026-12-18T11:20:00Z",
+      "from": {"name": "William Foster", "email": "william.foster@example.net"},
+      "to": "support@brightline-home.example",
+      "subject": "App says service unavailable - is there an outage?",
+      "body": "Hi, since this morning the Brightline app shows 'Service unavailable' and I can't see any of my cameras. Is there an outage?\n\nWilliam",
+      "attachments": []
+    }
+  ]
+}
